@@ -6,7 +6,7 @@ term_zh,term_en,category,notes
 李浩然,Li Haoran,character,"Male, son of Li Kun and Yu Meilian, white-robed youth."
 余美莲,Yu Meilian,character,"Female, wife of Li Kun and mother of Li Haoran, who rides in the carriage."
 老槐村,Old Locust Village,place,A mountain village where Li Qian's family lives.
-尼山村,Niluo Village,place,Another name or variant name for the mountain village (Old Locust Village).
+尼山村,Niluo Village,place,Rare variant name of Old Locust Village. Use Old Locust Village in narration.
 李乾,Li Qian,character,"Male, burly village physician living in Old Locust Village, older brother of Li Kun, father of Li Feng, Li Yi, and Li Mei. Addressed as 'Big Brother' by Li Kun and 'Big Uncle' by Li Haoran."
 李风,Li Feng,character,"Male, plump, tall, and lively youth, son of Li Qian, younger brother or cousin in the family."
 李易,Li Yi,character,"Male, short, thin, and taciturn youth, son of Li Qian."
@@ -31,8 +31,8 @@ term_zh,term_en,category,notes
 师兄,senior brother,title,Title used by the white-haired elder addressing Li Haoran as his fellow disciple's future senior brother.
 李师弟,Junior Brother Li,title,Form of address used by the white-haired elder for Li Haoran.
 仙师大人,Immortal Master,title,"Honorific title used by Li Haoran, Li Yi, and Li Kun to address the immortal elders and masters."
-堂哥,cousin,title,"Term of address used by Li Yi for his older paternal cousin, Li Haoran."
-堂弟,cousin,title,Term of address used by Li Haoran and Li Kun for Li Yi.
+堂哥,older cousin,title,"Term of address used by Li Yi for his older paternal cousin, Li Haoran."
+堂弟,younger cousin,title,Term of address used by Li Haoran and Li Kun for Li Yi.
 李易小友 / 小友李易,young friend Li Yi,title,Friendly form of address used by the white-haired elder for Li Yi.
 五系杂灵根,five-element mixed spirit root,term,"A type of spirit root containing gold, wood, water, fire, and earth attributes with heavy impurities."
 五行废根 / 废根,five-element useless root / useless root,term,Derogatory or descriptive term in the cultivation world for a five-element mixed spirit root with poor potential.
@@ -73,7 +73,7 @@ term_zh,term_en,category,notes
 老道士,old Daoist,character,"Male, an elderly Daoist who gave Li Yi his cultivation manual."
 法诀,hand seals,term,Gestures or seals formed with the hands during cultivation or spellcasting.
 大周天,full circulation,term,A complete cycle of circulating spiritual Qi through the body's meridians.
-法力,magical power,term,Energy converted from spiritual Qi and stored in a cultivator's dantian.
+法力,magical power,term,"A cultivator's own power converted from spiritual Qi. Always ""magical power"" (never ""spiritual power"", ""magic power"" or ""mana"")."
 丹田,dantian,term,The energy center in the lower abdomen where cultivators store magical power.
 练气一层 / 练气一层圆满,perfection of the first layer of Qi Condensation,term,The peak state of the first layer of the Qi Condensation realm.
 金光罩,Golden Shield,item,A low-grade talisman that generates a protective golden barrier around the user's body.
@@ -115,7 +115,7 @@ term_zh,term_en,category,notes
 红色的披风 / 红色披风,red cloak,item,A high-grade spirit tool obtained from He Yibao used to conceal spiritual Qi and physical form and allow brief bursts of flight.
 木元功,Wood Origin Art,skill,A wood-attribute Qi Condensation cultivation manual found in He Yibao's storage pouch.
 聚元丹,Gathering Yuan Pills,item,First-grade medicinal pills suitable for low-stage cultivators to rapidly boost cultivation.
-忠义堂,Hall of Loyalty and Filth,place,A hall in White Cloud Manor where matters are debated.
+忠义堂,Hall of Loyalty and Righteousness,place,A hall in White Cloud Manor where matters are debated.
 陈家 / 陈家人 / 陈家兄弟,Chen family / Chen family folk / Chen brothers,character,A family or group of individuals who have joined White Cloud Hall and possess treasures sought by the He brothers.
 吴剑锋,Wu Jianfeng,character,"Male, a brocade-robed elder and hall elder of White Cloud Manor who argues for sending the Chen family away."
 吴长老,Elder Wu,title,Title used for Elder Wu Jianfeng in White Cloud Manor.
@@ -136,7 +136,7 @@ term_zh,term_en,category,notes
 紫色小铜炉,small purple bronze furnace,item,A small purple bronze furnace selected by Li Yi from the secret vault.
 黑色面具,black mask,item,A black mask selected by Li Yi from the secret vault.
 练气四层,fourth layer of Qi Condensation,term,"The fourth tier of the Qi Condensation realm of immortal cultivation, reached by Li Yi."
-药生尘,Medicine Dust,organization,An apothecary opened by Li Qian in the county town.
+药生尘 / 丹痴,Medicine Dust,character,"A person (an alchemy master known as Medicine Dust / Dan Fanatic), not an apothecary or organization."
 天水河,Tianshui River,place,"The largest river in the State of Chu, several miles wide, dividing the state in two and flowing past more than a dozen countries."
 白衣女子,woman in white,character,"Female, an unnamed, extremely beautiful and cold 16- or 17-year-old cultivator on the ship whom many young men try to chat up."
 白衣青年,white-robed young man,character,"Male, a cultivator wearing a jade crown and holding a folding fan who is a disciple of the Chen family of the Great Chu Dynasty and tries to harass Li Yi."
@@ -145,7 +145,7 @@ term_zh,term_en,category,notes
 陈公子,Young Master Chen,character,"Male, a white-robed young cultivator from the ship who holds a grudge against Li Yi and sends subordinates to waylay him."
 黑衣老者,black-robed old man,character,"Male, an unnamed cultivator at the seventh layer of Qi Condensation who accompanies Young Master Chen."
 执法队,law enforcement patrols,organization,A team of cultivators in Immortal Gathering City responsible for regular inspections and enforcing the ban on fighting.
-青衣少女,young woman in blue,character,"Female, an unnamed young woman in Immortal Gathering City who offers to guide newcomers around for a fee."
+青衣少女 / 青衣女子,young woman in blue,character,"Female, an unnamed young woman in Immortal Gathering City who offers to guide newcomers around for a fee."
 城主府,City Lord's Mansion,organization,The governing authority and administration office in charge of Immortal Gathering City.
 自由市场,free market,place,A market area in the West District of Immortal Gathering City where cultivators can freely trade goods.
 万宝楼,Myriad Treasures Tower,organization,A large shop and industrial enterprise owned by the City Lord's Mansion in Immortal Gathering City.
@@ -189,14 +189,14 @@ term_zh,term_en,category,notes
 毒蜂 / 蜂,Bee,character,Nickname used for the woman in black by Scorpion.
 鬼蝠洞,Ghost Bat Cave,place,"A dark, ominous cave located at the end of the mountain peak where third-tier blood-sucking demonic bats reside."
 吸血妖蝠,blood-sucking demonic bats,creature,"Fierce demonic bats inhabiting the Ghost Bat Cave, with the strongest reaching the third tier."
-漂浮术,Telekinesis,skill,A spell used to control and suspend an alchemy furnace.
+漂浮术,Levitation Technique,skill,Separate spell from Telekinesis (驱物术).
 控火诀,fire-control arts,skill,Techniques used to regulate the heat during alchemy.
 分水决,water-separation art,skill,A technique used to govern the fusion of medicinal liquids during alchemy.
 练气十层 / 练气后期大圆满,tenth layer of Qi Condensation / perfection of the tenth layer of Qi Condensation,term,The peak state of the tenth layer of the Qi Condensation realm reached by Li Yi.
 筑基真人,Foundation Establishment master,title,Title used for a powerful cultivator who has reached the Foundation Establishment stage.
-特等丹药,top-tier pills,item,Medicinal pills of the highest quality that enabled Li Yi to advance rapidly.
+特等丹药,top-grade pills,item,Medicinal pills of the highest quality that enabled Li Yi to advance rapidly.
 白色蝙蝠 / 白色妖兽蝙蝠 / 白色的妖兽蝙蝠 / 妖异的白色蝙蝠,white demonic bat,creature,A third-tier demonic bat with snow-white fangs and powerful sonic and teleportation abilities encountered by Li Yi in a cave.
-阴阳合欢散,Yin-Yang Joy-Harmonizing Powder,item,A lewd and insidious poison used by the young master's faction to subdue targets.
+阴阳合欢散 / 合欢散,Yin-Yang Joy-Harmonizing Powder,item,A lewd and insidious poison used by the young master's faction to subdue targets.
 练气十一层,eleventh layer of Qi Condensation,term,"The eleventh tier of the Qi Condensation realm of immortal cultivation, attained by Chu Yuanlan."
 古琴,ancient zither,item,A musical instrument and weapon used by Chu Yuanlan.
 楚渊澜,Chu Yuanlan,character,"Female, a cold and haughty rogue cultivator at the eleventh layer of Qi Condensation who travels with an ancient zither and was rescued by Li Yi from the Blood Ghost Sect."
@@ -221,7 +221,7 @@ term_zh,term_en,category,notes
 1-9品炼丹师,first to the ninth rank,title,Grading system for alchemists based on the tier of medicinal pills they can refine.
 秦执事,Attendant Qin,title,Title used by the young woman in blue to address the elderly man in white who presides over the alchemist assessment at the Dan Tower.
 聚气丹,Qi-gathering pills,item,"Basic medicinal pills used for gathering Qi, considered inferior to Ginseng Spirit Pills."
-回灵丹,Spirit-Returning Pill,item,"A second-grade spiritual pill used to quickly restore magical power, useful for both Qi Condensation and Foundation Establishment cultivators."
+回灵丹,Spirit-Returning Pill,item,Second-grade pill that restores magical power. Used 50+ times in chapters 1-200 under this name.
 蕴灵草,Yunling Herb,item,A spiritual herb that is one of the two main ingredients required for refining the Spirit-Returning Pill.
 独臂老者,one-armed old man,character,"Male, an unnamed one-armed old man who previously clashed with Li Yi outside Immortal Gathering City and serves the Sixth Young Master."
 解毒丹,antidote pills,item,"Medicinal pills used to neutralize poisons, purchased by Li Yi."
@@ -236,7 +236,7 @@ term_zh,term_en,category,notes
 红绫状灵器,red-ribbon-shaped spirit tool,item,A spirit tool obtained previously by Li Yi from killing a Blood Ghost Sect cultivator.
 问心符,question-of-heart talismans,item,A type of talisman mentioned by Li Yi used for vetting people.
 楚天阔,Chu Tiankuo,character,"Male, a cultivator at the twelfth layer of Qi Condensation, paternal cousin of Chu Yuanlan."
-灵雾茶,Spirit-Mist Tea,item,A special spiritual tea brewed by Chu Yuanlan containing spiritual Qi.
+灵雾茶 / 灵茶,Spirit-Mist Tea,item,A special spiritual tea brewed by Chu Yuanlan containing spiritual Qi.
 墨青语,Mo Qingyu,character,"Female, a taciturn rogue cultivator at the eleventh layer of Qi Condensation who is an array master wearing a black veil. Addressed as 'Sister Qingyu' by Chu Yuanlan."
 黑灵飞舟,black-spirit flying boat,item,A top-grade flying spirit tool owned by Chu Tiankuo used for rapid travel.
 黑水鳄,black water alligator,creature,A third-tier demonic beast whose territory is the Black Water Swamp.
@@ -245,9 +245,9 @@ term_zh,term_en,category,notes
 符宝,talisman treasure,item,"A powerful talisman containing formidable sealed abilities, such as the one used by Chu Tiankuo."
 黑水箭术,Black Water Arrow Technique,skill,A mid-grade low-tier spell utilized by the black water alligator to spit black water arrows.
 韩枫云,Han Fengyun,character,"Male, a deceased pill addict whose cave abode contains the marrow-cleansing fruit tree and various spiritual herbs."
-血衣少年 / 本公子,blood-robed youth,character,"Male, a rogue cultivator at the eleventh layer of Qi Condensation who leads the black-robed men, wears crimson robes, and commands the blood-robed old man."
+血衣少年 / 本公子 / 血衣青年,blood-robed youth,character,"Male, a rogue cultivator at the eleventh layer of Qi Condensation who leads the black-robed men, wears crimson robes, and commands the blood-robed old man."
 血狼,Blood Wolf,character,"Male, a Foundation Establishment master and subordinate of the blood-robed youth who wields a blood-colored small blade."
-血灵刃,Blood Spirit Blade,item,"A magic tool wielded by the Foundation Establishment old man, used to slay Chu Tiankuo and attack Li Yi."
+血灵刃 / 嗜血刀 / 嗜血刃,Blood Spirit Blade,item,"A magic tool wielded by the Foundation Establishment old man, used to slay Chu Tiankuo and attack Li Yi."
 血鬼,blood ghosts,creature,Demonic or ghostly entities released from the blood-robed youth's folding fan during combat.
 血鹰,Blood Eagle,character,"Male, a subordinate or operative mentioned by the blood-robed youth who is asked to be summoned via sound-transmission talisman."
 机关青鸟,puppet cyan bird,item,A flying puppet shaped like a large cyan bird controlled by Mo Qingyu using middle-grade spirit stones.
@@ -260,7 +260,7 @@ term_zh,term_en,category,notes
 黑色小叉,small black fork,item,A magic tool used by the black-robed old man during the battle.
 血巨鹰,blood giant eagle,creature,A fierce giant eagle driven by the middle-aged subordinate of the blood-robed youth.
 《血灵诀》,Blood Spirit Art,skill,A blood-themed cultivation manual obtained from the slain Foundation Establishment cultivator's storage pouch.
-《血祭术》,Blood-Sacrifice Technique,skill,A blood-themed secret technique obtained from the slain Foundation Establishment cultivator's storage pouch.
+《血祭术》 / 血祭术,Blood-Sacrifice Technique,skill,A blood-themed secret technique obtained from the slain Foundation Establishment cultivator's storage pouch.
 银色丹炉,silver alchemy furnace,item,"An alchemy furnace found in Han Fengyun's cave abode and given to Chu Yuanlan, then passed to Li Yi."
 问天秘境,Asking Heaven Realm,place,"An ancient secret realm divided into two layers, containing spiritual herbs and inheritance of cultivation manuals, accessible only to Qi Condensation cultivators."
 死亡禁地,Death Forbidden Zone,place,An epithet used to describe the perilous Asking Heaven Realm.
@@ -281,7 +281,6 @@ term_zh,term_en,category,notes
 蕴神丹,Spirit-Nourishing Pills,item,A second-grade spiritual pill used to nourish and expand one's spiritual sense.
 银色令牌,silver token,item,A token obtained from the pill addict's storage pouch containing three magic tools.
 血色玉简,blood-red jade slip,item,"A jade slip obtained by Li Yi from the slain Foundation Establishment elder, recording the Blood-Sacrifice Technique."
-血祭术,Blood-Sacrifice Technique,skill,A vicious demonic art used to sacrifice cultivators or demonic beasts to rapidly boost cultivation at the cost of negative mental repercussions.
 血祭秘法,blood-sacrifice secret method,skill,A secret method appended to the Blood-Sacrifice Technique allowing Qi Condensation cultivators to use their vital essence to refine and temporarily wield magic tools.
 聚魂草,soul-gathering grass,item,"A grayish-black second-grade spiritual herb with a gloomy, spectral aura, serving as the primary ingredient for Spirit-Nourishing Pills."
 神秘小兽 / 小兽,strange little beast,creature,"A strange, dark-purple, scale-covered little beast with two horns, sharp fangs, and four legs that sneaks into Li Yi's garden to steal spiritual herbs."
@@ -318,7 +317,7 @@ term_zh,term_en,category,notes
 半丈来高的黑色小钟,half-zhang-tall little black bell,item,"A magical item suspended before the youth in black, used to emit a paralyzing chime that ambushes Li Yi."
 落魂钟,Soul-Depriving Bell,item,"A magic tool bestowed upon Zhao Feifan by the sect, capable of launching sonic attacks and injuring a person's spirit and soul."
 金色飞刀灵器 / 金色飞刀,golden flying knife spirit tools,item,A set of six top-tier spirit tools shaped like flying knives used by Zhao Feifan.
-黑色的龟壳,black turtle shell,item,A top-tier spirit tool found in Zhao Feifan's storage pouch.
+黑色的龟壳 / 黑色乌龟壳 / 龟壳,black turtle shell,item,A top-tier spirit tool found in Zhao Feifan's storage pouch.
 紫色的小刀,small purple blade,item,A top-tier spirit tool found in Zhao Feifan's storage pouch.
 炼气十二层大圆满,perfection of the twelfth layer of Qi Condensation,term,The peak state of the twelfth layer of the Qi Condensation realm reached by Li Yi.
 东方师叔,Uncle Dongfang,title,Title used by Wei Zifeng to address the Golden Core middle-aged man in blue.
@@ -332,7 +331,6 @@ term_zh,term_en,category,notes
 紫衣女子,woman in purple,character,"Female, an unnamed plain-looking rogue or sect cultivator wearing purple who shows a sneering mockery towards Dongfang Bai."
 楚国皇室,imperial family of the State of Chu,organization,The royal governing family of the State of Chu possessing Golden Core cultivators.
 墨莲,ink lotus,item,"A fourth-tier spiritual herb found in the secret realm, featuring red lotus flowers, seeds, and roots."
-嗜血刀,Blood Spirit Blade,item,"A low-tier magic tool refined by a Golden Core cultivator, used by the blood-robed youth."
 黑色小山,little black mountain,item,A talisman treasure used by the blood-robed youth.
 黄衣青年,youth in yellow,character,"Male, an unnamed young cultivator carrying a long saber on his back who inspects the aftermath of the battle."
 血色巨刃,blood-colored giant blade,item,A massive blade radiance unleashed by the blood-robed youth using a Golden Core cultivator's power.
@@ -340,21 +338,19 @@ term_zh,term_en,category,notes
 千羽,Qian Yu,character,"Female, top disciple among the ten great disciples of Heaven's Craft Gate."
 地焰果,earth-flame fruits,item,Fire-attribute spiritual fruits found in the underground cavern that are essential for refining Foundation Establishment pills.
 火炎晶,flame crystal,item,"A fiery-red ore crystal containing intense scorching spiritual Qi, used as a weapon-refining material."
-紫色的火晶 / 紫色火晶,purple fire crystals,item,"Precious rare mineral crystals formed after being tempered by earth fire for countless years, durable enough for refining magic treasures."
+紫色的火晶 / 紫色火晶 / 紫炎晶,purple fire crystals,item,"Precious rare mineral crystals formed after being tempered by earth fire for countless years, durable enough for refining magic treasures."
 离火蛟,fire-origin python,creature,"A fourth-tier demonic beast lurking in the underground flame river, comparable to a Foundation Establishment master."
 炎河,flame river,place,An underground river located in the cavern where the fire-origin python resides.
 地底岩浆河,underground magma river,place,An underground river of molten magma located at the bottom of the cavern in the Black Water Swamp.
 岩浆河,magma river,place,Shortened reference to the underground magma river where the fire-origin python resides.
-紫炎晶,purple fire crystals,item,Precious rare purple mineral crystals found near the magma that require magic tools to mine.
 八门金锁阵,Eight-Gate Golden Locking Array,term,An ancient formation renowned for trapping enemies and locking away spiritual Qi and auras.
-离火,true fire,term,A rare and growable flame generated within the bodies of very few fire-origin pythons.
+离火,Li fire,term,Fire of the Li trigram; distinct from true fire (真火).
 法宝雏形,rudimentary magic treasure,item,A type of magic tool refined by Golden Core stage cultivators that can be nurtured starting from the Foundation Establishment stage.
-嗜血刃,Blood Spirit Blade,item,A blood-drinking magic tool obtained from a demonic cultivator that functions as a rudimentary magic treasure capable of devouring essence souls and vital blood.
 九转御火诀,Nine-Turn Fire-Control Art,skill,"An advanced secret technique created by an ancient master weapon refiner for controlling flames, refining fires, and subduing fire seeds."
 传承之门,gate of inheritance,place,A location inside a valley in the secret realm accessible only to twelfth-layer Qi Condensation cultivators to obtain manuals or secret techniques.
 问天,Asking Heaven,place,Two ancient characters inscribed on the circular glowing gate at the valley.
-圣教,Holy Church,organization,"An organization mentioned by the refined young man, which they consider inviting Li Yi to join."
-候风,Hou Feng,character,"Male, a youth belonging to the Holy Church who wants to recruit talented individuals."
+圣教,Holy Church,organization,Hou Feng's group is called both Holy Church and Heavenly Demon Sect (天魔门) in chapters 1-200; keep both.
+候风 / 侯风,Hou Feng,character,"Male, leader of the Holy Church / Heavenly Demon Sect group. 候 and 侯 are two spellings of the same name."
 侯老大,Boss Hou,title,Title used by Blood Li and Qin Shuang to address Hou Feng.
 秦双,Qin Shuang,character,"Male, a sinister-looking rogue cultivator or member of the Holy Church who partners with Blood Li."
 小天魔幡,little heavenly demon banner,item,A concealment spirit tool used by Hou Feng to hide auras.
@@ -378,12 +374,11 @@ term_zh,term_en,category,notes
 蓝色古剑 / 蓝色古剑之上 / 古剑,blue ancient sword,item,"A blue ancient sword located in the secret realm, retrieved by Chu Tianjiang."
 石书,stone book,item,An ancient stone book embedded in a stone table containing ancestor cultivation secrets that cannot be easily opened or moved.
 画卷,scroll,item,A powerful treasure possessed by the mysterious female cultivator trapped by the mirror.
-侯风,Hou Feng,character,"Male, a refined youth and disciple of the Heavenly Demon Sect who collaborates with Chu Tianjiang."
 炼尸,corpse refinement,term,A type of puppet crafted by using corpse-refining arts on the remains of demonic beasts or cultivators.
 铜甲炼尸,copper-armored corpse,creature,A corpse puppet corresponding to the Foundation Establishment stage.
 尸阴宗,Corpse Yin Sect,organization,A sect in the cultivation world that trades in corpses.
 血魂幡,blood soul banner,item,A magical banner used by Blood Li.
-五光镜,five-light mirror,item,A mirror artifact mentioned in the secret realm used to restrain the female cultivator.
+五光镜 / 五光神镜,five-light mirror,item,A mirror artifact mentioned in the secret realm used to restrain the female cultivator.
 百毒教,Blood Poison Cult,organization,A demonic sect mentioned by Hou Feng that is associated with Blood Li.
 藏魂匣,soul-hiding box,item,A wooden box handed to the old demon by Hou Feng to temporarily house a soul.
 黑水真雷,Black Water True Thunder,skill,A powerful black lightning spell unleashed by the woman in purple using her scroll.
@@ -391,16 +386,15 @@ term_zh,term_en,category,notes
 五行天书,Five-Elements Heavenly Scripture,item,"A profound cultivation manual of the five elements created by Asking Heaven, obtained by Li Yi."
 五行之术,five-element arts,skill,Mastery of the five elements possessed by Asking Heaven.
 欧阳上使,Envoy Ouyang,character,"Male, a powerful cultivator addressed as an envoy assisting the five major sects during the Golden Core battle."
-青衫老者,gray-robed elder,character,"Male, an unnamed senior cultivator belonging to the demonic factions who speaks against the five major sects."
-山海画卷,scroll of seas and mountains,item,A powerful scroll magic treasure wielded by the woman in purple to generate ocean water and effortlessly block opposing attacks.
+青衫老者,blue-robed elder,character,Check usage in the chapters where he appears.
+山海画卷 / 乾坤万象图,scroll of seas and mountains,item,A powerful scroll magic treasure wielded by the woman in purple to generate ocean water and effortlessly block opposing attacks.
 血河,blood river,item,A magical river formed from blood qi and countless wailing blood ghosts by the blood-robed middle-aged man.
 暴血咒,blood-exploding curse,term,A malicious curse cast on disciples by the demonic faction to cause them to self-detonate.
 血天,Xuetian,character,"Male, a subordinate or operative belonging to the demonic factions who commands the blood river and assists the blood-robed youth."
 天罡剑阵,Heavenly Dipper Sword Array,skill,"A powerful trump card sword array technique displayed by Dongfang Bai, capable of summoning the thunder of the nine heavens to vanquish enemies."
 嗅灵兽,scent-detecting beasts,creature,Beasts used by Tianyue Sect to inspect and detect hidden spiritual herbs on disciples.
 云姓金丹期修士 / 云姓青年,cultivator surnamed Yun,character,"Male, a Golden Core stage cultivator and youth belonging to the Tianyue Sect who laughs at Dongfang Bai and questions Li Yi's harvest."
-丹痴,Medicine Dust,character,"Male, an ancient master alchemist whose insights and alchemy experience are utilized by Li Yi."
-特等筑基丹,top-tier Foundation Establishment pill,item,An exceptionally potent grade of Foundation Establishment pill with powerful medicinal efficacy.
+特等筑基丹,top-grade Foundation Establishment pill,item,An exceptionally potent grade of Foundation Establishment pill with powerful medicinal efficacy.
 五行真元,five-element true essence,term,A powerful form of true essence formed from five-element magical power after advancing to the Foundation Establishment stage.
 无名功法 / 五行功法,nameless cultivation manual / five-element cultivation manual,skill,An incomplete five-element cultivation manual practiced by Li Yi that converts magical power into five-element true essence.
 金光洞,Golden Light Cave,place,A cave abode located at the peak of Misty Peak where Uncle Dongfang resides.
@@ -409,9 +403,9 @@ term_zh,term_en,category,notes
 剑意,sword intent,term,A profound mental or spiritual force associated with swordsmanship that cultivators must comprehend and condense to maximize the power of sword-control arts.
 蒙面黑衣人,masked men in black,character,"Male, four unnamed masked cultivators who ambush Li Yi in the forest."
 青光镜,cyan-light mirror,item,A small cyan mirror magic tool used by the burly masked man to pin Li Yi's Blood Spirit Blade.
-黑金刀,black gold sword,item,A black longsword magic tool wielded by the burly leader to parry Li Yi's Golden-Sun Sword.
+黑金刀,black-gold saber,item,A black longsword magic tool wielded by the burly leader to parry Li Yi's Golden-Sun Sword.
 土黄色小印,earthy-yellow small seal,item,A magic tool used by one of the masked cultivators to block the little black mountain.
-青色的木遁,cyan wooden shield,item,A magic tool used by one of the masked cultivators against the little black mountain.
+青色的木遁,cyan Wood-Escape talisman,item,A magic tool used by one of the masked cultivators against the little black mountain.
 五行大擒拿,Five-Element Greater Seizure,skill,A divine ability bundled within the nameless cultivation manual used to capture opponents' magic tools.
 天火城,Skyfire City,place,"A small city located near a massive flaming valley in the northwest of the State of Chu, visited by Li Yi."
 老铁炼器铺,Old Iron Weapon-Refining Shop,organization,A weapon-refining shop in Skyfire City run by Zhang Tie.
@@ -425,13 +419,12 @@ term_zh,term_en,category,notes
 烈阳刀,Scorching Sun Saber,item,"A top-tier spirit tool forged by Master Zhang Tie using flame crystals, capable of devastating flame attacks."
 息墨,breath-concealing ink,item,"A crafting material formed from the ink within the body of a sixth-tier deep-water ink demon, used to conceal aura and resist fading."
 深水墨妖,deep-water ink demon,creature,A sixth-tier demonic beast whose bodily ink is used as a crafting material.
-壮神丹,Spirit-Nourishing Pill,item,"A fourth-rank medicinal pill that nourishes and expands the user's spirit and soul, particularly beneficial for Foundation Establishment cultivators."
+壮神丹,Spirit-Fortifying Pill,item,Distinct from the Spirit-Nourishing Pill (蕴神丹).
 托,shill,term,A person secretly hired by an auction house to place fake bids and drive up prices.
 青灵丹,Qingling Pill,item,"A third-rank spiritual pill commonly used among Foundation Establishment cultivators, refined from selected spiritual herbs."
 合气散,Gathering Qi Powder,item,A fourth-rank spiritual pill commonly used among Foundation Establishment cultivators.
 须弥石,Meru stone,item,A precious and rare crafting material required by Li Yi.
 金色令牌,golden token,item,A golden token given to Li Yi by Su Mei'er that serves as a VIP pass for discounts at the Four Seas Commerce Association.
-灵茶,spirit-mist tea,item,A spiritual tea offered by Su Mei'er to guests at the Four Seas Commerce Association.
 魅影,Meiying,character,"Female, a Golden Core stage female cultivator who serves Su Mei'er and investigates intelligence."
 公输家,Gongshu family,organization,A family from the State of Qin connected to the release of the Spirit-Nourishing Pills and hunted by Su Mei'er's faction.
 天涯海阁,Tianya Pavilion,organization,An organization in the East Sea associated with Ouyang Lingruo.
@@ -439,7 +432,7 @@ term_zh,term_en,category,notes
 魅影幻神,Meiying Illusion Divine Art,skill,A mental or illusion technique used by Su Mei'er that can entrance cultivators.
 秦国,State of Qin,place,A state or country where the escaped demonic phantom and some demonic cultivators have fled.
 秦王,King of Qin,character,"Male, an ambitious ruler of the State of Qin who makes contact with the escaped demonic phantom."
-东洲修仙界,East China cultivation world,term,The broader regional realm of immortal cultivation where sects and states interact.
+东洲修仙界,East Continent cultivation world,term,The broader regional realm of immortal cultivation where sects and states interact.
 七大圣宗,seven sacred sects,organization,"A group of seven major and prestigious sects in the East China cultivation world, including Tianya Pavilion."
 封魔之战,War of Sealing Demons,term,An ancient war that took place many years ago involving the sealing of demonic forces.
 火红色的小舟,fiery-red small boat,item,A magical tool crafted for Li Yi by Zhang Tie.
@@ -454,11 +447,11 @@ term_zh,term_en,category,notes
 墨离,Mo Li,character,"Male, late-stage Foundation Establishment cultivator and elder of Heaven's Craft Gate who is the grandfather of Mo Qingyu. Addressed as 'Senior Brother Mo Li' by Li Yi."
 黑色甲卫,black armored guards,creature,Puppet guards summoned by Mo Li that hold black longbows.
 青铜甲卫,bronze armored guards,creature,Puppet guards summoned by Mo Li that wield long sabers and possess wings on their backs.
-火羽扇,"fire-attribute spirit tool, the cyan fan",item,A high-grade fire-attribute spirit tool in the form of a red feather fan used by Mo Li.
+火羽扇,fire-feather fan,item,"A fire-attribute spirit tool, a fan; not the cyan fan (青风扇)."
 阴阳神瞳,Yin-Yang Divine Pupils,skill,A powerful divine ability cultivated by Mo Li using spiritual sense.
 灭魂神光,Soul-Extinguishing Divine Light,skill,A powerful divine light attack unleashed by Mo Li's divine pupil.
 噬神蛊,God-Devouring Gu,creature,A legendary gu insect capable of lodging within a cultivator's divine sense and devouring their spiritual awareness.
-银色人影 / 银甲卫,silver figure / black armored guards,character,A puppet or silver-armored guard wielding a long spear that obeys the Gongshu family and can easily kill Foundation Establishment cultivators.
+银色人影 / 银甲卫,silver figure / silver armored guards,character,A puppet or silver-armored guard wielding a long spear that obeys the Gongshu family and can easily kill Foundation Establishment cultivators.
 公输野,Gongshu Ye,character,"Male, a late-stage Foundation Establishment cultivator with a goatee, belonging to a branch family of the Gongshu family and acting as a traitor against Mo Li."
 墨门,Mo clan,organization,A clan or faction associated with Mo Li's lineage.
 公输天,Gongshu Tian,character,"Male, a branch family member and disciple of Mo Li's father who betrayed the master to seize the position of family head."
@@ -466,7 +459,6 @@ term_zh,term_en,category,notes
 公输衡,Gongshu Heng,character,"Male, a member of the Gongshu family who accompanies the bearded old man in pursuing Mo Qingyu."
 遁灵梭,spirit-escaping shuttle,item,A fast-flying cyan shuttle used by Gongshu Xue to chase Li Yi.
 金色的阵旗,golden array flag,item,An array flag used by Li Yi to set up an array in the mountain valley.
-青衣女子,young woman in blue,character,"Female, a Golden Core stage cultivator belonging to the Four Seas Commerce Association who saves Mo Qingyu and seeks the Yin-Yang Divine Pupils."
 山羊胡老者,bearded old man,character,"Male, a late-stage Foundation Establishment cultivator belonging to the Gongshu family of the State of Qin who pursues Mo Qingyu."
 红脸汉子,red-faced man,character,"Male, a red-faced cultivator belonging to the Gongshu family of the State of Qin who assists in pursuing Mo Qingyu."
 金甲傀儡 / 金色甲卫,golden armored guards,creature,Legendary puppets capable of rivaling the Nascent Soul realm.
@@ -475,7 +467,7 @@ term_zh,term_en,category,notes
 金元丹,Golden-Origin Pill,item,A precious medicinal pill that helps Foundation Establishment cultivators advance to the Golden Core stage.
 《傀儡真经》,Puppet True Classic,item,A high-tier puppet crafting text obtained by Li Yi from Heaven's Craft Gate's Scripture Pavilion.
 《破阵书》,Break-Array Book,item,An array text focused on array-breaking techniques obtained by Li Yi from the Scripture Pavilion.
-归元丹,Spirit-Returning Pill,item,A fourth-rank medicinal pill capable of increasing a cultivator's cultivation.
+归元丹,Origin-Returning Pill,item,Fourth-rank pill that raises cultivation. Distinct from the Spirit-Returning Pill (回灵丹).
 敛息丹,Breath-Hiding Pill,item,A fourth-rank spiritual pill used to completely conceal a cultivator's magical power aura.
 赵家,Zhao family,organization,An immortal cultivation clan backed by a Golden Core cultivator that holds a grudge against Li Yi.
 郢都,Yingdu,place,"The imperial capital of the State of Chu, situated in the central-western region along the banks of the Tianshui River."
@@ -488,7 +480,7 @@ term_zh,term_en,category,notes
 金元提炼秘法,Golden-Origin refining secret art,skill,"A secret art obtained by an elder of Han Qi's family from a slaughtered imperial Golden Core cultivator, allowing the use of seventh-tier demonic beast demonic cores to refine Golden-Origin essence instead of a human golden core."
 南荒,Southern Wilderness,place,A wild region in the cultivation world known for harboring many seventh-tier demonic beasts.
 十万大山,Hundred Thousand Mountains,place,A vast mountain range located in the Southern Wilderness where many seventh-tier demonic beasts reside.
-《乙木炽焰诀》,Withered Wood Art,skill,A top-tier fire-wood dual-attribute cultivation manual of the Tianyue Sect practiced by Li Haoran.
+《乙木炽焰诀》,Yimu Blazing Flame Art,skill,Distinct from the Withered Wood Art (枯木功). Verify against the source chapters.
 陈南,Chen Nan,character,"Male, head of the Chen family, father of the ninth and sixth sons killed by Li Yi."
 金大山,Jin Dashan,character,"Male, a stout cultivator who organizes a gambling pool for the duel between Li Yi and Chen Nan."
 大五行破禁术,Great Five-Elements Barrier-Breaking Technique,skill,A specialized five-element barrier-breaking technique mentioned by Ouyang Lingruo.
@@ -497,7 +489,7 @@ term_zh,term_en,category,notes
 幻阵,illusion array,term,An array type suggested by Liu Yunfei to layer over the Eight-Gate Golden Locking Array for concealment.
 土遁术,Earth-Escaping Talisman arts,skill,Earth-escaping spell or technique utilized by the strange little beast.
 楚熊元,Chu Xiongoren,character,"Male, head of the Chu family and late Golden Core stage cultivator."
-楚天明,Tianming,character,"Male, a member of the Chu family mentioned during the clan meeting."
+楚天明,Tianming,character,"Chu Tianming / Prince Tianming. Chapters 1-200 use ""Tianming""."
 秦昊,Qin Hao,character,"Male, crown prince of the State of Qin who wishes to marry Chu Yuanlan and possesses the Triple-Sun constitution and fire-spirit roots."
 《阴阳乾坤诀》,Yin-Yang Qiankun Art,skill,"A legendary cultivation manual praised by the ancestors of the Chu family, practiced together by couples."
 冰魄之体,Ice-Soul physique,term,A special physical constitution possessed by Chu Yuanlan.
@@ -508,8 +500,7 @@ term_zh,term_en,category,notes
 五色石头,five-colored stone,item,A man-height stone inside the imperial underground palace protected by a five-colored barrier.
 五色光罩,five-colored barrier,term,A powerful defensive barrier protecting treasures inside the imperial underground palace.
 五色小镜子,small five-colored mirror,item,A small mirror magic tool used by Ouyang Lingruo to attack the five-colored barrier.
-黄衣老者,gray-robed elder,character,"Male, an unnamed elder in the imperial palace who flies up to investigate the tremor caused by Ouyang Lingruo."
-五光神镜,Five-Light Mirror,item,"A magic treasure belonging to the Chu family ancestor, currently in the possession of Ouyang Lingruo."
+黄衣老者,yellow-robed elder,character,"Male, an unnamed elder in the imperial palace who flies up to investigate the tremor caused by Ouyang Lingruo."
 青山,cyan mountain,item,A large mountain-shaped magic tool used by Ouyang Lingruo to attack opponents.
 颠倒五行大阵,Inverted Five-Elements Array,term,A powerful defensive array deployed by the Chu family's Sixth Elder and junior cultivators outside the imperial palace.
 青色玉如意,cyan jade ruyi,item,A magic tool used by the middle-aged Golden Core elder for protection.
@@ -518,10 +509,8 @@ term_zh,term_en,category,notes
 红色的小刀,small red blade,item,A magical treasure used to attack Ouyang Lingruo.
 乳白色液体,milky-white liquid,item,A liquid consumed by Ouyang Lingruo from a small jade bottle to quickly recover her strength.
 小玉瓶,small jade bottle,item,A small bottle containing milky-white restorative liquid used by Ouyang Lingruo.
-乾坤万象图,scroll of seas and mountains,item,A powerful scroll magic treasure possessed by Ouyang Lingruo.
-青铜飞车,bronze chariot,item,A puppet flight vehicle crafted by the Gongshu family possessing extreme speed.
+青铜飞车 / 青铜马车,bronze chariot,item,A puppet flight vehicle crafted by the Gongshu family possessing extreme speed.
 影卫,shadow guards,character,Guards belonging to the Qin family who protect Qin Hao.
-青铜马车,bronze chariot,item,Alternative reference to the bronze chariot used by Qin Hao and Chu Yuanlan.
 赤焰镜,Scarlet Flame Mirrors,item,Three fiery-red mirrors used by the white-robed youth to defend against Li Yi's flying swords.
 紫色小壶,small purple pot,item,A flat purple pot featuring three fiery-red suns and a golden fire crow used to release the Three-Sun Demonic Flames.
 三阳魔焰,Three-Sun Demonic Flames,term,A terrifying demonic fire released by the white-robed youth that can melt magic tools and burn targets to ashes.
@@ -542,7 +531,7 @@ term_zh,term_en,category,notes
 战部,combat division,organization,"A specialized military force composed entirely of cultivators organized, drilled, and trained for battle under a commander."
 血剑营,Blood Sword Camp,organization,"A combat division led by Wei Ran, consisting of over thirty Foundation Establishment and five hundred Qi Condensation cultivators."
 青云,Qingyun,character,"Male, an uncle-master sent to the Southern Wilderness mentioned by Han Ze."
-阳道友,Fellow Daoist Yang,character,"Male, a red-haired Golden Core cultivator stationed in the underground secret chamber."
+阳道友,Fellow Daoist Yun,character,"Same man as the Golden Core cultivator surnamed Yun (云姓金丹期修士). ""Yang"" was a mistake; use Yun."
 南荒森林,Southern Wilderness forest,place,"A boundless, spirit-rich primordial forest inhabited by numerous spiritual herbs and high-tier demonic beasts."
 十级妖兽,tenth-tier demonic beast,creature,A powerful demonic beast classification equivalent to a Nascent Soul cultivator.
 梁琦,Liang Qi,character,"Male, middle-stage Foundation Establishment cultivator and leader of the Blood Sword Camp."
@@ -551,7 +540,7 @@ term_zh,term_en,category,notes
 三才剑阵,Three-Talent Sword Array,term,A sword array deployed by multiple Blood Sword Camp cultivators working in unison.
 黑色飞叉,black flying fork,item,"A magical tool exuding a chilling, ghostly aura wielded by the burly man in black."
 鬼头叉,ghost-head forks,item,Gloomy magic tools used by the four opposing rogue cultivators.
-绿色青年,green-robed youth,character,"Male, a somewhat sinister-looking rogue cultivator at the leader position who commands the flying centipede."
+绿色青年 / 绿衣男子,green-robed youth,character,"Male, a somewhat sinister-looking rogue cultivator at the leader position who commands the flying centipede."
 飞天蜈蚣,flying centipede,creature,A sixth-tier demonic centipede possessing a pair of wings and capable of spewing toxic mist that corrodes magic tools.
 吴师兄,Senior Brother Wu,title,Title used by the red-robed cultivator to address the green-robed youth who commands the flying centipede.
 吴峰,Wu Feng,character,"Male, a rogue cultivator at the leader position who commands the flying centipede and possesses a defensive inner armor."
@@ -559,7 +548,6 @@ term_zh,term_en,category,notes
 毒烟小鼎,poisonous smoke tripod,item,"A small tripod used to release poisonous smoke, previously targeted by Mo Li's subordinates."
 黑色罐子 / 黑色陶罐 / 黑罐,black jar / black earthen jar,item,A middle-grade magic tool obtained by Li Yi that is capable of absorbing toxic vapors.
 散魂散,Soul-Dispersing Powder,item,A rare and precious poison capable of corroding a cultivator's spiritual sense.
-绿衣男子,green-robed youth,character,"Male, a rogue cultivator or member of the Blood Poison Cult who deploys the Hundred-Poison Array against Li Yi."
 绿色小幡 / 毒灵幡,small green banner / Poison-Spirit Banner,item,A magic tool used by the green-robed youth featuring a black scorpion pattern to absorb toxic vapors.
 碧灵万毒珠,Biling Myriad-Poison Bead,item,A legendary green bead that can devour poison spirits and emerges from the exploded black jar.
 雷遁符,lightning-escape talisman,item,"A rare talisman possessed by the green-robed youth that grants the ability of lightning-escape, comparable to instant teleportation."
@@ -579,7 +567,7 @@ term_zh,term_en,category,notes
 离国,State of Li,place,A neighboring country of the State of Chu.
 姜国,State of Jiang,place,A neighboring country of the State of Chu.
 留影石,projection talismans,item,"Magical stones or talismans used to record and transmit visual events, such as battles."
-寒髓果,cold mist grass,item,"A primary spiritual herb seedling obtained by Li Yi, used as the main ingredient for refining Golden-Origin Pills."
+寒髓果,cold marrow fruit,item,Not cold mist grass (寒雾草); earlier glossary entry was wrong.
 天星草,star-heaven grass,item,A sixth-grade spiritual herb that is the final primary ingredient needed by Li Yi to refine Golden-Origin Pills.
 筑基后期巅峰,peak of the late stage of Foundation Establishment,term,The high cultivation state reached by Li Yi just before the perfection of the Foundation Establishment stage.
 尸阴秘典,Corpse Yin Secret Classic,skill,A manual found in the blue-robed youth's storage pouch containing corpse-refining techniques utilized by Li Yi.
@@ -591,7 +579,7 @@ term_zh,term_en,category,notes
 银色甲卫,silver armored guards,creature,Silver-armored puppet guards controlled by Li Yi in combat.
 阴风狼,Nether-Wind Wolf,creature,"A seventh-tier demonic beast possessing extremely fast movement and escaping speed, encountered by Li Yi in Starry Gorge."
 寒灵,Hanling,creature,The name given by Li Yi to the eight-winged cold serpent after subduing it as his spirit beast.
-冰髓果,cold mist grass,item,"A sixth-grade spiritual herb and ice-attribute spiritual fruit that grows near the cold pool, used as a primary ingredient for refining Golden-Origin Pills."
+冰髓果,ice marrow fruit,item,Not cold mist grass (寒雾草); earlier glossary entry was wrong.
 蓝色小印,small blue seal,item,A magic treasure enclosed within a blue light ball that serves as the core of the restriction guarding the cave entrance.
 玄冰洞,profound-ice cave,place,A massive cavern carved entirely out of white profound-ice located at the bottom of the deep abyss.
 假婴,false core,term,"A cultivation realm or stage mentioned by the remnant soul, positioned just a step away from condensing a Golden Core."
@@ -604,7 +592,7 @@ term_zh,term_en,category,notes
 幽冥血河,Nether-Ming Blood River,place,"A unique blood-colored subterranean river deep within the Southern Wilderness formed from ancient battlefield blood, baleful Qi, and toxic vapors."
 魔云十八窟,Eighteen Demonic Cloud Caves,place,The eighteen main entrances to the Nether-Ming Blood River that are heavily guarded by the Blood Ghost Sect and Holy Church.
 阴煞窟,Yin-Nether Cave,place,A perilous cave located deep within the Southern Wilderness filled with baleful Qi and ghostly winds.
-离火珠,True-Fire Bead,item,A rare fire-attribute treasure possessed by Ouyang Lingruo that contains true-fire essence and repels Yin-nether baleful Qi.
+离火珠,Li-Fire Bead,item,A rare fire-attribute treasure possessed by Ouyang Lingruo that contains true-fire essence and repels Yin-nether baleful Qi.
 血莲子,blood lotus seed,item,A precious lotus seed from the Nine-Nether Blood-Soul Lotus that enhances a cultivator's divine sense and increases core-formation success rates.
 煞魂兽,nether-spirits,creature,"A special entity formed by the coagulation of baleful Qi and lingering divine souls in the Yin-Nether Cave, possessing low intelligence and nearly indestructible vitality."
 煞妖,baleful demons,creature,Demonic creatures in the baleful mist that cultivate by absorbing baleful Qi.
@@ -627,7 +615,6 @@ term_zh,term_en,category,notes
 老龟 / 龟爷,Old Turtle,character,"Male, a tenth-tier transformed demonic beast with a black turtle shell who refers to himself as 'Old Turtle' (龟爷)."
 金色大棍 / 金色巨棍 / 金色长棍,golden iron staff,item,A powerful golden staff weapon wielded by the transformed demonic beast.
 双头四臂的古魔虚影 / 古魔虚影,ancient demonic phantom,creature,A towering ten-zhang-tall phantom with two heads and four arms summoned by the demonic remnant soul using true demonic Qi.
-黑色乌龟壳 / 龟壳,black turtle shell,item,A turtle shell worn on the back of the transformed green-robed demonic beast.
 白三浅,Bai Sanqian,character,"Male, a middle-aged white-robed cultivator who wields a halberd, possesses a half-step or similar powerful cultivation level, and double-crosses the green-robed youth."
 南霸天,Nan Batian,character,"Male, a leader of the Heavenly Demon Sect mentioned in the chapter."
 向道友,Fellow Daoist Xiang,character,"Male, a cultivator belonging to the demonic factions who pursues Bai Sanqian alongside the demonic phantom."
@@ -636,7 +623,7 @@ term_zh,term_en,category,notes
 任前辈,Senior Ren,title,An honorific used by a Golden Core stage cultivator to refer to the black-robed Nascent Soul stage cultivator of the Holy Church.
 灵兽袋,spirit beast bag,item,A specialized pouch used by cultivators to store and transport demonic beasts.
 黄色豹子 / 黄风豹,yellow leopard / yellow wind leopard,creature,"An eighth-tier demonic beast in the form of a leopard, released by the black-robed cultivator to chase Li Yi."
-黑色玄水阴雷,black profound water underworld mines,item,Explosive magic items deployed by Ouyang Lingruo using the scroll of seas and mountains to disrupt pursuers.
+黑色玄水阴雷,Black Profound-Water Underworld Thunder,item,Explosive magic items deployed by Ouyang Lingruo using the scroll of seas and mountains to disrupt pursuers.
 血色小幡,small blood-colored banner,item,A magic tool used by the blood-robed cultivator during the pursuit.
 九宫须弥剑阵,Nine Palaces Sumeru Sword Array,skill,"A sword array deployed by Li Yi, currently at the first layer."
 血影分身 / 血影,blood shadow avatar / blood shadow,character,"Male, avatar of the Blood Ghost Sect master, at the Golden Core realm, addressed as 'Your Excellency' or 'Junior' by Li Yi."
@@ -649,7 +636,7 @@ term_zh,term_en,category,notes
 七大圣地,seven great sacred lands,organization,"One of the prominent factions in the cultivation world, to which Tianya Pavilion belongs."
 东洲,East Continent,place,A region in the cultivation world where the Four Seas Commerce Association is the premier trade guild.
 大人,Your Excellency,title,An honorific used by the demonic and Nascent Soul cultivators to address the powerful phantom.
-九品灵药,ninth-rank spiritual herbs,item,High-tier spiritual herbs offered to the phantom to use for his recovery.
+九品灵药,ninth-grade spiritual herbs,item,High-tier spiritual herbs offered to the phantom to use for his recovery.
 阴阳剑意,Yin-Yang sword intent,skill,"A unique sword intent formed after Li Yi's sword intent was strengthened and transformed by the Yin-Yang Divine Pupils, split into eighteen distinct blades."
 天海阁,Tianai Pavilion,organization,"An alternative or variant name for Tianya Pavilion, one of the seven sacred sects."
 合欢宗,Yin-Yang Joy-Harmonizing Sect,organization,A demonic sect known for lewd and insidious techniques and poisons like the Yin-Yang Joy-Harmonizing Powder.
@@ -657,7 +644,6 @@ term_zh,term_en,category,notes
 第二层剑阵,second-layer sword formation,skill,"A sword formation technique utilized by Li Yi, generating around two hundred sword lights."
 血煞阴雷,blood-searing divine lightning beads,item,Three dark red-and-black round beads used by a Golden Core cultivator to defile and corrode magic treasures.
 两座小山 / 迷你小山,two miniature mountains,item,Magic treasures belonging to Ouyang Lingruo that take the form of two miniature mountains.
-合欢散,Yin-Yang Joy-Harmonizing Powder,item,A lewd poison used by the Yin-Yang Joy-Harmonizing Sect.
 风遁术,wind-escape technique,skill,A high-speed movement technique used by Li Yi and the eight-winged cold serpent.
 筑基期大圆满,Great Perfection of the Foundation Establishment stage,term,A high cultivation level just one step away from the Golden Core stage.
 金元丹的丹方,formula for the Golden-Origin Pill,item,A recipe or formula used to brew Golden-Origin Pills.
@@ -711,7 +697,7 @@ term_zh,term_en,category,notes
 张兄,Brother Zhang,title,Title used by Li Yi addressing Zhang Tie.
 霍师兄,Senior Brother Huo,title,Title used by Fire Spirit Valley elders referring to the senior brother who is guarding the purgatory.
 海外,overseas,place,A region mentioned by Zhang Tie as a place to escape the pursuit of the five major cultivation sects.
-洞府,immortal cave,place,"A secret dwelling or cave used by cultivators for cultivation and refuge, located in the State of Tianfeng."
+洞府,cave abode,place,"Cultivator's dwelling carved into a mountain or rented in a city. Always ""cave abode"", never ""immortal cave""."
 殷天意,Yin Tianyi,character,"Male, one of the four Nascent Soul stage cultivators of Heaven's Craft Gate who has a grudge against Dongfang Bai, addressed as 'senior brother' by his fellow disciple."
 闫道友 / 闫姓修士,Fellow Daoist Yan / Yan-named cultivator,character,"Male, a late-stage Golden Core cultivator from Tianyue Sect known as a peacemaker and leader of the hunting party, addressed as 'Fellow Daoist Yan' or 'leading old man'."
 雪仙子,Fairy Xue,character,Female cultivator among the hunting party who expresses skepticism about the heaven-secret diviners.
@@ -727,7 +713,7 @@ term_zh,term_en,category,notes
 伪金丹,pseudo-golden core,term,A peculiar state where a cultivator's golden core and true yuan coexist because the core condensation was only partially completed.
 背刀大汉,sabre-wielding man,character,"Male, one of the three Golden Core cultivators hunting Li Yi, addressed as a burly sabre-wielding man."
 天机师,Heaven's Secrets Masters,term,Individuals skilled in divination and calculation of heavenly secrets.
-青衣老者,old man in gray robes,character,"Male, a Golden Core cultivator from Heaven's Craft Gate, also referred to as an old man."
+青衣老者,elder in blue,character,"Male, a Golden Core cultivator from Heaven's Craft Gate, also referred to as an old man."
 雷翼虎 / 雷翼虎傀儡,thunder-winged tiger,creature,An eighth-tier thunder-attribute puppet beast belonging to Heaven's Craft Gate capable of thunder concealment.
 巫煞锤,Blood Fiend Hammer,item,"An ancient treasure emitting a terrifying baleful aura, belonging to the burly man from the Divine Saber Sect."
 赤炎雷,Scarlet Flame Thunder,item,"A sect secret treasure in the form of a crimson bead dancing with silvery electric arcs, brought by the Fire Spirit Valley cultivator."
@@ -737,7 +723,7 @@ term_zh,term_en,category,notes
 神刀宗的大汉,burly man of the Divine Saber Sect,character,"Male, a member of the Divine Saber Sect who escaped from Li Yi, addressed as the burly man."
 徐寿,Xu Shou,character,"Male, an early-stage Golden Core refined youth holding an eight-cornered compass and the Qin King Decree, in charge of affairs in the State of Chu."
 秦王令,Qin King Decree,item,"A golden token bearing the character for 'Qin' in the center, granted by the King of Qin and giving supreme authority over affairs in the State of Chu."
-徐先生,Senior Xu / Fellow Daoist Xu,title,Titles used by Qin Hao to address the refined youth sent by the King of Qin.
+徐先生,Senior Xu,title,Titles used by Qin Hao to address the refined youth sent by the King of Qin.
 血宗主,Sect Master Blood,title,Title used for Blood Li by the black-robed cultivators.
 万门主,Sect Master Wan,title,Title used for the contemporary cultivator and master of the Blood Poison Cult.
 碧云山,Biyun Mountain,place,A mountain location where Liu Yunfei set up the Cloud Sea Array and where Zhang Tie and Li Yi stay.
@@ -753,8 +739,7 @@ term_zh,term_en,category,notes
 四阶傀儡,fourth-tier puppet,item,"A puppet whose full-strength strike can rival the attack of a Foundation Establishment cultivator, awarded to the first-place winner of the sect sparring tournament."
 三阶的傀儡 / 三阶傀儡,third-tier puppet,item,"A puppet possessing the strength of a late Qi Condensation cultivator going all out, awarded to cultivators ranking from tenth to fiftieth place."
 小老头,little old man,character,"Male, a somewhat vulgar and money-grubbing task hall official and senior figure who warns Li Yi and offers to secure a Foundation Establishment pill for him."
-墨师姐,Senior Sister Qingyu,title,Form of address used by Li Yi for Mo Qingyu.
-血衣青年,blood-robed youth,character,"Male, a cultivator in conflict with Li Yi, opponent using a black mountain talisman treasure and blood-colored banner."
+墨师姐,Senior Sister Mo,title,Form of address for Mo Qingyu.
 紫色巨刃 / 紫色短刃 / 紫色电刃,purple giant blade,item,A purple blade talisman treasure used by Li Yi.
 紫色小幡,purple small banner,item,A small banner item belonging to the blood-robed youth.
 儒雅中年人,refined middle-aged man,character,"Male, a cultivator fighting alongside the old man in gray robes."
@@ -765,3 +750,6 @@ term_zh,term_en,category,notes
 太子殿下 / 金袍修士,Crown Prince / gold-robed cultivator,character,"Male, a crown prince and gold-robed cultivator allied with the Gongshu family against Li Yi and the sects, addressed as ""Your Highness"" (太子殿下) or ""gold-robed cultivator""."
 十二玄傀大阵,Twelve Profound Puppet Formation,term,The ancestral grand formation of the State of Qin's Gongshu family that traps enemies and supplies spiritual power to puppets.
 破阵符,barrier-breaking talisman,item,A special five-colored talisman obtained by Liu Yunfei from an ancient immortal cave that can break formations.
+神识,divine sense,term,"Cultivator's perception and mind-sense projected outward. Always ""divine sense"" (not ""spiritual sense"")."
+灵气,spiritual Qi,term,"Ambient energy. Capital Q: ""spiritual Qi""."
+灵药,spiritual herbs,item,"Always ""spiritual herb(s)"", not ""spirit herb""."
