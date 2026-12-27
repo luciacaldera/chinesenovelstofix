@@ -30,7 +30,7 @@ term_zh,term_en,category,notes
 臭肺,Stinking Lung,term,The seventh of the human body's seven souls.
 散人境,Free Person Realm,title,The first realm of immortal cultivation.
 李二,Li Er,character,"Male, a servant couple who manage the kitchen at Ever-Green Temple."
-大离朝,Daying Dynasty,organization,"The dynasty where Ever-Green Temple resides, established five hundred years ago."
+大离朝,Great Li Dynasty,organization,"The dynasty where Ever-Green Temple resides, established five hundred years ago."
 长河县,Changhe County,place,A small territory or county where Ever-Green Temple is located.
 十万大山,Hundred Thousand Mountains,place,"An alternate moniker for the Southern Wasteland, consisting of layered and endless mountain ranges."
 不老青松图,Ageless Green Pine Manual,skill,The foundational cultivation scripture passed down in Ever-Green Temple.
@@ -51,28 +51,28 @@ term_zh,term_en,category,notes
 仙器,immortal artifacts,item,The highest tier of magical instruments.
 祖窍,ancestral aperture,term,An aperture in the body/mind associated with the divine soul that cultivators open.
 黑颈鹤,black-necked cranes,creature,A flock of birds raised at Ever-Green Temple.
-化龙劲,dragon-transforming power,skill,A martial strength condensed through the blood-replacement secret technique of the Dragon-Transforming Mortal-Shedding Art.
+化龙劲,dragon-transforming force,skill,A martial strength condensed through the blood-replacement secret technique of the Dragon-Transforming Mortal-Shedding Art.
 龙虎抱丹功,Longhu Pellet-Forming Manual,skill,"A martial arts manual created by Zhang Chunyi, encompassing the Tiger Demon Body-Tempering Fist, Dragon-Transforming Mortal-Shedding Art, and Subduing Dragon and Taming Tiger Method."
 化龙蜕凡术,Dragon-Transforming Mortal-Shedding Art,skill,A blood-replacement secret technique that can condense dragon-transforming power.
 降龙伏虎法,Subduing Dragon and Taming Tiger Method,skill,A pill-forming secret technique used to subjugate Qi and blood.
 黑羽鹰,dark-feathered hawk,creature,"A demonic hawk with a wingspan of nearly ten meters and wings hard as steel, refined by Zhou Xian."
 迎松院,Welcoming Pine Courtyard,place,A courtyard inside Ever-Green Temple where guests are received.
 周显,Zhou Xian,character,"Male, third steward of the Pingyang Zhang family and senior matron's confidant, a strength-refining martial artist and a cultivator who has unlocked a single soul."
-大夫人,senior matron,title,An honorific title used for the head matron of the Pingyang Zhang family.
+大夫人,First Madam,title,An honorific title used for the head matron of the Pingyang Zhang family.
 云雾妖,cloud-and-mist demon,creature,A newly born demonic entity sent by the senior matron as a gift for Zhang Chunyi.
 小云雨术,Lesser Cloud-Rain Incantation,skill,A spell technique whose manual was given to Zhang Chunyi by the senior matron.
 迷雾草,mist-grass,item,A first-rank spiritual herb.
 宁神香,calming incense,item,A first-rank spiritual incense.
 玉髓果,jade marrow fruit,item,A second-rank spiritual fruit.
-收妖袋,spirit-beresting bag,item,A specialized magical instrument used by immortal cultivators to store demonic entities or inanimate objects using divine sense.
+收妖袋,demon-capturing pouch,item,A specialized magical instrument used by immortal cultivators to store demonic entities or inanimate objects using divine sense.
 周管家,Steward Zhou,title,"Title used to address Zhou Xian, the third steward of the Pingyang Zhang family."
 四爷,Fourth Master,title,An honorific title used by Zhou Xian to address Zhang Chunyi.
 四公子,fourth young master,title,A title used by Zhou Xian and others to refer to Zhang Chunyi.
 鹤园,Crane Garden,place,A location at Ever-Green Temple where black-necked cranes are raised.
 周暮雪,Zhou Muxue,character,"Female, the senior matron of the Pingyang Zhang family and stepmother of Zhang Chunyi."
-平阳郡,Pingyang County,place,A county under the Daying Dynasty where the Pingyang Zhang family resides.
+平阳郡,Pingyang Commandery,place,A county under the Daying Dynasty where the Pingyang Zhang family resides.
 张太平,Zhang Taiping,character,"Male, an ancestor of the Pingyang Zhang family who once followed the founding emperor of the Daying Dynasty."
-大离太祖,founding emperor of the Daying Dynasty,character,"Male, the founding emperor of the Daying Dynasty whom Zhang Taiping once followed."
+大离太祖,founding emperor of Great Li,character,"Male, the founding emperor of the Daying Dynasty whom Zhang Taiping once followed."
 红云,Hongyun,creature,A cloud-and-mist demon given to Zhang Chunyi by the senior matron and subsequently named by him.
 聚水,Gathering Water,term,A lower-grade spell seed possessed by Hongyun that gathers moisture existing between heaven and earth to form rain.
 驱雾,Driving Fog,term,A lower-grade spell seed possessed by Hongyun that drives away mist between heaven and earth.
@@ -82,7 +82,7 @@ term_zh,term_en,category,notes
 卧虎吐纳术,Couching Tiger Breathing Technique,skill,A breathing technique of the Pingyang Zhang family suitable only for tiger-type demons.
 大青岩,Great Azure Rock,place,A location on Pine Smoke Mountain where Ever-Green Temple is situated.
 张铁牛,Zhang Tieniu,character,"Male, a menial laborer at Ever-Green Temple who feeds birds in the Crane Garden."
-练力境,Free Person Realm,title,Alternative or equivalent term used in the text referring to the martial strength stage corresponding to lesser demons.
+练力境,Strength Refinement,title,Alternative or equivalent term used in the text referring to the martial strength stage corresponding to lesser demons.
 小妖,lesser demons,creature,"Demonic entities whose demonic power is thin like mist, corresponding to the Free Person Realm."
 大妖,major demons,creature,"Powerful demonic entities requiring a millennium of cultivation and whose demonic power is condensed like water, corresponding to the True Person Realm."
 妖王,demon kings,creature,Demonic entities ranked above major demons.
@@ -93,9 +93,9 @@ term_zh,term_en,category,notes
 狮心拳,Lion Heart Fist,skill,A martial arts boxing technique practiced by Zhao Shan that inherently possesses a burning attribute.
 蚀骨雨,Bone-Corroding Rain,skill,A lethal technique created by Zhang Chunyi by blending his hidden martial strength into rainwater and demonic arts to silently erode internal organs and bones.
 聂长亮,Nie Changliang,character,"Male, the eldest disciple of Changqingzi."
-练劲武者,strength-refining martial artist,title,A title referring to martial artists who have reached the strength-refining stage.
+练劲武者,force-refining martial artist,title,A title referring to martial artists who have reached the strength-refining stage.
 魄印,soul seal,item,A seal connecting a cultivator and their demon that allows the cultivator to draw upon the demon's strength.
-伏虎印,soul seal,skill,A soul secret technique used by Zhang Chunyi to help fortify his spirit.
+伏虎印,Tiger-Subduing Seal,skill,A soul secret technique used by Zhang Chunyi to help fortify his spirit.
 迷魂阵,maze array,other,An array set up in the bamboo grove that confuses the mind and five senses.
 小聚灵阵,minor gathering-spirit array,other,An array established within the courtyard that gathers spiritual energy.
 竹园,bamboo garden,place,"A courtyard at Ever-Green Temple featuring a bamboo grove, a spiritual spring, and a lotus pond."
@@ -108,7 +108,7 @@ term_zh,term_en,category,notes
 玉母经,Jade Mother Scripture,skill,"An immortal cultivation text related to earth masters, focusing primarily on the surveying of jade veins."
 长青子丹经,Changqingzi's Alchemical Scripture,skill,An alchemical heritage compiled by Changqingzi containing flame-control techniques and pill recipes.
 百草奇金录,Compendium of Hundred Herbs and Strange Metals,skill,An immortal cultivation text introducing common spiritual herbs and minerals.
-寻妖瞳,Seeking Demon Pupil,skill,A divine soul secret technique contained within the Ageless Green Pine Manual.
+寻妖瞳,Demon-Seeking Pupil,skill,A divine soul secret technique contained within the Ageless Green Pine Manual.
 鹤语丹,Crane Speech Pill,item,A pill recipe from the Crane-Rearing Scripture that increases the chance of a crane undergoing demonic transformation.
 地师,earth masters,title,"An auxiliary heterodox path of immortal cultivation involving geomancy, also known as geomancers."
 清风鹤,Breeze Crane,creature,A demonic entity with three hundred years of cultivation raised by Changqingzi.
@@ -118,26 +118,26 @@ term_zh,term_en,category,notes
 赤火炉,crimson-fire furnace,item,A lower-grade magical instrument alchemy furnace with eight Dharma restrictions left behind by Changqingzi.
 宝材,precious treasure material,item,"Materials of the fifth grade and above, superior to ordinary spiritual materials."
 呼风,Summoning Wind,skill,A middle-grade spell seed whose refining method requires a millennium-old wind-attribute avian's tail feather.
-牛角山,Niuqiao Mountain,place,"A mountain with twin peaks shaped like bull horns, located a hundred miles from Pine Smoke Mountain."
+牛角山,Oxhorn Mountain,place,"A mountain with twin peaks shaped like bull horns, located a hundred miles from Pine Smoke Mountain."
 回风谷,Wind-Return Valley,place,A deep valley between two peaks at the base of Niuqiao Mountain where fierce gales frequently blow.
 红鬃马,red-maned horse,creature,A horse ridden by Zhang Chunyi.
 血眸鹰,blood-eyed hawk,creature,"A wild hawk with grayish-black feathers, pale-yellow talons, and blood-red eyes used as a scout by bandits."
 血鹰盗,Blood Eagle Bandits,organization,A bandit gang with thousands of members roaming along the borders of Shaoyang County and the Hundred Thousand Mountains.
 血鹰令,blood-eagle token,item,The symbol of affiliation of the Blood Eagle Bandits.
-少阳郡,Shaoyang County,place,A border county under Queling Circuit that borders the Hundred Thousand Mountains.
-高阳郡,Gaoyang County,place,A county under Queling Circuit.
+少阳郡,Shaoyang Commandery,place,A border county under Queling Circuit that borders the Hundred Thousand Mountains.
+高阳郡,Gaoyang Commandery,place,A county under Queling Circuit.
 雀翎道,Queling Circuit,place,"An administrative region of the Daying Dynasty that includes Pingyang, Shaoyang, and Gaoyang counties."
 野民,wild folk,creature,"Alien tribes dwelling deep within the Southern Wasteland with formidable physiques and turbid souls, defined as non-humans by mainstream humanity."
 异人族,alien tribes,creature,The definition given by the human race to the wild folk of the Southern Wasteland.
 玉参丸,jade ginseng pill,item,A self-made pill crafted by Zhang Chunyi primarily using century-old wild ginseng.
-降龙印,dragon seal,skill,One of the two major divine soul secret techniques in the Free Person Realm passed down by the Supreme Dragon-Tiger View.
+降龙印,Dragon-Subduing Seal,skill,One of the two major divine soul secret techniques in the Free Person Realm passed down by the Supreme Dragon-Tiger View.
 刮骨风,Bone-Corroding Wind,skill,"A strange gale mastered by Hongyun through the spell seed of Gathering Wind, capable of absorbing metal Qi and acting sharp as a blade."
 法种·呼风,spell seed of Gathering Wind,skill,A middle-grade spell seed possessed by Hongyun that connects with strange gales between heaven and earth.
 春风,spring breeze,skill,One of the strange gales mastered by Hongyun that contains the vitality of spring.
 法种·聚雨,spell seed of Gathering Water,skill,A lower-grade spell seed possessed by Hongyun used for the Lesser Cloud-Rain Incantation.
 法种·驱雾,spell seed of Driving Fog,skill,A lower-grade spell seed possessed by Hongyun.
 太上丹经,Supreme Alchemical Scripture,skill,An alchemical heritage of Longhu Mountain located within the fire seed of The Heavenly Monarch Furnace.
-萃妖丹,Demonic Refining Pill,item,"A relatively common type of elixir whose primary ingredients are the flesh and blood of demonic entities, used to boost cultivation but prone to causing impure demonic power."
+萃妖丹,Demon-Refining Pill,item,"A relatively common type of elixir whose primary ingredients are the flesh and blood of demonic entities, used to boost cultivation but prone to causing impure demonic power."
 基础控火术,basic fire-control technique,skill,A foundational spell technique used for controlling flames during alchemy.
 太上丹经卷一,The First Volume of the Supreme Alchemical Scripture,skill,An alchemical heritage obtained by Zhang Chunyi after passing the test in The Heavenly Monarch Furnace.
 法种·铸武炉,Forging the Martial Furnace,skill,"An upper-grade spell seed condensed from fifty years of heart's blood and an inborn martial bone, which allows demonic entities to easily learn and assimilate martial arts."
@@ -148,7 +148,7 @@ term_zh,term_en,category,notes
 风刃,Wind Blade,skill,A wind-attribute lower-grade spell seed obtained from the Breeze Crane.
 风行,Wind Travel,skill,A wind-attribute lower-grade spell seed obtained from the Breeze Crane.
 大青山,Pine Smoke Mountain,place,"A large, famous mountain within Changhe County with hidden spiritual veins and demonic entities."
-青背熊,blue-backed bear,creature,A demonic bear renowned for its immense strength and pale cyan needle-like fur.
+青背熊,azure-backed bear,creature,A demonic bear renowned for its immense strength and pale cyan needle-like fur.
 熊力,Bear Strength,skill,A lower-grade spell seed obtained from the blue-backed bear that can add the strength of a bear to a demonic entity.
 裘衣,Fur Coat,skill,A lower-grade attribute-free defensive spell seed obtained from the blue-backed bear that allows a demonic entity to temper its fur for powerful defense.
 金须参,golden-bearded ginseng,item,"A variety of spiritual ginseng and a first-rank spiritual medicine whose roots resemble gold, capable of revitalizing blood energy and extending lifespan."
@@ -161,9 +161,9 @@ term_zh,term_en,category,notes
 敛息,Breath-Hiding,skill,An attribute-free lower-grade spell seed obtained from the Red-Crowned Serpent-Lizard used to conceal one's aura.
 舌剑,tongue sword,skill,A metal-attribute spell seed that uses metal Qi to temper the mouth and tongue to make them sharp as a sword.
 蛟首山,Dragon Head Mountain,place,"The central zone and highest peak area of Pine Smoke Mountain, named because it resembles the head of a coiled river dragon."
-一步青蛇,A-Step Blue Snake,creature,"A venomous serpentine demonic entity that evolved from a green-bamboo viper, known for its extreme speed and lethal poison."
+一步青蛇,One-Step Green Snake,creature,"A venomous serpentine demonic entity that evolved from a green-bamboo viper, known for its extreme speed and lethal poison."
 圆熊,round bear,creature,"A species of bear-like demonic beast that is plump and fond of bamboo, with some individuals capable of awakening ancient bloodlines."
-罴,xiong,creature,"An ancient fierce beast similar to a bear with twin wings on its back, capable of wielding thunder."
+罴,pi bear,creature,"An ancient fierce beast similar to a bear with twin wings on its back, capable of wielding thunder."
 方天画戟,fangtian painting halberd,item,"A three-meter-long purplish-black halberd with crescent-shaped blade edges and wrapped in lightning, used by Xiao Qianyu."
 三家四宗,Three Families and Four Sects,organization,Collectively refers to the seven first-rate factions beneath the Daying royal family that possess Yin God True Persons.
 兽王宗,Beast King Sect,organization,One of the four major sects whose foundational heritage involves cultivating and integrating with demonic beasts.
@@ -176,11 +176,11 @@ term_zh,term_en,category,notes
 贾似道,Jia Sidao,character,"Male, magistrate of Changhe County who comes from an humble background and entered the immortal path, addressed as Magistrate or Lord."
 孙不正,Sun Buzheng,character,"Male, the private secretary (master of letters) to Magistrate Jia Sidao who has served him for five years."
 张旭,Zhang Xu,character,"Male, a constable of Changhe County who delivers official documents to Ever-Green Temple. Referred to by his name and addressed as constable."
-荔枝树,litchi trees,plant,Two lush trees standing by the temple gates of Ever-Green Temple that sprout white flower buds early in spring.
+荔枝树,lychee trees,plant,Two lush trees standing by the temple gates of Ever-Green Temple that sprout white flower buds early in spring.
 除妖令,demon-slaying decree,term,"An official decree issued by the local government to local sects during demonic calamities, requiring them to hunt and slay demonic entities."
 除妖任务,demon-slaying task,term,A mission issued by the county yamen involving the extermination of demonic entities.
 奎灵道,Queling Circuit,place,"An administrative region of the Daying Dynasty that includes Pingyang, Shaoyang, and Gaoyang counties."
-白芷凝,White Zhining,character,"Female, eldest young lady of the Bai family, addressed as eldest miss by others, known for setting up a porridge stall to help refugees."
+白芷凝,Bai Zhining,character,"Female, eldest young lady of the Bai family, addressed as eldest miss by others, known for setting up a porridge stall to help refugees."
 仙来客栈,Xianlai Inn,place,The largest inn in Changhe County where Zhang Chunyi stays.
 药王帮,Medicine King Gang,organization,An organization founded by Nie Changliang that monopolizes seventy percent of the medicinal herb business in Changhe County.
 白家,Bai family,organization,One of the local influential families in Changhe County.
@@ -207,7 +207,7 @@ term_zh,term_en,category,notes
 第二魄印,second soul seal,item,Zhang Chunyi's second soul seal used to bind the white ape.
 仙姑,fairy maiden,character,"Female, a ghost entity residing in Old Wang Village who practices harvesting and supplementing on the villagers, referred to as fairy maiden."
 王家祖祠,Wang family ancestral hall,place,An ancestral hall located in the southeast corner of Old Wang Village.
-百炼,Blood-Bathing,skill,A medium-grade spell seed born along with the white ape's reshaped demonic bone. (Note: translated as Blood-Bathing in the text)
+百炼,Hundred-Refined,skill,A medium-grade spell seed born along with the white ape's reshaped demonic bone. (Note: translated as Blood-Bathing in the text)
 浴血,Blood-Bathing,skill,A medium-grade spell seed born along with the white ape's reshaped demonic bone.
 铜皮,Copper Skin,skill,A lower-grade spell seed born along with the white ape's reshaped demonic bone.
 铁骨,Iron Bone,skill,A lower-grade spell seed born along with the white ape's reshaped demonic bone.
@@ -235,7 +235,7 @@ term_zh,term_en,category,notes
 寇有波,Kou Youbo,character,"Male, the third chieftain of the Blood Eagle Bandits known as the Burrowing Leopard, responsible for overseeing the cold iron mining operation at Wolf Mountain."
 钻山豹,Burrowing Leopard,title,"An alias or moniker used for Kou Youbo, the third chieftain of the Blood Eagle Bandits."
 金须银皮鼠,golden-bristled silver-skinned rat,creature,"A massive demonic rat the size of a mountain leopard with golden bristles and silver skin, kept and pampered by Kou Youbo."
-聚义厅,Gathering Yamen,place,A hall at Wolf Mountain where the Blood Eagle Bandits hold banquets and meetings.
+聚义厅,Gathering Hall,place,A hall at Wolf Mountain where the Blood Eagle Bandits hold banquets and meetings.
 石大勇,Shi Dayong,character,"Male, a minor chieftain of the Blood Eagle Bandits who is killed during Zhang Chunyi's raid."
 青鳞独角马 / 青鳞马,green-scaled single-horned horse,creature,A demonic horse capable of fusing with water that attacks Zhang Chunyi.
 小寒雨,Lesser Chilly Rain,term,"One of the bizarre rains existing between heaven and earth, similar to strange gales like the spring breeze and the Bone-Corroding Wind."
@@ -300,7 +300,7 @@ term_zh,term_en,category,notes
 风狼,wind wolves,creature,Demonic wolf entities with wind-attribute abilities that attack Changhe County in packs.
 风行术,Wind Travel,skill,A spell technique used by the three-hundred-year-old wolf demon to provide speed and movement buffs to the entire wolf pack.
 朱红银毫笔,vermilion-bristled Silver Bristle pen,item,A pen held by Jia Sidao.
-法种·风隐,Wind Travel,skill,A spell seed possessed by the wolf demon that can mask aura and suppress sound.
+法种·风隐,Wind Concealment,skill,A spell seed possessed by the wolf demon that can mask aura and suppress sound.
 Bone-Corroding Wind: Threading Flowers Like Butterflies / 刮骨风·穿花蝴蝶,Bone-Corroding Wind: Threading Flowers Like Butterflies,skill,"An advanced variation of the Thousand-Cut Execution spell combined with divine soul threads, used by Zhang Chunyi to control wind blades with high precision and lethality."
 张宗主,Daoist Master Zhang,title,"An honorific title used by Jia Sidao, You Zhengquan, and Bai Tianfeng to address Zhang Chunyi as the head of Longhu Mountain."
 血猎,Blood Hunt,skill,A lower-grade spell seed possessed by wolf demons that allows the user to track targets by their bloody scent.
@@ -310,7 +310,7 @@ Bone-Corroding Wind: Threading Flowers Like Butterflies / 刮骨风·穿花蝴�
 燕尾雀,swallow-tailed finches,creature,Birds that stay in the pine branches while Zhuang Yuan reads.
 蜂鸟,hummingbirds,creature,Birds lingering in the branches of the pine trees.
 小学堂,small schoolhouse,place,A small school established on Longhu Mountain for the children of recruited menial laborers to read and study.
-下品灵石,lower-grade spiritual stones,item,"A form of currency used by cultivators, typically required around ten pieces to purchase a lower-grade magical instrument."
+下品灵石,lower-grade spirit stones,item,"A form of currency used by cultivators, typically required around ten pieces to purchase a lower-grade magical instrument."
 天婴夺灵法,Heavenly Infant Spirit-Seizing Method,skill,A secret manual obtained by Bai Tianfeng from his grand-uncle that allows the user to plunder the pristine soul essence of infants to forge the light of true nature and defy immortal aptitude.
 哑奴,mute slaves,character,Two unnamed mute elderly male servants carefully cultivated by Bai Tianfeng to guard his secret chamber.
 余供奉,Consultant Yu,character,"Male, a rogue cultivator recruited by Magistrate Jia Sidao to serve as a consultant in Changhe County, addressed as Consultant Yu."
@@ -333,14 +333,14 @@ Bone-Corroding Wind: Threading Flowers Like Butterflies / 刮骨风·穿花蝴�
 雪球,Snowball,character,"Female, a pet fox-dog raised by the noblewoman of the county yamen, which is actually the disguised wolf king."
 王医师,Physician Wang,character,"Male, a physician called upon to treat the injured fox-dog in the county yamen."
 春兰,Chunlan,character,"Female, a maidservant in the county yamen ordered to fetch Physician Wang."
-夏菊,Xiaoju,character,"Female, a maidservant in the county yamen ordered to boil hot water."
+夏菊,Xiaju,character,"Female, a maidservant in the county yamen ordered to boil hot water."
 狼王,wolf king,creature,A powerful silver-white wolf demon that fled Pine Smoke Mountain and disguised itself as a pet fox-dog in the county yamen to heal its soul wounds.
 珠兰院,Zhulan Courtyard,place,A courtyard located in the rear of the county yamen where the magistrate's wife resides.
 妖术·暴风之牙,spell of Storm Fang,skill,A spell used by the wolf king that combines the fury and sharpness of the wind.
 威慑,Deterrence,skill,A middle-grade spell seed possessed by true king demonic entities that can intimidate minds and enforce loyalty.
 伪王,false kings,creature,Demonic pack leaders that do not possess the Deterrence spell seed.
 真王,true kings,creature,Powerful demonic pack leaders possessing the Deterrence spell seed.
-风弹,Wind Blade,skill,A wind-attribute spell seed obtained from the wolf king's refined demonic corpse.
+风弹,Wind Bullet,skill,A wind-attribute spell seed obtained from the wolf king's refined demonic corpse.
 风盾,Wind Shield,skill,A wind-attribute spell seed obtained from the wolf king's refined demonic corpse.
 龙卷,Tornado,skill,A wind-attribute spell seed obtained from the wolf king's refined demonic corpse.
 百花巷,Hundred Flowers Alley,place,"An alley in Changhe County City where a secondary residence of the Bai family is located, named after the flowers planted there."
@@ -416,7 +416,7 @@ Bone-Corroding Wind: Threading Flowers Like Butterflies / 刮骨风·穿花蝴�
 清心雅苑,Pristine Heart Courtyard,place,A courtyard located in the west wing of the Zhang family estate prepared for Zhang Chunyi.
 张啸军,Zhang Xiaojun,character,"Male, an elder of the Zhang family and one of its current pillars known as Fifth Uncle-Elder, a cultivator who has locked six souls."
 五叔伯,Fifth Uncle-Elder,title,An honorific title used by Zhou Muxue to refer to Zhang Xiaojun.
-张成法,Zhang Chenfa,character,"Male, Zhou Muxue's eldest grandson and the son of her eldest son, known for his eccentric temperament and outstanding aptitude."
+张成法,Zhang Chengfa,character,"Male, Zhou Muxue's eldest grandson and the son of her eldest son, known for his eccentric temperament and outstanding aptitude."
 五老爷,Fifth Master,title,An honorific title used by Zhou Xian to refer to Zhang Xiaojun.
 飞虎旗,flying tiger banners,item,Banners hoisted on the spirit boats belonging to the Pingyang Zhang family.
 插翅飞虎,winged flying tiger,creature,A demonic beast summoned and ridden by Zhang Chenfa.
@@ -430,23 +430,23 @@ Bone-Corroding Wind: Threading Flowers Like Butterflies / 刮骨风·穿花蝴�
 七玄,Qixuan,character,"Male, an ancient dragon demon known as the Qixuan Dragon Monarch whose head was severed and body suppressed at the bottom of Smoke-Wave Lake."
 鬼母,Ghost Mother,character,"Female, an influential figure or entity associated with the two ghost women."
 鬼蛟,ghost dragon,creature,A resurrected undead dragon entity formed after the Qixuan dragon corpse absorbed ghost energy and transformed into a ghost.
-乾阳老祖,Qiyang Ancestor,character,"Male, an ancestor of the Daying Dynasty who personally severed the ancient dragon's head and suppressed its body with dragon-suppressing nails."
+乾阳老祖,Ancestor Qianyang,character,"Male, an ancestor of the Daying Dynasty who personally severed the ancient dragon's head and suppressed its body with dragon-suppressing nails."
 赵玄英,Xuanying,character,"Male, the lord of Jinyang City who plays chess with the Dongli King."
-东离王,Dongli King,title,"One of the Four Princes of the Daying Dynasty, referring to Zhao Wushuang."
+东离王,King of Eastern Li,title,"One of the Four Princes of the Daying Dynasty, referring to Zhao Wushuang."
 赵无双,Zhao Wushuang,character,"Male, the Dongli King, one of the Four Princes of Daying, possessing an iron-and-blood aura and a divine bird backing."
-大离四王,Four Princes of Daying,title,A collective title for the four prominent princes or kings of the Daying Dynasty.
-宝术·苍玄寒光,Cangshen Chill,skill,A precious art used by the Qixuan Dragon Monarch that shoots a pale beam of light capable of freezing rivers and streams.
+大离四王,Four Kings of Great Li,title,A collective title for the four prominent princes or kings of the Daying Dynasty.
+宝术·苍玄寒光,Cangxuan Chill,skill,A precious art used by the Qixuan Dragon Monarch that shoots a pale beam of light capable of freezing rivers and streams.
 玄火巢,Mysterious Fire Nest,place,One of the two methods for cultivating the inner scenery realm passed down in the Zhao family.
 火焰山,Flame Mountain,place,An inner scenery realm of the Zhao family that can turn an entire region into a fiery purgatory when manifested outwardly.
 山王冠,Mountain King Crown,skill,An inner scenery secret art passed down by the Zhao clan formed by fusing the power of the Flame Mountain with a demonic entity.
 长恨天爪,Long-Hated Sky Claw,skill,"A powerful precious art mastered by the Qixuan Dragon Monarch after transforming into a ghost, powered by the Long Hatred spell seed."
 法种·长恨,Long Hatred,skill,A medium-grade spell seed at the core of the Long-Hated Sky Claw that grows stronger with the user's hatred.
-离炎雀,Liyan Sparrow,creature,"A branch of the Vermilion Bird and the demonic beast passed down through the Zhao lineage, possessed by Zhao Wushuang."
+离炎雀,Li Fire Sparrow,creature,"A branch of the Vermilion Bird and the demonic beast passed down through the Zhao lineage, possessed by Zhao Wushuang."
 三昧火 / 三昧真火,Samadhi true fire,skill,"A powerful strange fire born from the convergence of essence, breath, and spirit that can burn anything, with Zhao Wushuang wielding its prototype."
 天字一号院,Supreme Courtyard Number One,place,A courtyard at the Xianlai Inn where Zhang Chunyi stays in Jinyang City.
 金秋殿,Golden Autumn Palace,place,A resplendent palace and massive magical instrument serving as the venue for the Grand Autumn Auction.
 春吾子,Chunwuzi,character,"Male, a Daoist master with an immortal demeanor who hosts the Grand Autumn Auction. Addressed as Chunwuzi."
-过山风,over-shan-feng,creature,A highly venomous snake species with a flattened head resembling fleshy wings.
+过山风,king cobra,creature,A highly venomous snake species with a flattened head resembling fleshy wings.
 洗魄丹,Soul-Washing Pill,item,A pill that can help immortal cultivators break through realms.
 益神花,Spirit-Nourishing Flower,item,A third-rank spiritual medicine that can nourish the divine soul and heal spiritual injuries.
 七禽玄火扇,Seven-Feather Profound Fire Fan,item,"An upper-grade magical instrument with twenty-7 Dharma restrictions, modeled after the ancient Five-Fire Seven-Fowl Fan."
@@ -456,7 +456,7 @@ Bone-Corroding Wind: Threading Flowers Like Butterflies / 刮骨风·穿花蝴�
 蛟伏图,Dragon's Subjugation Diagram,item,"A massive ash-white stone wall formed by being nourished by the old dragon's blood and Dao rhyme over centuries, serving as an original visualization diagram and Yin God heritage."
 原始观想图,original visualization diagram,term,"Refined traces imbued with Dao rhyme left behind by powerful living beings, serving as the primary origin of the human race's visualization techniques."
 梵姨,Aunt Fan,character,"Female, a trusted servant or companion accompanying Zhou Muxue, addressed as Aunt Fan."
-张沐辰,Zhang Mucheng,character,"Male, the current head of the Pingyang Zhang family who is bound by chains and suppressed in a secret chamber, husband of Zhou Muxue."
+张沐辰,Zhang Muchen,character,"Male, the current head of the Pingyang Zhang family who is bound by chains and suppressed in a secret chamber, husband of Zhou Muxue."
 七杀,Seven Kills,term,A malevolent force or destiny associated with the Zhang family's inheritance and stone tablet.
 冥火鸦,Nether-Fire Crow,creature,A demonic crow with five hundred and twenty years of cultivation possessed by Ouyang Jie.
 欧阳杰,Ouyang Jie,character,"Male, a member of the Ouyang family with a scar on his right cheek who ambushes Zhang Chunyi using a Nether-Fire Crow."
@@ -490,7 +490,7 @@ Bone-Corroding Wind: Threading Flowers Like Butterflies / 刮骨风·穿花蝴�
 尚洪成,Shang Hongcheng,character,"Male, a short-statured military deputy general of Ping'an County who rides a black bear demon and possesses the cultivation of locked five souls."
 郁元长,Yu Yuanzhang,character,"Male, a lean, aged rogue cultivator with locked five souls present at the military banquet."
 孙世佳,Sun Shijie,character,"Male, a young cultivator from the Pingyang Sun family with locked five souls who uses a pure white one-eyed wolf demon."
-观澜宗,Cloud-Guarding Sect,organization,A sect that the Pingyang Sun family has attached itself to in recent years.
+观澜宗,Wave-Watching Sect,organization,A sect that the Pingyang Sun family has attached itself to in recent years.
 绿神,Green God,creature,"A ritual spirit worshipped by the wild folk, which turns out to be an A-Step Blue Snake."
 平安县大营,Ping'an County encampment,place,The main military encampment in Ping'an County where the Daying Dynasty and the wild folk clash.
 小破障丹,Nourishing Pill,item,A pill offered by the Daying Dynasty that can help lesser demons break through bottlenecks.
@@ -511,7 +511,7 @@ Bone-Corroding Wind: Threading Flowers Like Butterflies / 刮骨风·穿花蝴�
 孙千,Sun Qian,character,"Male, a grey-robed subordinate and servant working for Sun Shijie who acted as a messenger to collude with the Black Snake Alliance."
 霸王印记,Overlord Seal,skill,"A divine soul spell created by Zhang Chunyi using the Deterrence spell seed as its core, used by Liu Er to place spiritual shackles and domineering will upon others."
 破阵霸王枪 / 霸王破阵枪,overarching spear,item,"A spear weapon used by Liu Er, which gets dented and loses its spiritual light during the clash with Wanyan Wu."
-罡劲,dragon-transforming power,skill,A martial strength and demonic power fusion developed by Wanyan Wu that can be projected externally and possesses terrifying corrosive properties.
+罡劲,astral force,skill,A martial strength and demonic power fusion developed by Wanyan Wu that can be projected externally and possesses terrifying corrosive properties.
 倾山掌,Mountain-Shattering Palm,skill,A powerful palm technique created by Wanyan Wu based on the imagery of a collapsing mountain.
 推山掌,Mountain-Pushing Palm,skill,A counter palm technique evolved by Liu Er during battle to counter Wanyan Wu's Mountain-Shattering Palm.
 孙世珍,Sun Shizhen,character,"Male, a junior of the Sun family who colluded with the wild folk and was beheaded by Sun Maolin."
@@ -528,7 +528,7 @@ Bone-Corroding Wind: Threading Flowers Like Butterflies / 刮骨风·穿花蝴�
 副楼主,vice-master,title,A title and role offered to the Qixuan Dragon Monarch by Ghost Mother.
 红楼,Red Pavilion,organization,An organization led by Ghost Mother.
 蝉王,Cicada King,title,A powerful entity to whom the four-winged cold cicada demon reports.
-离火大阵,Liluo Grand Array,term,A powerful grand array and killing formation protecting Tianmeng Pass.
+离火大阵,Li Fire Grand Array,term,A powerful grand array and killing formation protecting Tianmeng Pass.
 赵玄机,Zhao Xuanji,character,"Male, commanding general guarding the frontier and governor of Tianmeng Pass, possessing a square face, blade-like eyebrows, and an aura of authority."
 赵明策,Zhao Mingce,character,"Male, the newly arrived commandery secretary at Tianmeng Pass."
 三尾蝎子,three-tailed scorpion,creature,One of the four ritual spirits of the Black Snake Alliance with over nine centuries of cultivation.
@@ -544,8 +544,8 @@ Bone-Corroding Wind: Threading Flowers Like Butterflies / 刮骨风·穿花蝴�
 炎息,Flame Breath,skill,A medium-grade spell seed obtained from the black-scaled python.
 朱雀城,Vermilion Bird City,place,"The imperial capital of the Daying Dynasty, built upon a foundation of seventy-two volcanoes."
 赤火梧桐,crimson-fire tung tree,plant,"A spiritual tree growing deep within the imperial palace bathed in flames, with a lush canopy shading a good portion of the grounds."
-赵无极,Zhao Ji,character,"Male, the Emperor of the Daying Dynasty and head of the Zhao family, possessing nine refinements into the Yin God realm."
-赵乾阳,Zhao Qiyang,character,"Male, the founding ancestor of the Zhao family in the Daying Dynasty who once crossed thunder tribulations and wields the Vermilion Bird Flame Flag."
+赵无极,Zhao Wuji,character,"Male, the Emperor of the Daying Dynasty and head of the Zhao family, possessing nine refinements into the Yin God realm."
+赵乾阳,Zhao Qianyang,character,"Male, the founding ancestor of the Zhao family in the Daying Dynasty who once crossed thunder tribulations and wields the Vermilion Bird Flame Flag."
 朱雀焰光旗,Vermilion Bird Flame Flag,item,"A medium-grade Dao vessel and the protective supreme treasure of the Zhao family's ancestor, Zhao Qiyang."
 祭天台,The Altar of Sacrifice to Heaven,place,One of the vital restricted areas of the Daying Dynasty.
 山河社稷图,Mountain-and-River State Map,item,A map or artifact used by Zhao Ji to link with the grand state-founding array of the Daying Dynasty.
@@ -553,7 +553,7 @@ Bone-Corroding Wind: Threading Flowers Like Butterflies / 刮骨风·穿花蝴�
 黑甲,black-armored cavalry,organization,"An elite cavalry unit under Zhang Chunyi's command, also referred to as black-armored cavalrymen."
 胡大,Hu Da,character,"Male, a bandit leader and rogue cultivator who occupied the cold iron mine at Wolf Mountain."
 升仙丹,ascension pill,item,A first-grade spiritual pill refined by Zhang Chunyi using the power of lunar radiance that has a mild nature and can stimulate the light of true nature in ordinary people or temper spirits.
-寇银盔,Kou Yin-kui,character,"Male, eldest disciple of Master Iron Sword who stands two meters tall with pitch-black skin and a broad face. Addressed as his name."
+寇银盔,Kou Yinkui,character,"Male, eldest disciple of Master Iron Sword who stands two meters tall with pitch-black skin and a broad face. Addressed as his name."
 尉迟博,Yuchi Bo,character,"Male, master of the Iron Sword Sect also known as Master Iron Sword, a white-haired, emaciated swordsman who escaped the battle of Tianmeng Pass."
 三品益神花,third-rank Yishen flower,item,A third-rank spiritual flower cultivated by Hongyun that produces seeds for soul-nourishing pills.
 白骨莲花,white bone lotus,item,An eighth-rank rare treasure that can strengthen and upgrade innate bones.
@@ -635,7 +635,7 @@ Bone-Corroding Wind: Threading Flowers Like Butterflies / 刮骨风·穿花蝴�
 独目子,Single-Eyed Elder,character,"Male, a blind freelance cultivator and guest retainer of Zhao Xuanying who refined a jade-eyed demon. Addressed as Single-Eyed Elder / blind old man."
 玉目妖,jade-eyed demon,creature,A special demonic beast formed from a spiritual jade eye that parasitically dwells in human eyes and excels at scouting and seeing through cultivation realms.
 孙茂山,Sun Maoshan,character,"Male, the second elder of the Sun family who has locked his seven souls and serves as a chess piece for Zhao Xuanying."
-百炼明光甲,Blood-Bathing Bright Armor,item,An armor tailored by Liu Er for the demonic beast of a freelance cultivator.
+百炼明光甲,Hundred-Refined Bright Armor,item,An armor tailored by Liu Er for the demonic beast of a freelance cultivator.
 孙盛明,Sun Shengming,character,"Male, the first elder of the Sun family who has long since condensed a spiritual fetus."
 裂神玉,God-Shattering Jade,item,A crucial spiritual item that assists cultivators in breaking through to the Yin God realm.
 南海,Southern Sea,place,A region beyond the borders of the Daying Dynasty reached by sailing down the Dragon-Falling River.
