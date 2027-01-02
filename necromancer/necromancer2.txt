@@ -20,7 +20,7 @@ In other words, Babylon-chan is amazing. If I had commanded the slime I defeated
 
 Now, onto dark magic, I pondered what the differences were and, after reading, condensed it to this:
 
-・Dark magic is magic powered by negative energy, mainly exhibiting effects such as status abnormalities and interference.
+・Dark magic is magic powered by negative energy, mainly exhibiting effects such as status ailments and interference.
 
 ・If the target is a negative existence, it can be empowered.
 
@@ -28,7 +28,7 @@ Now, onto dark magic, I pondered what the differences were and, after reading, c
 
 ・To activate Curse Spear, use a catalyst associated with curses or death, and envision launching a spear from that catalyst.
 
-・For those who worship Babylon and are necromancers blessed with the desire for death, launching Curse Spear is a straightforward task. Simply say the activation phrase, ‘Perforate’ and command it with the name of the spell.
+・For those who worship Babylon and are necromancers blessed with the desire for death, launching Curse Spear is a straightforward task. Simply say the activation phrase, 'Perforate' and command it with the name of the spell.
 
 ・The power and success rate depend on the stats "Magic Power" and "Mind."
 
@@ -36,17 +36,17 @@ Now, onto dark magic, I pondered what the differences were and, after reading, c
 
 With this, I shouldn't have to display my world's second-worst trashiness in a fierce battle against slimes. I'll immediately go ahead and create an undead warrior with this. Well then, looking forward to our match.
 
-◆ Rinne’s Battle for Death ◆
+◆ Rinne's Battle for Death ◆
 
-“Perforate, Curse Spear!!!"
+"Perforate, Curse Spear!!!"
 
-…Where's the slime?
+...Where's the slime?
 
 "Gyauuu!!! Waaahhh!!!"
 
 I was searching for a slime, but this... is definitely not a slime. No matter how you look at it, it's fluffy and unbelievably fast. If I get hit by those front paws or those fangs, I'll undoubtedly be done for in one shot. I'll take it down before it takes me down. The instant that crossed my mind, I unleashed the Curse Spear.
 
-"？Wolf (Lv.8) took 27 damage. Wolf (Lv.8) is now cursed."
+"?Wolf (Lv. 8) took 27 damage. Wolf (Lv. 8) is now cursed."
 
 "Gaa...!"
 
@@ -56,7 +56,7 @@ This creature is a Wolf, and it appears to be at level 8. Eight times my level. 
 
 "Gyawn!"
 
-"？Wolf (Lv.8) took 38 damage."
+"?Wolf (Lv. 8) took 38 damage."
 
 My skill Curse Spear, thrusts up from the ground toward the enemy's feet, is highly accurate and convenient. When this Wolf makes a big jump, if I leave it at its landing point, it'll definitely hit. Given this early stage of the game, it's unlikely to encounter many players capable of executing mid-air maneuvers, making this tactic potentially unstoppable due to lack of countermeasures.
 
@@ -66,15 +66,15 @@ Moreover, it seems that the damage is more effective when the target is cursed. 
 
 The Curse Spear can't be launched until three seconds have passed since its initiation, but the activation word is brief, and the animation is short—it's really easy to use. Come on, fall!
 
-"？Wolf (Lv.8) took 44 damage."
+"?Wolf (Lv. 8) took 44 damage."
 
-"☆1 Wolf (Lv.8) defeated. Experience gained: 155."
+"☆1 Wolf (Lv. 8) defeated. Experience gained: 155."
 
 "Advanced to Level 2! Congratulations!"
 
 "Advanced to Level 3! Congratulations!"
 
-"Obtained 【?Accessory (Other)】."
+"Obtained [?Accessory (Other)]."
 
 Oh, I did it. I defeated it! My level went up too. I'll check later... It should be safe to allocate points to MAG and MND.
 
@@ -94,7 +94,7 @@ More importantly, let's create an undead. Oh, I mentioned it later, but let's al
 
 "Oh, it is kind of silly... but maybe a little cute..."
 
-Somehow, it just stood up as it was...  Since it's stronger than me, does that mean it retains its original form? Was it actually powerful in its life? This guy? Oh, could the "☆1" that appeared right after defeating it have something to do with this...?
+Somehow, it just stood up as it was... Since it's stronger than me, does that mean it retains its original form? Was it actually powerful in its life? This guy? Oh, could the "☆1" that appeared right after defeating it have something to do with this...?
 
 "☆1 Wolf has become your follower. Please give it a name."
 
@@ -116,7 +116,7 @@ One star...? Is that a highly-rated Wolf? Oh, a name... Right, right, a name, hu
 
 "Kuuun..."
 
-"Alright, Donta, let's go slime hunting! Let’s find lots of them and hunt them down!"
+"Alright, Donta, let's go slime hunting! Let's find lots of them and hunt them down!"
 
 "Wauuu..."
 
@@ -126,19 +126,19 @@ One star...? Is that a highly-rated Wolf? Oh, a name... Right, right, a name, hu
 
 Reluctantly, Donta ventured into the grasslands to search for slimes. He's quite useful, considered part of the party, and I can somehow sense how far he has gone. Necromancy might prove to be convenient!
 
-"Donta (Lv.8) defeated Slime (Lv.2). Experience gained: 3."
+"Donta (Lv. 8) defeated Slime (Lv. 2). Experience gained: 3."
 
-"Donta (Lv.8) defeated Slime (Lv.3). Experience gained: 5."
+"Donta (Lv. 8) defeated Slime (Lv. 3). Experience gained: 5."
 
-"Donta (Lv.8) defeated Slime (Lv.2). Experience gained: 3."
+"Donta (Lv. 8) defeated Slime (Lv. 2). Experience gained: 3."
 
 ...Isn't he strong?
 
-"Donta (Lv.8) defeated Wolf (Lv.6). Experience gained: 30."
+"Donta (Lv. 8) defeated Wolf (Lv. 6). Experience gained: 30."
 
-"Donta (Lv.8) defeated Slime (Lv.2). Experience gained: 3."
+"Donta (Lv. 8) defeated Slime (Lv. 2). Experience gained: 3."
 
-"Donta (Lv.8) defeated Wolf (Lv.5). Experience gained: 25."
+"Donta (Lv. 8) defeated Wolf (Lv. 5). Experience gained: 25."
 
 ...Isn't he REALLY strong?!
 
@@ -150,7 +150,7 @@ Eeeehhhhhh.
 
 Donta was strong. Way stronger than I could have imagined. In this grassland, Donta was invincible, defeating everything in a single blow. And somehow, he doesn't exude an undead vibe. He gives off a typical dog-like presence.
 
-"You're strong. Good, good, good boy...! You’re such a good boy!"
+"You're strong. Good, good, good boy...! You're such a good boy!"
 
 "Guuuuu... ♡"
 
@@ -158,47 +158,47 @@ Thanks to him, my level has increased to 6, and with the higher level, I was abl
 
 ・Status
 
-【Name】 Rinne
+[Name] Rinne
 
-【Level】 6
+[Level] 6
 
-【Gender】 Female
+[Gender] Female
 
-【Occupation】 Dark Mage 【Secret】 Necromancer
+[Occupation] Dark Mage [Secret] Necromancer
 
-【HP】 88/88
+[HP] 88/88
 
-【MP】 104/104
+[MP] 104/104
 
-【STR】 4
+[STR] 4
 
-【AGI】 4
+[AGI] 4
 
-【TEC】 4
+[TEC] 4
 
-【VIT】 4→8
+[VIT] 4→8
 
-【MAG】 4→12
+[MAG] 4→12
 
-【MND】 4→12
+[MND] 4→12
 
-【Skills】
+[Skills]
 
-【Necromancy】【Secret】
+[Necromancy][Secret]
 
-・Undead Creation【Special】
+・Undead Creation[Special]
 
-・Undead Enhancement【Special】
+・Undead Enhancement[Special]
 
-・Bone Shield【MP10】
+・Bone Shield[MP10]
 
-【Dark Magic】
+[Dark Magic]
 
-・Curse Spear【MP8】
+・Curse Spear[MP8]
 
-・Negative Aura【MP20】
+・Negative Aura[MP20]
 
-【Equipment】
+[Equipment]
 
 Right Hand: Knife
 
@@ -212,7 +212,7 @@ Left Hand: None
 
 ・Feet: Apprentice Mage's Shoes
 
-・Accessory [Finger]: Desire for Death【Secret】【Disguised Name - Golden Ring】
+・Accessory [Finger]: Desire for Death[Secret][Disguised Name - Golden Ring]
 
 ・Accessory [Arm]: None
 
@@ -246,7 +246,7 @@ When I arrive in town, I'll contact Mayumi, the person who introduced me to this
 
 "Wuuh?"
 
-"Kyuu…!"
+"Kyuu...!"
 
 Honestly, the slimes in this world are nothing but a nuisance to me... Do they want Curse Spear that much? Come on... I'm trying to think about something right now!
 
@@ -254,13 +254,13 @@ Honestly, the slimes in this world are nothing but a nuisance to me... Do they w
 
 "Waauuuuu!!"
 
-"Donta (Lv.9) defeated Slime (Lv.3). Experience gained: 5."
+"Donta (Lv. 9) defeated Slime (Lv. 3). Experience gained: 5."
 
 "...Fast, isn't he?"
 
 "Wafuu..."
 
-Donta, you're noticeably faster than when we fought. Naming you Donta because you seemed slow might have been a mistake...? He's the kind of guy who would completely overpower someone like me (Lv.1), so yeah, Donta suits him well.
+Donta, you're noticeably faster than when we fought. Naming you Donta because you seemed slow might have been a mistake...? He's the kind of guy who would completely overpower someone like me (Lv. 1), so yeah, Donta suits him well.
 
 "Good boy, good boy. Alright, Donta? Clear out any monsters that might be on the way to the town."
 
@@ -268,10 +268,10 @@ Donta, you're noticeably faster than when we fought. Naming you Donta because yo
 
 "He's surprisingly expressive for a wolf... I mean, don't real wolves lack facial muscles? Mixing up the game and reality isn't a good idea, right? No, it's not. Wolves in this world, however, are expressive with rich vocalizations. That's cuter and better. Oh, he went quite far... Is he okay?"
 
-"Donta (Lv.9) defeated Melianne (Lv.11). Experience gained: 310."
+"Donta (Lv. 9) defeated Melianne (Lv. 11). Experience gained: 310."
 
-"You obtained 【Magician's Staff (Fine)】."
+"You obtained [Magician's Staff (Fine)]."
 
-Uh... Uh-oh. Donta, aren’t you too strong? Did you just defeat a player...?!
+Uh... Uh-oh. Donta, aren't you too strong? Did you just defeat a player...?!
 
 Uh, uh, uh... Uh-oh...

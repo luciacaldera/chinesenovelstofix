@@ -1,6 +1,6 @@
-Chapter 63: Ocean Abyss Dungeon - 11 ~ This Is Terrible ~
+Chapter 63: Ocean Abyss Dungeon, Part 11 - This Is Terrible
 
-◆ Ocean Abyss Dungeon Boss Area ◆
+◆ Ocean Abyss Dungeon - Boss Area ◆
 
 "The external armor of the Hell Whale (Lv,????) of the Hellbound Undersea Whale Train, has been completely destroyed."
 
@@ -92,7 +92,7 @@ A weapon...!? A cannon, you say...!!? Without even appraising it, I'm sure it's 
 
 So we can't give them any names... Probably because they're completely unique monsters, huh...? Well, the name doesn't really matter. More importantly, I kinda want to see these guys' abilities! I've checked parts of the Monster Encyclopedia from time to time, but this might be the first time I've really examined it. Let's see...
 
-[Hellbound Undersea Whale Train, Hell Whale (Lv,????) (Lv, 272)]  (Boss Attribute, Non-Attribute, Machine Type, Super Large) Heart Core  [HP 100,000]
+[Hellbound Undersea Whale Train, Hell Whale (Lv,????) (Lv, 272)] (Boss Attribute, Non-Attribute, Machine Type, Super Large) Heart Core [HP 100,000]
 
 Interfering with the Heat Exhaust Mode causes thermal runaway errors, transforming it into a forbidden combat form with Thermal Runaway Mode
 
@@ -122,7 +122,7 @@ Basic experience points: 50,000,000
 
 * *
 
-[True Slayer (Lv, 321)]  (Boss Attribute, Water Attribute, Demon Type, Large)
+[True Slayer (Lv, 321)] (Boss Attribute, Water Attribute, Demon Type, Large)
 
 HP 1,230,000
 
@@ -154,7 +154,7 @@ Basic experience points: 9,999,999
 
 * *
 
-[True Annihilator (Lv, 444)]  (Boss Attribute, Dark Attribute, Demon Type, Large)
+[True Annihilator (Lv, 444)] (Boss Attribute, Dark Attribute, Demon Type, Large)
 
 HP 1,666,666
 

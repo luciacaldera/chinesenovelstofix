@@ -1,4 +1,4 @@
-Chapter 43: The Overwhelmingly Crazy Girl Part 2
+Chapter 43: The Overwhelmingly Crazy Girl, Part 2
 
 ◆ Trade City Lorelei - Inside the Destroyed Church ◆
 
@@ -12,29 +12,29 @@ Chapter 43: The Overwhelmingly Crazy Girl Part 2
 
 "[The fallen combat Priestess, Gina] has exploded!!!"
 
-"[The Fallen Veteran Inquisitor Fow (Lv.69) has taken 47,779 damage and died.]"
+"[The Fallen Veteran Inquisitor Fow (Lv. 69) has taken 47,779 damage and died.]"
 
-"[The Fallen Veteran Inquisitor Zoola (Lv.67) has taken 46,512 damage and died.]"
+"[The Fallen Veteran Inquisitor Zoola (Lv. 67) has taken 46,512 damage and died.]"
 
-"[The Fallen Veteran Inquisitor Kog'maw (Lv.66) has taken 47,533 damage and died.]"
+"[The Fallen Veteran Inquisitor Kog'maw (Lv. 66) has taken 47,533 damage and died.]"
 
 "[The Fallen Veteran Inquisitor Fow] has been laid to rest in [Corpse Repository 8]."
 
-Man, they just keep coming, an endless supply of bomb materials for me. It’s fun to blast away groups thinking they can win by sheer numbers... Dying without being able to buy any time must be so frustrating, huh~...
+Man, they just keep coming, an endless supply of bomb materials for me. It's fun to blast away groups thinking they can win by sheer numbers... Dying without being able to buy any time must be so frustrating, huh~...
 
 "......No mercy, huh!"
 
-"Mercy is useless against enemies~. I can’t stand to see those who colluded with pirates to torment the people of this town live without care~"
+"Mercy is useless against enemies~. I can't stand to see those who colluded with pirates to torment the people of this town live without care~"
 
 "It reminds me of the past...... Mercilessly cutting down and annihilating enemies, such bliss!!!"
 
 "Youuuuuuuuuuuuuu!!!!!!!"
 
-"Princess Chiyo activates [One Sword Severing Iron], instant death!!! Decapitated the head of the Fallen Veteran Inquisitor Cres (Lv.68)!"
+"Princess Chiyo activates [One Sword Severing Iron], instant death!!! Decapitated the head of the Fallen Veteran Inquisitor Cres (Lv. 68)!"
 
-"―............"
+"—............"
 
-Man, what a rampage. Seems like there’s no one who can stand against us, right? If they stay away, they get hit by the corpse drop followed by the spectral explosion, and if they come close, Chiyo cuts them down neatly. And then, you see, it happens just like this, around the corners of the corridor.
+Man, what a rampage. Seems like there's no one who can stand against us, right? If they stay away, they get hit by the corpse drop followed by the spectral explosion, and if they come close, Chiyo cuts them down neatly. And then, you see, it happens just like this, around the corners of the corridor.
 
 "Now!! Fire!!!"
 
@@ -76,11 +76,11 @@ Perseus charges in, blowing away the front-liner with the large shield, and then
 
 "Perseus has activated [Execution Grasp]"
 
-"Sto—p…"
+"Sto—p..."
 
 "Perseus's PP has been restored by 1"
 
-Being paralyzed means they can't move and their PP is harvested with Execution Grasp; those who can still move try to shoot with their crossbows, but to no effect. There's really nothing they can do about this. Unless someone capable of delivering huge damage with ten hits in a short time shows up, there’s no countermeasure.
+Being paralyzed means they can't move and their PP is harvested with Execution Grasp; those who can still move try to shoot with their crossbows, but to no effect. There's really nothing they can do about this. Unless someone capable of delivering huge damage with ten hits in a short time shows up, there's no countermeasure.
 
 "Perseus has been targeted with [Assassination]. [Penetrate-9]"
 
@@ -90,13 +90,13 @@ Being paralyzed means they can't move and their PP is harvested with Execution G
 
 There was someone hiding, an assassin-like figure... I'd like to see a detailed battle log just for this part!
 
-"Perseus activated [Execution Grasp], dealing 14,557 damage to the assassin, the dark shadow Kadu (Lv,80). PP has been restored by 1"
+"Perseus activated [Execution Grasp], dealing 14,557 damage to the assassin, the dark shadow Kadu (Lv. 80). PP has been restored by 1"
 
-"Oh? Quite tough, wasn’t it? Perhaps it was a mistake to let go..."
+"Oh? Quite tough, wasn't it? Perhaps it was a mistake to let go..."
 
 "As long as I do not die, there is still a way...!!!"
 
-"The assassin, the dark shadow Kadu (Lv,80), activated [Tornado Slash], reducing Perseus's [Penetrate] to 3"
+"The assassin, the dark shadow Kadu (Lv. 80), activated [Tornado Slash], reducing Perseus's [Penetrate] to 3"
 
 Oh. Looks like Kadu managed to counterattack Perseus with a skill that involves spinning and slashing rapidly. But stopping there thinking it worked was a huge mistake.
 
@@ -106,7 +106,7 @@ Oh. Looks like Kadu managed to counterattack Perseus with a skill that involves 
 
 "A monster..."
 
-"The assassin, the dark shadow Kadu (Lv,80), has taken a total of 20,557 damage and died. 350,000 experience points gained"
+"The assassin, the dark shadow Kadu (Lv. 80), has taken a total of 20,557 damage and died. 350,000 experience points gained"
 
 It was close. Just a bit more and I could have stripped away the Penetrate. But I guess it wouldn't have mattered since Aegis was probably ready, so there was no chance of winning either way, right? More importantly, this guy gave experience points! As expected of level 80! I'm guessing that for non-boss enemies, if the level difference exceeds -11, the experience points drop to 1? Right now, at level 81, and previously the level 70 Heretic Inquisitor Chief gave 1 experience point, and the Fallen Priest Dogel, the boss we defeated in the sealed church, was level 70 but gave experience points... though it was a somewhat modest amount? Maybe bosses do give experience points, albeit reduced, regardless of the level difference? Or is it that you can still earn experience points from bosses even with a large level gap? Maybe I should try again once I reach level 82 or higher to confirm.
 
@@ -126,9 +126,9 @@ It was close. Just a bit more and I could have stripped away the Penetrate. But 
 
 Alright, let's exchange this assassin, who gave experience points, with the corpse of the trash priest. Might as well blow it up while I'm at it.
 
-"The assassin, the dark shadow Sid (Lv,80), received 45,533 damage and died. 350,000 experience points gained."
+"The assassin, the dark shadow Sid (Lv. 80), received 45,533 damage and died. 350,000 experience points gained."
 
-"The assassin, the dark shadow Gene (Lv,80), received 46,691 damage and died. 350,000 experience points gained."
+"The assassin, the dark shadow Gene (Lv. 80), received 46,691 damage and died. 350,000 experience points gained."
 
 Ah... Sorry. They died without much spectacle, huh? But now I have more material for bombs!! Coffining, coffining... Ah~ my slots are full~~~!!!
 
@@ -154,11 +154,11 @@ Ah... Sorry. They died without much spectacle, huh? But now I have more material
 
 Oooooh— I can make them explode simultaneously! That's amazing, incredible! This necromancy is so convenient! I might start to really like this!
 
-"The assassin, the dark shadow Mifa (Lv,85), received 45,014 damage and died. 550,000 experience points gained."
+"The assassin, the dark shadow Mifa (Lv. 85), received 45,014 damage and died. 550,000 experience points gained."
 
-"The assassin, the dark shadow Rafa (Lv,85), received 44,889 damage and died. 550,000 experience points gained."
+"The assassin, the dark shadow Rafa (Lv. 85), received 44,889 damage and died. 550,000 experience points gained."
 
-"The assassin, the dark shadow leader Zolarseen (Lv,90), received a total of 99,143 damage and died. 900,000 experience points gained."
+"The assassin, the dark shadow leader Zolarseen (Lv. 90), received a total of 99,143 damage and died. 900,000 experience points gained."
 
 "Princess Chiyo has leveled up to level 10."
 
@@ -204,9 +204,9 @@ You're going to resurrect an undead without me? I won't allow it, the undead are
 
 "Greater Resurrection!!!"
 
-"[Fallen Archbishop Noranora (Lv,95) has activated [Greater Resurrection]]"
+"[Fallen Archbishop Noranora (Lv. 95) has activated [Greater Resurrection]]"
 
-"Miss…… There is no target."
+"Miss...... There is no target."
 
 "Oh my~... This seems like a pitiful situation..."
 
@@ -218,13 +218,13 @@ Huff... You're a step too late...!
 
 "Oh, have you been resurrected, Captain Tornado?! I am the Archbishop who resurrected you to reclaim control of this city, Noranora—ah...?"
 
-"Tornado has activated [Guillotine Chop], splitting the skull of the fallen Archbishop Noranora (Lv,95)."
+"Tornado has activated [Guillotine Chop], splitting the skull of the fallen Archbishop Noranora (Lv. 95)."
 
 "Shut up!!! I'm in a bad mood when I wake up!!!"
 
-Eh...? With a hand chop, she split the head...? In one hit? What kind of power does this person have...? And wait, Captain Tornado is a woman?! Wow, she's huge! Taller, and um, isn’t her chest armor more splendid than mine...?! Those long, wild, red tresses are sexy too!!!
+Eh...? With a hand chop, she split the head...? In one hit? What kind of power does this person have...? And wait, Captain Tornado is a woman?! Wow, she's huge! Taller, and um, isn't her chest armor more splendid than mine...?! Those long, wild, red tresses are sexy too!!!
 
-Still, the materials needed for Tornado's undead creation, these guys had gathered it all, which really helped. Equipment, the substances needed for embodiment, everything was ready! It’s more than just luck! And, did they anticipate failing a few times? There are still materials left! I'll take those later~~!
+Still, the materials needed for Tornado's undead creation, these guys had gathered it all, which really helped. Equipment, the substances needed for embodiment, everything was ready! It's more than just luck! And, did they anticipate failing a few times? There are still materials left! I'll take those later~~!
 
 "Ah... My head hurts, did I drink too much...?"
 
@@ -240,7 +240,7 @@ Hmm... It seems Miss Tornado hasn't realized she's dead!!! She seems quite tempe
 
 "It's not a 'might be'; it indeed is the case."
 
-Ah, she got it... She's incredibly quick to understand―that’s a relief!
+Ah, she got it... She's incredibly quick to understand—that's a relief!
 
 "Ah?! You're Princess Corda...?! No... right...? You looked just like her..."
 
@@ -274,21 +274,21 @@ Ah... Maybe, just maybe, but it feels like it's been a really long time since we
 
 "...What year is it now?"
 
-"In the Meltine calendar, it's currently the year 1147."
+"In the Meltis calendar, it's currently the year 1147."
 
 "That's 322 years ago?! You're not 300 years old, are you?!"
 
 "A-As for my age... Well, that's a secret!"
 
-"But it's currently the year 1170 in the Meltine calendar!"
+"But it's currently the year 1170 in the Meltis calendar!"
 
 "...It seems I've been... exposed to death for about 23 years as well!"
 
 "Oh no, I feel dizzy... Can I go back to sleep...?"
 
-Chiyoko-chan... She's definitely over 322 years old... If she was known as the Country Toppler back then, she must be even older!!!
+Chiyo-chan... She's definitely over 322 years old... If she was known as the Country Toppler back then, she must be even older!!!
 
-“N-No, please... spare me... My Lorelei…”
+"N-No, please... spare me... My Lorelei..."
 
 "You're still alive after having your head split open! Admirable, the vitality of an archbishop is comparable to that of a cockroach!"
 
@@ -304,11 +304,11 @@ Chiyoko-chan... She's definitely over 322 years old... If she was known as the C
 
 Oh no... Looking back at the log, it's true, no experience points were gained. It says "split the head of the Fallen Archbishop Noranora (Lv. 95)," but it doesn't mention defeating or killing. This is my mistake... It's not normal to think you haven't killed someone after splitting their head open, right?
 
-“Mi-Yo...!! This is the gift I've received, the flesh of an angel!!!!”
+"Mi-Yo...!! This is the gift I've received, the flesh of an angel!!!!"
 
-“The Fallen Archbishop Noranora (Lv. 95) is transforming!!!”
+"The Fallen Archbishop Noranora (Lv. 95) is transforming!!!"
 
-“Transformed into the Fallen Angel Nurael (Lv. 100)!!!”
+"Transformed into the Fallen Angel Nurael (Lv. 100)!!!"
 
 Oh... What should we do? I'm starting to feel like breaking them into pieces...!!! The one angel I hate the most among the ones I hate the most has appeared!!! A piece of trash that tries to cozy up to our side despite being an angel!!! A scumbag who claims to be a "Fallen Angel" just by putting on black angel wings!!! Even though they approach the demon side, they still insist, "No, I'm an angel~"!!! The garbage bastards who still claim to be angels even after getting close to the devil's side...!!!
 
@@ -320,9 +320,9 @@ Oh... What should we do? I'm starting to feel like breaking them into pieces...!
 
 "Well, isn't this a coincidence!! I hate angels too! Die! Perforate, Curse Spear!!!"
 
-“Weak!!! Dealt 2,881 damage to the Fallen Angel Nurael (Lv. 100)! Inflicted with curse status!”
+"Weak!!! Dealt 2,881 damage to the Fallen Angel Nurael (Lv. 100)! Inflicted with curse status!"
 
-“Gwaaaaaahhhh...!!!”
+"Gwaaaaaahhhh...!!!"
 
 "Holy attribute!"
 

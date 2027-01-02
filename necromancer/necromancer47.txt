@@ -1,6 +1,6 @@
 Chapter 47: Fun, Momentum, and Mystery
 
-◆ Demon Temple, 3rd Floor ◆
+◆ Demon God Temple - 3rd Floor ◆
 
 "If we hadn't brought that out, there wouldn't have been enough corpses, but seriously, the timing was just perfect back then, wasn't it~♡"
 
@@ -14,9 +14,9 @@ Bahh! (Bahh?)
 
 What are we doing right now, you ask? We're conducting a ritual to resurrect the Siren Lorelei-chan. With the help of Babylon-chan, of course. I wasn't sure about the order of the materials.
 
-At that time, my Animate Mix Fetish skill had an expectation level of 'at worst, the sanctuary disappears', and 'maybe the Church of the Demon God Babylon is built, perhaps?' It seems like that was the case. Then, this skill, which occasionally activates One More Chance, triggered, and I was further demanded to add materials like the base body, corpses, and cursed items. So, I foolishly added the base body and cursed items, and then, conveniently, an angel fell, providing the necessary corpses. As a result, unexpectedly, the Demon Temple appeared, thanks to Babylon-chan.
+At that time, my Animate Mix Fetish skill had an expectation level of 'at worst, the sanctuary disappears', and 'maybe the Church of the Demon God Babylon is built, perhaps?' It seems like that was the case. Then, this skill, which occasionally activates One More Chance, triggered, and I was further demanded to add materials like the base body, corpses, and cursed items. So, I foolishly added the base body and cursed items, and then, conveniently, an angel fell, providing the necessary corpses. As a result, unexpectedly, the Demon God Temple appeared, thanks to Babylon-chan.
 
-By the way, why don't I collapse even when facing Babylon-chan? Well, that's thanks to a special drink I received from Tornado-san. I was a bit worried about drinking it, but when I asked the administration through the question page, they replied, "Since it's managed in a virtual world, it's safe. It's okay". So, I downed it all at once. It works regardless of whether it's a boss or an undead. Amazing, isn't it? It's not a status abnormality, but a positive effect called [Good Feeling], so there's no problem. Heh...heh... Ah, by the way, the only ones around are Per-chan and all of her attendants. The others are busy at the moment.
+By the way, why don't I collapse even when facing Babylon-chan? Well, that's thanks to a special drink I received from Tornado-san. I was a bit worried about drinking it, but when I asked the administration through the question page, they replied, "Since it's managed in a virtual world, it's safe. It's okay". So, I downed it all at once. It works regardless of whether it's a boss or an undead. Amazing, isn't it? It's not a status ailment, but a positive effect called [Good Feeling], so there's no problem. Heh...heh... Ah, by the way, the only ones around are Per-chan and all of her attendants. The others are busy at the moment.
 
 "Well then, here we go."
 
@@ -44,7 +44,7 @@ Um, well, I'll wake her up. Lorelei-san, the Siren. Yes, rise!
 
 "Silver harp"
 
-"Undead creation is activated, resurrecting the undead target—Interference not possible. This is the Demon Temple ruled by the Demon God Babylon."
+"Undead creation is activated, resurrecting the undead target—Interference not possible. This is the Demon God Temple ruled by the Demon God Babylon."
 
 "Direct intervention from the goddess Meltis has failed. The undead target will be resurrected."
 
@@ -100,7 +100,7 @@ Hmm!!! Babylon-chan seems to be laughing for some reason! Ah, Donta, so warm... 
 
 "Donta... so warm... fluffy..."
 
-"That’s not relevant at all!!! Explain!! Hey, explain!!! Why was I woken up to hear such things!? Unbelievable!! I won't sleep!!!!"
+"That's not relevant at all!!! Explain!! Hey, explain!!! Why was I woken up to hear such things!? Unbelievable!! I won't sleep!!!!"
 
 "Wawawaw~..."
 
@@ -114,7 +114,7 @@ Fluffy... fluffy... fluffy~~~
 
 ◆ ◆ ◆
 
-… After that, Lorelei, also known as Laura-chan, apparently heard various things from Pers-chan. And after hearing in detail why Dogel and Natalia were blown up, she seemed terribly depressed and struggled with the absurdity of how easily things from her past were erased, and she seemed to wrestle with her emotions until they finally overflowed and she let go.
+... After that, Lorelei, also known as Laura-chan, apparently heard various things from Pers-chan. And after hearing in detail why Dogel and Natalia were blown up, she seemed terribly depressed and struggled with the absurdity of how easily things from her past were erased, and she seemed to wrestle with her emotions until they finally overflowed and she let go.
 
 "... Hey, is this really a city named after me?"
 
@@ -162,39 +162,39 @@ Babylon-chan likes me too, hmm... Yep, it's wonderful... Such a sight to behold.
 
 ・Status
 
-【Name】Captain Tornado
+[Name] Captain Tornado
 
-【Level】5
+[Level] 5
 
-【Attributes】Boss Attribute, Water Attribute, Demon Type, Medium-sized
+[Attributes] Boss Attribute, Water Attribute, Demon Type, Medium-sized
 
-【Gender】Female
+[Gender] Female
 
-【Occupation】★Pirate King, ★Brawler
+[Occupation] ★Pirate King, ★Brawler
 
-【Karma Value】-800 (Legendary Pirate King)
+[Karma Value] -800 (Legendary Pirate King)
 
-【HP】44,570
+[HP] 44,570
 
-【MP】0
+[MP] 0
 
-【VP】5
+[VP] 5
 
-【STR】55+400
+[STR] 55+400
 
-【AGI】55+200
+[AGI] 55+200
 
-【TEC】4
+[TEC] 4
 
-【VIT】55+440
+[VIT] 55+440
 
-【MAG】0
+[MAG] 0
 
-【MND】4
+[MND] 4
 
-【Skills】
+[Skills]
 
-【Pirate King】
+[Pirate King]
 
 ★Tornado Special [VP1] [Acceleration per Attack] [Armor Destruction]
 
@@ -214,7 +214,7 @@ Pirate King [Passive: Lower limit of Karma value -100]
 
 Like a Storm! [Passive: Absorption of Wind Attribute, Enhancement upon Absorption]
 
-【Brawler】
+[Brawler]
 
 Guillotine Chop [Instant Death]
 
@@ -230,11 +230,11 @@ No Mercy! [Passive: AGI+200]
 
 Demon Deity Worship - Mania [Passive: Lower limit of Karma value -200]
 
-【Equipment Effects (★Bykin Axe)】
+[Equipment Effects (★Bykin Axe)]
 
 ・Dark Attribute Attack
 
-【Equipment】
+[Equipment]
 
 Right Hand: ★Bykin Axe +4
 
@@ -258,37 +258,37 @@ Accessory [Other]: Luxurious Blood Diamond Earrings [VIT+10]
 
 ・Status
 
-【Name】Lorelei
+[Name] Lorelei
 
-【Level】1
+[Level] 1
 
-【Attributes】Boss Attribute, Dark Attribute, Demon Type, Medium-sized
+[Attributes] Boss Attribute, Dark Attribute, Demon Type, Medium-sized
 
-【Gender】Female
+[Gender] Female
 
-【Occupation】★★★ Siren
+[Occupation] ★★★ Siren
 
-【Karma Value】-900 (Witch of Ruined Nations)
+[Karma Value] -900 (Witch of Ruined Nations)
 
-【HP】5,500
+[HP] 5,500
 
-【MP】119,000
+[MP] 119,000
 
-【STR】30
+[STR] 30
 
-【AGI】447
+[AGI] 447
 
-【TEC】494
+[TEC] 494
 
-【VIT】321+15
+[VIT] 321+15
 
-【MAG】667+400
+[MAG] 667+400
 
-【MND】4
+[MND] 4
 
-【Skills】
+[Skills]
 
-【Siren】
+[Siren]
 
 ・Nocturne Nocturne [MP15,000] [Instant Death to Enemy Angels, Major Damage]
 
@@ -312,7 +312,7 @@ Accessory [Other]: Luxurious Blood Diamond Earrings [VIT+10]
 
 ・Chilling Joke [MP1,000] [Freeze All]
 
-【Equipment】
+[Equipment]
 
 Both Hands: Silver Harp
 
@@ -326,7 +326,7 @@ Body 2: Pink Ribbon
 
 Feet: Leather Boots
 
-Accessory [Finger]: ★Unpresented Ring [Abnormal Status Success Rate +50%]
+Accessory [Finger]: ★Unpresented Ring [Status ailment Success Rate +50%]
 
 Accessory [Arm]: Gold Bracelet [VIT+5]
 
@@ -342,7 +342,7 @@ At first glance, it makes you wonder if Lorelei-chan is really strong... But it 
 
 "You areee~~!!!"
 
-"Linne, come over here and sit down. This time, it's a proper drink that even Lia-chan can have."
+"Rinne, come over here and sit down. This time, it's a proper drink that even Lia-chan can have."
 
 "Alright, bottoms up~~~!"
 
@@ -358,7 +358,7 @@ How could such a timid and completely submissive girl cause monsters to go berse
 
 "Oh!? You're right!"
 
-"We'll do it later when Lena-chan comes back..."
+"We'll do it later when Rena-chan comes back..."
 
 "That sounds like a good idea~..."
 

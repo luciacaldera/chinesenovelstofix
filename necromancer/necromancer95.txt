@@ -1,8 +1,8 @@
-Chapter 95: Interlude – Part Three Settings (Sub-Characters)  *With Illustrations
+Chapter 95: Interlude - Part Three Setting Materials, Sub-Characters (With Illustrations)
 
 Author's note: Now that the construction of Babylonix is finished, I've roughly written out the statuses of the sub-characters who have appeared so far (the members of the Stellavelce Suppression Battle). This chapter is an interlude, a settings collection. I hope it will be read by those who enjoy this sort of thing, in the spirit of "Oh~ so this is what their stats are like now~". There are also a few skills that were acquired off-screen and haven't been activated yet.
 
-!!!!!  Due to the nature of this chapter, it contains some mild spoilers  !!!!!
+!!!!! Due to the nature of this chapter, it contains some mild spoilers !!!!!
 
 Also, the contents of the statuses and skills were jotted down as rough notes by the author as the story progressed, so some formats differ and some displays are sloppy. Please bear with me on that. Also, some of the explanatory text is just playing around, so please bear with that too. It's a hobby.
 
@@ -200,19 +200,19 @@ Illustration (By Mitemin)
 
 [Cooking]
 
-・Giant-Sized Cooking Lv3
+・Giant-Sized Cooking Lv. 3
 
-・Cooking (Bread) Lv5
+・Cooking (Bread) Lv. 5
 
-・Cooking (Noodles) Lv5
+・Cooking (Noodles) Lv. 5
 
-・Cooking (Vegetables) Lv6
+・Cooking (Vegetables) Lv. 6
 
-・Cooking (Meat) Lv10 (MAX)
+・Cooking (Meat) Lv. 10 (MAX)
 
-・Cooking (Seafood) Lv10 (MAX)
+・Cooking (Seafood) Lv. 10 (MAX)
 
-・Cooking (Dessert) Lv6
+・Cooking (Dessert) Lv. 6
 
 ・Demon of Cooking [Passive]
 
@@ -340,11 +340,11 @@ Illustration (By Mitemin)
 
 ・Elegant Pavane [HP/MP Recovery]
 
-・？？？？？
+・?????
 
-・？？？？？
+・?????
 
-・？？？？？
+・?????
 
 ・Nightmare Loop [Passive: Keeps dance skills activating through an illusion]
 
@@ -356,11 +356,11 @@ Illustration (By Mitemin)
 
 [Snake Swordsmanship]
 
-・？？？？？
+・?????
 
-・？？？？？
+・?????
 
-・？？？？？
+・?????
 
 ・Ecstasy [The more status ailments applied, the higher the damage]
 
@@ -656,7 +656,7 @@ Accessory [Other]: ?
 
 ・Dark Aspiration [EP 2] [Restores 50% of HP]
 
-・？？？？？
+・?????
 
 ・Stone Wall [MP 20%]
 
@@ -680,7 +680,7 @@ Accessory [Other]: ?
 
 [Awakening Skill]
 
-・Forbidden Curse Prohibition – Word Breaker [EP Break]
+・Forbidden Curse Prohibition - Word Breaker [EP Break]
 
 ┣Target: [Self]
 

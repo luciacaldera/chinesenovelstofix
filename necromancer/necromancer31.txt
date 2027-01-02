@@ -1,4 +1,4 @@
-Chapter 31: Interlude Part 1 - Data and Illustrations -
+Chapter 31: Interlude - Data and Illustrations, Part 1
 
 Having conquered the Underwater Dungeon, the author has roughly listed the status of the main characters who have appeared up to this point. This chapter serves as an intermission and a collection of setting data. I hope those who enjoy this sort of thing will read it and think, "Ah, so this is what their status looks like now." There are also some skills acquired outside of the story that haven't been used yet.
 
@@ -8,99 +8,99 @@ Please note that the contents of status and skills are written by the author as 
 
 Status
 
-【Name】Rinne
+[Name] Rinne
 
-【Level】80
+[Level] 80
 
-【Attributes】Boss Attribute, Undead Attribute, Humanoid Type, Medium-sized
+[Attributes] Boss Attribute, Undead Attribute, Humanoid Type, Medium-sized
 
-【Gender】Female
+[Gender] Female
 
-【Occupation】Death Thanatos
+[Occupation] Death Thanatos
 
-【Karma Value】-600 (Super Sinner)
+[Karma Value] -600 (Super Sinner)
 
-【HP】4,080
+[HP] 4,080
 
-【MP】8,445
+[MP] 8,445
 
-【NP】10/10
+[NP] 10/10
 
-【STR】4
+[STR] 4
 
-【AGI】4
+[AGI] 4
 
-【TEC】4
+[TEC] 4
 
-【VIT】83
+[VIT] 83
 
-【MAG】83
+[MAG] 83
 
-【MND】166
+[MND] 166
 
-【Skills】
+[Skills]
 
 *All stats values are doubled after MP consumption.
 
-【Necromancy】【Hidden】
+[Necromancy][Hidden]
 
-Undead Creation【Special】
+Undead Creation[Special]
 
-Undead Enhancement【Special】
+Undead Enhancement[Special]
 
-Animate Fetish【NP1】【Special】
+Animate Fetish[NP1][Special]
 
-Morgue【10】【Donta】【Aurelia】
+Morgue[10][Donta][Aurelia]
 
-Ritual of Resurrection【Full NP Consumption】
+Ritual of Resurrection[Full NP Consumption]
 
-Bone Shield【MP100】
+Bone Shield[MP100]
 
-Zombie Powder【MP500】
+Zombie Powder[MP500]
 
-Universal Auxiliary Magic【Passive】
+Universal Auxiliary Magic[Passive]
 
-Demon Worship【Passive】
+Demon Worship[Passive]
 
-【Dark Magic】
+[Dark Magic]
 
-Curse Spear【MP80】
+Curse Spear[MP80]
 
-Negative Aura【MP100】
+Negative Aura[MP100]
 
-Negative Burst【MP400】
+Negative Burst[MP400]
 
-【Equipment Skills】
+[Equipment Skills]
 
-Dark Rain【MP4,000】
+Dark Rain[MP4,000]
 
-Flight【MP300】
+Flight[MP300]
 
-【Awakening Skills】
+[Awakening Skills]
 
-Erosion of Death【NP Break】【Gradual decrease in HP・MP】【Undead・Demon Enhancement】
+Erosion of Death[NP Break][Gradual decrease in HP・MP][Undead・Demon Enhancement]
 
-【Equipment】
+[Equipment]
 
-Right Hand: Staff of Skulls +7【Avatar: Black Princess Parasol】
+Right Hand: Staff of Skulls +7[Avatar: Black Princess Parasol]
 
-Left Hand: Left Hand of Announcing Demise・Prequel【Animate Fetish】
+Left Hand: Left Hand of Announcing Demise・Prequel[Animate Fetish]
 
-Head: Magician's Hat【Avatar: Veil with Embroidery・Black】
+Head: Magician's Hat[Avatar: Veil with Embroidery・Black]
 
-Body 1: Magician's Robe【Avatar: ★Classic Princess Lolita Dress・Black】
+Body 1: Magician's Robe[Avatar: ★Classic Princess Lolita Dress・Black]
 
-Body 2: ★★Wings of Madness【Avatar: Underwear・Lace・Black】【Dark Rain】【Flight】
+Body 2: ★★Wings of Madness[Avatar: Underwear・Lace・Black][Dark Rain][Flight]
 
-Feet: Leather Boots【Avatar: Lace-up Long Boots・Black】
+Feet: Leather Boots[Avatar: Lace-up Long Boots・Black]
 
-Accessory [Finger]: ★Abyssal Desires of Death・Of Aitz【Grants Undead Attribute】【Grants Boss Attribute】
+Accessory [Finger]: ★Abyssal Desires of Death・Of Aitz[Grants Undead Attribute][Grants Boss Attribute]
 
-Accessory [Arm]: ★Crimson Bangle【Status Ailment Fixed Success Rate +30%】【Fire Nullification】
+Accessory [Arm]: ★Crimson Bangle[Status Ailment Fixed Success Rate +30%][Fire Nullification]
 
-Accessory [Neck]: ★Stella Verche Royal Necklace【Curse Enhancement】【Automatic HP Recovery Stop】【MP Consumption Doubled】【MP Consumption Doubled HP Recovery】
+Accessory [Neck]: ★Stella Verche Royal Necklace[Curse Enhancement][Automatic HP Recovery Stop][MP Consumption Doubled][MP Consumption Doubled HP Recovery]
 
-Accessory [Others]: ★Crimson Pearl【Status Ailment Fixed Success Rate +20%】【Water Nullification】
+Accessory [Others]: ★Crimson Pearl[Status Ailment Fixed Success Rate +20%][Water Nullification]
 
 The weapon, Staff of Skulls, was loot obtained during PK. Although not explicitly described, it was picked up.
 
@@ -178,89 +178,89 @@ Awakening Skill [Erosion of Death] decreases HP and MP by 1% per second.
 
 Status
 
-【Name】Perseus
+[Name] Perseus
 
-【Level】80
+[Level] 80
 
-【Attributes】Dark Attribute, Demon Type, Medium-sized
+[Attributes] Dark Attribute, Demon Type, Medium-sized
 
-【Gender】Female
+[Gender] Female
 
-【Occupation】Execution Princess
+[Occupation] Execution Princess
 
-【Karma Value】-600 (Super Sinner)
+[Karma Value] -600 (Super Sinner)
 
-【HP】16,080
+[HP] 16,080
 
-【MP】4,459
+[MP] 4,459
 
-【PP】10/10
+[PP]10/10
 
-【STR】8+162
+[STR] 8+162
 
-【AGI】4+242
+[AGI] 4+242
 
-【TEC】4
+[TEC] 4
 
-【VIT】8+241
+[VIT] 8+241
 
-【MAG】324+20
+[MAG] 324+20
 
-【MND】4
+[MND] 4
 
-【Skills】
+[Skills]
 
-【Magic Swordsmanship】【Hidden】
+[Magic Swordsmanship][Hidden]
 
-Summon Magic Sword【Consumes MP10 per second】
+Summon Magic Sword[Consumes MP10 per second]
 
-Twin Summon Magic Swords【Consumes MP20 per second】
+Twin Summon Magic Swords[Consumes MP20 per second]
 
-Great Summon Magic Sword【Consumes MP20 per second】
+Great Summon Magic Sword[Consumes MP20 per second]
 
-Hyper Slash【MP500】
+Hyper Slash[MP500]
 
-Calamity Wave【MP444】
+Calamity Wave[MP444]
 
-Wallachia【MP2,000】
+Wallachia[MP2,000]
 
-【Execution Princess】【Hidden】
+[Execution Princess][Hidden]
 
-Maiden's Charge【PP1】
+Maiden's Charge[PP1]
 
-Maiden's Blessing【PP1】
+Maiden's Blessing[PP1]
 
-Magic Shield Aegis【PP1】【Penetrate 10】
+Magic Shield Aegis[PP1][Penetrate 10]
 
-Execution Grasp【PP1】【Recovery】
+Execution Grasp[PP1][Recovery]
 
-Elegant & Dynamic【Passive】
+Elegant & Dynamic[Passive]
 
-Demon Worship【Passive】
+Demon Worship[Passive]
 
-【Awakening Skill】
+[Awakening Skill]
 
-Princess Crisis【PP Break】【Massive Damage】
+Princess Crisis[PP Break][Massive Damage]
 
-【Equipment】
+[Equipment]
 
 Right Hand: Not Applicable
 
 Left Hand: Not Applicable
 
-Head: Platinum Helm +7【Avatar: ★Princess Crown】
+Head: Platinum Helm +7[Avatar: ★Princess Crown]
 
-Body 1: Platinum Armor +7【Avatar: ★Princess Knight Armor・Red】
+Body 1: Platinum Armor +7[Avatar: ★Princess Knight Armor・Red]
 
-Body 2: Platinum Under Armor +7【Avatar: White Leotard】
+Body 2: Platinum Under Armor +7[Avatar: White Leotard]
 
-Feet: Platinum Greaves +7【Avatar: ★Princess Knight Greaves・White】
+Feet: Platinum Greaves +7[Avatar: ★Princess Knight Greaves・White]
 
 Accessory [Finger]: ★★Unstoppable・Mermaid's Tears
 
-Accessory [Arm]: ★Executioner's Gold【Hidden】【Disguised Name: Golden Gauntlet】
+Accessory [Arm]: ★Executioner's Gold[Hidden][Disguised Name: Golden Gauntlet]
 
-Accessory [Neck]: Turquoise Necklace【VIT+1】
+Accessory [Neck]: Turquoise Necklace[VIT+1]
 
 Accessory [Others]: ★Darkness Pearl
 
@@ -272,7 +272,7 @@ Has a class performance that makes it difficult to gain MP.
 
 ★★Mermaid's Tears have a 20% chance of nullifying direct attacks.
 
-┗ 【Skyfish Card】Increases AGI based on level. Nullifies Slow.
+┗ [Skyfish Card]Increases AGI based on level. Nullifies Slow.
 
 The bracelet is the Magic Sword Holder's Gauntlet, granting dark attribute and demonization.
 
@@ -338,27 +338,27 @@ Although it may seem like insane performance, Perseus can quickly lose to oppone
 
 Status
 
-【Name】Donta
+[Name] Donta
 
-【Level】45
+[Level] 45
 
-【Attributes】Boss Attribute, Undead Attribute, Demon Type, Large-sized
+[Attributes] Boss Attribute, Undead Attribute, Demon Type, Large-sized
 
-【Gender】Male
+[Gender] Male
 
-【Occupation】Champion Warg
+[Occupation] Champion Warg
 
-【Karma Value】0
+[Karma Value] 0
 
-【HP】27,440
+[HP] 27,440
 
-【MP】0
+[MP] 0
 
-【STR】398
+[STR] 398
 
-【Skills】
+[Skills]
 
-【Giant Demon Wolf King】
+[Giant Demon Wolf King]
 
 Slash Annihilation
 
@@ -372,37 +372,37 @@ Powerful Howl
 
 Adamantine
 
-Doppel【Passive】
+Doppel[Passive]
 
-Commander【Passive】
+Commander[Passive]
 
-Golden Right Paw【Passive】
+Golden Right Paw[Passive]
 
-【Others】
+[Others]
 
-Beloved Mascot【Passive】
+Beloved Mascot[Passive]
 
-Impeccably brute composition. And behold, this utterly broken status... This is the difference between humans and monsters…
+Impeccably brute composition. And behold, this utterly broken status... This is the difference between humans and monsters...
 
-【Slash Annihilation】is a skill to tear apart with claws. Apparently, he's had it since he was a ☆1 wolf, but he never had to use it.
+[Slash Annihilation]is a skill to tear apart with claws. Apparently, he's had it since he was a ☆1 wolf, but he never had to use it.
 
-【Explosive Two-Stage Palm】is a furious double slap with the front paws. It's hard to believe that it has such staggering power, but its force is unmatched.
+[Explosive Two-Stage Palm]is a furious double slap with the front paws. It's hard to believe that it has such staggering power, but its force is unmatched.
 
-【Warg Bullet】is a charging attack unleashed from his overwhelming bulk. It can stun opponents.
+[Warg Bullet]is a charging attack unleashed from his overwhelming bulk. It can stun opponents.
 
-【Devouring Shred】is an advanced biting skill. It has the effect of damaging armor.
+[Devouring Shred]is an advanced biting skill. It has the effect of damaging armor.
 
 ┗ The damage effect requires repair, leaving the equipment unusable and losing its effects.
 
-【Powerful Howl】is a "Waoon" that ruptures eardrums. It causes Stun.
+[Powerful Howl]is a "Waoon" that ruptures eardrums. It causes Stun.
 
-【Adamantine】hardens a part of his body, reducing damage by 90%. It's strong against puncture attacks but weak against surface attacks.
+[Adamantine]hardens a part of his body, reducing damage by 90%. It's strong against puncture attacks but weak against surface attacks.
 
-【Doppel】duplicates all these skills twice. Is he insane?
+[Doppel]duplicates all these skills twice. Is he insane?
 
-【Commander】allows him to command lower-tier animal-type monsters. This is how he managed to command wolves in the early stages.
+[Commander]allows him to command lower-tier animal-type monsters. This is how he managed to command wolves in the early stages.
 
-【Golden Right Paw】is a passive skill that activates when attacking with the right front leg.
+[Golden Right Paw]is a passive skill that activates when attacking with the right front leg.
 
 ┣ When attacking with the right front leg, Critical Rate +25%.
 
@@ -422,97 +422,97 @@ Somehow, he ended up with the skill "Beloved Mascot."
 
 Status
 
-【Name】Aurelia Stellavelce
+[Name] Aurelia Stellavelce
 
-【Level】35
+[Level] 35
 
-【Attributes】Boss Attribute, Dark Attribute, Demon Type, Small-sized
+[Attributes] Boss Attribute, Dark Attribute, Demon Type, Small-sized
 
-【Gender】Female
+[Gender] Female
 
-【Occupation】Disaster Witch
+[Occupation] Disaster Witch
 
-【Karma Value】-166
+[Karma Value] -166
 
-【HP】999
+[HP] 999
 
-【MP】17,990
+[MP] 17,990
 
-【WP】6
+[WP]6
 
-【STR】4
+[STR] 4
 
-【AGI】4
+[AGI] 4
 
-【TEC】4+277
+[TEC] 4+277
 
-【VIT】4+15
+[VIT] 4+15
 
-【MAG】570+100
+[MAG] 570+100
 
-【MND】229
+[MND] 229
 
-【Skills】
+[Skills]
 
-【Catastrophic Sorcery】
+[Catastrophic Sorcery]
 
-Megana Palm【MP1,500】
+Megana Palm[MP1,500]
 
-Extinction Incendiary Annihilation Palm【MP4,400】
+Extinction Incendiary Annihilation Palm[MP4,400]
 
-Blizzard Cracker【MP1,500】
+Blizzard Cracker[MP1,500]
 
-Mute Blizzard【MP4,400】
+Mute Blizzard[MP4,400]
 
-Cyclone Burst【MP1,500】
+Cyclone Burst[MP1,500]
 
-Slicing Storm Guillotine Cyclone【MP4,400】
+Slicing Storm Guillotine Cyclone[MP4,400]
 
-【Disaster Witch】
+[Disaster Witch]
 
-Grimoire Creation【WP3】
+Grimoire Creation[WP3]
 
-Summoning Familiar【Black Cat】【WP2】
+Summoning Familiar[Black Cat][WP2]
 
-Summoning Familiar【Bat】【WP1】
+Summoning Familiar[Bat][WP1]
 
-Enhanced Complete Chant【Passive】
+Enhanced Complete Chant[Passive]
 
-Dragon Language【Passive】
+Dragon Language[Passive]
 
-Magical Technique【Passive】
+Magical Technique[Passive]
 
-Broom Control【Passive】
+Broom Control[Passive]
 
-Magical High Boost【Passive】
+Magical High Boost[Passive]
 
-Idolization of Demons【Passive】
+Idolization of Demons[Passive]
 
-【Awakening Skill】
+[Awakening Skill]
 
-Catastrophic Power Awakening【WP Break】
+Catastrophic Power Awakening[WP Break]
 
-【Equipment】
+[Equipment]
 
-Both Hands: Little Witch Broom - Silver Sea +4【Fire Magic Power Halved】【Water Magic 1.30+0.08x】
+Both Hands: Little Witch Broom - Silver Sea +4[Fire Magic Power Halved][Water Magic 1.30+0.08x]
 
-Backup: ★ Witch Broom - Crimson Sea - Crimson +4【Water Magic Power Halved】【Fire Magic 1.50+0.12x】
+Backup: ★ Witch Broom - Crimson Sea - Crimson +4[Water Magic Power Halved][Fire Magic 1.50+0.12x]
 
-Head: Witch's Hat +4【Avatar: Witch Girl Hat - Black Front, Red Back】
+Head: Witch's Hat +4[Avatar: Witch Girl Hat - Black Front, Red Back]
 
-Body 1: Witch's Robe +4【Avatar: Witch Girl One Piece】
+Body 1: Witch's Robe +4[Avatar: Witch Girl One Piece]
 
-Body 2: White Drawers +4【Avatar: White Tights】
+Body 2: White Drawers +4[Avatar: White Tights]
 
-Feet: Leather Boots +4【Avatar: Witch Girl Pumps】
+Feet: Leather Boots +4[Avatar: Witch Girl Pumps]
 
-Accessory【Ring】: Diamond Ring【VIT+5】
+Accessory[Ring]: Diamond Ring[VIT+5]
 
-Accessory【Bracelet】: Diamond Bangle【VIT+5】
+Accessory[Bracelet]: Diamond Bangle[VIT+5]
 
-Accessory【Necklace】: Diamond Necklace【VIT+5】
+Accessory[Necklace]: Diamond Necklace[VIT+5]
 
-Accessory【Other】: ★ Squid Ink【Physical Attack Power -100%】【Magic Attack Power +50%】
+Accessory[Other]: ★ Squid Ink[Physical Attack Power -100%][Magic Attack Power +50%]
 
 ・Perfect magician setup, surprisingly low HP
 
@@ -528,7 +528,7 @@ Accessory【Other】: ★ Squid Ink【Physical Attack Power -100%】【Magic Att
 
 ┣ However, unable to activate water magic
 
-┣ Embedded with 【Concentration Charger Card】, effect: MP recovery speed +150%
+┣ Embedded with [Concentration Charger Card], effect: MP recovery speed +150%
 
 ┗ 2 empty slots available
 
@@ -586,39 +586,39 @@ Regarding equipment, she mostly uses items acquired during PvP encounters.
 
 ・Status
 
-【Name】07XB785Y Rena
+[Name] 07XB785Y Rena
 
-【Level】79
+[Level] 79
 
-【Attribute】Darkness Attribute, Demon Type, Medium
+[Attribute] Darkness Attribute, Demon Type, Medium
 
-【Gender】Female
+[Gender] Female
 
-【Occupation】Magic Bullet Shooter
+[Occupation] Magic Bullet Shooter
 
-【Karma Value】-600
+[Karma Value] -600
 
-【HP】6,889
+[HP] 6,889
 
-【MP】14,228
+[MP] 14,228
 
-【BP】10
+[BP]10
 
-【STR】4+80
+[STR] 4+80
 
-【AGI】8+160
+[AGI] 8+160
 
-【TEC】320+100
+[TEC] 320+100
 
-【VIT】4+85
+[VIT] 4+85
 
-【MAG】4+160
+[MAG] 4+160
 
-【MND】4+80
+[MND] 4+80
 
-【Skills】
+[Skills]
 
-【Marksmanship】
+[Marksmanship]
 
 Piercing Shot [MP5%]
 
@@ -630,7 +630,7 @@ Quick Draw Shot [MP5%]
 
 Deadend Shot [MP40%]
 
-【Magic Bullet Shooter】
+[Magic Bullet Shooter]
 
 Magic Bullet Creation [BP1]
 
@@ -648,11 +648,11 @@ Weakness Exploit Enhancement [Passive]
 
 Idolization of Demons [Passive]
 
-【Awakening Skill】
+[Awakening Skill]
 
 Shooting Requiem [BP Break]
 
-【Equipment】
+[Equipment]
 
 Both Hands: ★Magic Cannon Zamiel
 
@@ -768,39 +768,39 @@ That concludes the status of the five characters. Next, I will provide the statu
 
 Status:
 
-【Name】: LovesNapping
+[Name]: LovesNapping
 
-【Level】: 35
+[Level]: 35
 
-【Attribute】: Dark Attribute, Demon Type, Medium-sized
+[Attribute]: Dark Attribute, Demon Type, Medium-sized
 
-【Gender】: Female
+[Gender]: Female
 
-【Occupation】: Destroyer of Destruction
+[Occupation]: Destroyer of Destruction
 
-【Karma Value】: -500 (Extremely Wicked)
+[Karma Value]: -500 (Extremely Wicked)
 
-【HP】: 9,990
+[HP]: 9,990
 
-【MP】: 15
+[MP]: 15
 
-【DP】: 5
+[DP]: 5
 
-【STR】: ?
+[STR]: ?
 
-【AGI】: ?
+[AGI]: ?
 
-【TEC】: ?
+[TEC]: ?
 
-【VIT】: ?
+[VIT]: ?
 
-【MAG】: ?
+[MAG]: ?
 
-【MND】: ?
+[MND]: ?
 
-【Skills】
+[Skills]
 
-【Fighting Techniques (Evil)】
+[Fighting Techniques (Evil)]
 
 ・Crash Knuckle
 
@@ -810,23 +810,23 @@ Status:
 
 ・Mount Hammer
 
-・Deadly Combo 【Passive】
+・Deadly Combo [Passive]
 
-【Dirty】
+[Dirty]
 
-・Super Poison Creation 【DP5】
+・Super Poison Creation [DP5]
 
-・Poison Coating 【DP1】
+・Poison Coating [DP1]
 
-・Poison Buster Bomb 【DP5】
+・Poison Buster Bomb [DP5]
 
-・Cowardice 【Passive】
+・Cowardice [Passive]
 
-・Super Poison Resistance 【Passive】
+・Super Poison Resistance [Passive]
 
-・Super Poison Consumption 【Passive】
+・Super Poison Consumption [Passive]
 
-【Equipment】
+[Equipment]
 
 Right Hand: ★Double Serial Killer - Agito, the Slaughterer's Head
 
@@ -834,11 +834,11 @@ Left Hand: None
 
 Head: Moon Circlet +7
 
-Body: ★Dragon Bone Armor +10【AGI+5】【Fire・Water・Wind・Earth Damage Reduction】
+Body: ★Dragon Bone Armor +10[AGI+5][Fire・Water・Wind・Earth Damage Reduction]
 
 Body 2: Tight Innerwear - Black +7
 
-Feet: High Leather Boots +7 【AGI+5】
+Feet: High Leather Boots +7 [AGI+5]
 
 Accessories [Ring]: ?
 
@@ -846,7 +846,7 @@ Accessories [Bracelet]: ?
 
 Accessories [Necklace]: ?
 
-Accessories [Others]: ★Hydra Tattoo 【Dark Attribute】【Demonization】【Super Poison Resistance】【Super Poison Consumption】
+Accessories [Others]: ★Hydra Tattoo [Dark Attribute][Demonization][Super Poison Resistance][Super Poison Consumption]
 
 ・Fighting skills do not consume MP.
 
@@ -858,11 +858,11 @@ Accessories [Others]: ★Hydra Tattoo 【Dark Attribute】【Demonization】【S
 
 ┗ The inserted cards are two cards that increase damage against humanoid types by 1.2 times.
 
-・★Dragon Bone Armor was purchased from Lena.
+・★Dragon Bone Armor was purchased from Rena.
 
-┣ Lena sold this due to her dislike for heavy armor.
+┣ Rena sold this due to her dislike for heavy armor.
 
-┣ Even when combined with Lena's ring, it only provides up to 75% resistance with double reduction.
+┣ Even when combined with Rena's ring, it only provides up to 75% resistance with double reduction.
 
 ┗ The price was a whopping 35 million silver.
 
@@ -882,39 +882,39 @@ Accessories [Others]: ★Hydra Tattoo 【Dark Attribute】【Demonization】【S
 
 Status
 
-【Name】Baldy
+[Name] Baldy
 
-【Level】70
+[Level] 70
 
-【Attribute】Holy Attribute・Humanoid Type・Medium
+[Attribute] Holy Attribute・Humanoid Type・Medium
 
-【Gender】Male
+[Gender] Male
 
-【Occupation】Chef
+[Occupation] Chef
 
-【Karma Value】+500 (Saint)
+[Karma Value]+500 (Saint)
 
-【HP】33,550
+[HP] 33,550
 
-【MP】10
+[MP] 10
 
-【CP Cooking Points】5
+[CP Cooking Points]5
 
-【STR】174
+[STR] 174
 
-【AGI】74
+[AGI] 74
 
-【TEC】74
+[TEC] 74
 
-【VIT】174
+[VIT] 174
 
-【MAG】4
+[MAG] 4
 
-【MND】304
+[MND] 304
 
-【Skills】
+[Skills]
 
-【Chef's Killing Techniques】
+[Chef's Killing Techniques]
 
 ・Weapon Guard
 
@@ -926,21 +926,21 @@ Status
 
 ・Reduced to Dust! [Exclusive to Slashing Weapons]
 
-【Cooking】
+[Cooking]
 
-・Gigantic Cuisine Lv1
+・Gigantic Cuisine Lv. 1
 
-・Cooking (Bread) Lv4
+・Cooking (Bread) Lv. 4
 
-・Cooking (Noodles) Lv3
+・Cooking (Noodles) Lv. 3
 
-・Cooking (Vegetables) Lv4
+・Cooking (Vegetables) Lv. 4
 
-・Cooking (Meat) Lv5
+・Cooking (Meat) Lv. 5
 
-・Cooking (Seafood) Lv10 (MAX)
+・Cooking (Seafood) Lv. 10 (MAX)
 
-・Cooking (Desserts) Lv2
+・Cooking (Desserts) Lv. 2
 
 Iron Chef [Passive]
 
@@ -952,7 +952,7 @@ Saint [Passive] [※ON/OFF]
 
 Inspirational Figure [Passive]
 
-【Equipment】
+[Equipment]
 
 Right Hand: ★Gigantic Skillet +10
 

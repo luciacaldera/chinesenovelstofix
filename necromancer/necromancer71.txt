@@ -1,8 +1,8 @@
 Chapter 71: Discovery
 
-◆ Demon Temple - Guild Room  [Lobby]  ◆
+◆ Demon God Temple - Guild Room [Lobby] ◆
 
-…The cause has been identified.
+...The cause has been identified.
 
 During the process of mixing Animate Fetish, Witch Broom, Butcher Shark, and Cursed Coin, the corpse of the Slaughterer that was placed next to them was also swallowed. It's a case of foreign matter contamination... foreign matter contamination...
 
@@ -34,27 +34,27 @@ Well, after the success, the number of entries in "Suggestions for Cursed Object
 
 Alright, then. Here is the completed broom. Please take a look.
 
-[★★Shark & Destroy! Shark-shaped Hurricane Cleaner!]  (Supreme, Mystic, Broom, Slotless)
+[★★Shark & Destroy! Shark-shaped Hurricane Cleaner!] (Supreme, Mystic, Broom, Slotless)
 
 If you haven't learned the skill [Broom Control] , you can't equip this item.
 
-[Curse]  When using this equipment's skill, a sonar sound or suction sound will play.
+[Curse] When using this equipment's skill, a sonar sound or suction sound will play.
 
-[Curse]  Physical attack power -99%
+[Curse] Physical attack power -99%
 
-[Curse]  This equipment's skill must be activated by pressing the button on the main body.
+[Curse] This equipment's skill must be activated by pressing the button on the main body.
 
-Skill [Item Search]  can be used.
+Skill [Item Search] can be used.
 
-Skill [Enemy Search]  can be used.
+Skill [Enemy Search] can be used.
 
-Skill [Item Vacuum]  can be used.
+Skill [Item Vacuum] can be used.
 
-Skill [Destroy Hurricane Cleaner]  can be used.
+Skill [Destroy Hurricane Cleaner] can be used.
 
-…Cute and high-functioning! Searches for hidden items thoroughly! A new product that doesn't need a cord and can switch between handy and stick types!
+...Cute and high-functioning! Searches for hidden items thoroughly! A new product that doesn't need a cord and can switch between handy and stick types!
 
-Cannot be enhanced - Cannot be destroyed - Registered to: [Mitchell]  - Weight: 3.0kg
+Cannot be enhanced - Cannot be destroyed - Registered to: [Mitchell] - Weight: 3.0kg
 
 This takes courage to call a broom. No matter how you look at it, it's a vacuum cleaner. Thank you very much. The tail part serves as a handle, and the main body looks like a deformed Butcher Shark... no, it's a broom! It even has a seat on the back to make it easy to ride! And it has a handle to hold onto! A vacuum cleaner... no!! A broom!!!
 
@@ -72,7 +72,7 @@ So, the crucial functions! The mouth part sucks up everything with great force! 
 
 "Oh, you're right. The exhilaration effect from Eris's illusion is gone!"
 
-"Seems like it can absorb buffs too. It doesn’t affect me, but it looks like it has a dispel effect. This is excellent equipment for support and debuff roles… thank you, Rinne."
+"Seems like it can absorb buffs too. It doesn't affect me, but it looks like it has a dispel effect. This is excellent equipment for support and debuff roles... thank you, Rinne."
 
 "I'm glad you like it!"
 
@@ -80,13 +80,13 @@ Sorry, Mitchell. But honestly? It just looks like you're riding a big whale plus
 
 "Make sure you don't hit your allies with it, okay?"
 
-"We need to check the effect range properly. It would be ridiculous to strip the buffs you’ve applied yourself."
+"We need to check the effect range properly. It would be ridiculous to strip the buffs you've applied yourself."
 
 "Is Enchantress a support role for magic?"
 
-"Yes, my attack capability is completely dead, but I can temporarily boost STR and MAG, increase attack multipliers, create barriers to block a few direct attacks, entangle enemies with magical thorns, forcefully change attack attributes to dark, and temporarily grant an aura that absorbs dark attributes. As a trade-off, my HP gradually decreases. Basically, it’s about 0.3% per second."
+"Yes, my attack capability is completely dead, but I can temporarily boost STR and MAG, increase attack multipliers, create barriers to block a few direct attacks, entangle enemies with magical thorns, forcefully change attack attributes to dark, and temporarily grant an aura that absorbs dark attributes. As a trade-off, my HP gradually decreases. Basically, it's about 0.3% per second."
 
-"Isn't that extremely high-performance…?"
+"Isn't that extremely high-performance...?"
 
 "If the tank is in danger, you can temporarily switch by giving the monster the dark attribute and standing there with the dark absorption aura!"
 
@@ -94,29 +94,29 @@ Sorry, Mitchell. But honestly? It just looks like you're riding a big whale plus
 
 "That's way too unfair!"
 
-"It takes time to apply the dark attribute, so it’s not as high-performance as you think. If you mistime it slightly, you’ll take the attack before the change and die."
+"It takes time to apply the dark attribute, so it's not as high-performance as you think. If you mistime it slightly, you'll take the attack before the change and die."
 
-Wow… Mitchell, isn't that incredibly high-performance? Her attack capability is completely sacrificed for support and debuffing... I love it! A behind-the-scenes powerhouse role… wait, isn’t that similar to me?! If Mitchell and I team up, Chiyo and the others’ attack power might explode, right?! Oh, but the support roles might interfere with each other, so I’m not sure. The higher value might take precedence if there’s overlap, like with attack multipliers or Big sis’s orders, so we can’t say for sure. If there are four supports, the super buffs would be overwhelming.
+Wow... Mitchell, isn't that incredibly high-performance? Her attack capability is completely sacrificed for support and debuffing... I love it! A behind-the-scenes powerhouse role... wait, isn't that similar to me?! If Mitchell and I team up, Chiyo and the others' attack power might explode, right?! Oh, but the support roles might interfere with each other, so I'm not sure. The higher value might take precedence if there's overlap, like with attack multipliers or Big sis's orders, so we can't say for sure. If there are four supports, the super buffs would be overwhelming.
 
-"Alright! First, let’s go over what everyone can do, then we’re off to hunt dragons!"
+"Alright! First, let's go over what everyone can do, then we're off to hunt dragons!"
 
 "Only five level 60 dragons and one level 75 dragon have been defeated. If you lose, they completely recover and it starts over. It's to prevent zombie attacks."
 
 "There are 80 of them, right?"
 
-"No, 81. The central giant dome has a level 140 dragon that’s supposed to be the strongest. I’d love to fight it just once!"
+"No, 81. The central giant dome has a level 140 dragon that's supposed to be the strongest. I'd love to fight it just once!"
 
 "We want to know how effective our attacks are!"
 
 "Exactly. I want to know about the top one."
 
-"Alright, let’s go greet the level 140 dragon first!"
+"Alright, let's go greet the level 140 dragon first!"
 
-Alright, it's dragon hunting time!! Napping’s team is going to greet the level 140 dragon first! Yeah, level 140 must be super strong… though I remember fighting levels 272, 321, and 444. But considering that a level 444 whale and a level 140 dragon are probably stronger from an insider’s perspective, the level 140 dragon is likely more powerful.
+Alright, it's dragon hunting time!! Napping's team is going to greet the level 140 dragon first! Yeah, level 140 must be super strong... though I remember fighting levels 272, 321, and 444. But considering that a level 444 whale and a level 140 dragon are probably stronger from an insider's perspective, the level 140 dragon is likely more powerful.
 
-In this game, levels are kind of just for show. Chiyo-chan is level 30, and I’m level 85, but it’s the level for that race/job, so a level 1 spirit fox isn’t the same as a level 1 slime. There are internal differences.
+In this game, levels are kind of just for show. Chiyo-chan is level 30, and I'm level 85, but it's the level for that race/job, so a level 1 spirit fox isn't the same as a level 1 slime. There are internal differences.
 
-So what I’m saying is, if a dragon, which doesn’t seem like it levels up much, is level 140, it’s definitely dangerous. Wait… does that mean Chiyo-chan being level 125 back then was actually incredibly high…? Why did she die so easily then?! I have to ask!
+So what I'm saying is, if a dragon, which doesn't seem like it levels up much, is level 140, it's definitely dangerous. Wait... does that mean Chiyo-chan being level 125 back then was actually incredibly high...? Why did she die so easily then?! I have to ask!
 
 "Chiyo-chan, Chiyo-chan!"
 
@@ -124,15 +124,15 @@ So what I’m saying is, if a dragon, which doesn’t seem like it levels up muc
 
 "Do you remember when you attacked us back then?"
 
-"I’m truly sorry, I was starving at the time…!"
+"I'm truly sorry, I was starving at the time...!"
 
-"That’s alright! Back then, Chiyo-chan’s HP… uh… was your vitality at its limit?!"
+"That's alright! Back then, Chiyo-chan's HP... uh... was your vitality at its limit?!"
 
-"Yes… indeed. At that time, my vitality was less than half of what it is when healthy. I only had enough strength to fight."
+"Yes... indeed. At that time, my vitality was less than half of what it is when healthy. I only had enough strength to fight."
 
-"Less than half of ten percent…"
+"Less than half of ten percent..."
 
-So Chiyo-chan was revived with only 5% HP back then… No wonder she died so easily. Babylon-chan must have adjusted things well to revive her… I appreciate it!!!
+So Chiyo-chan was revived with only 5% HP back then... No wonder she died so easily. Babylon-chan must have adjusted things well to revive her... I appreciate it!!!
 
 "Hey~~. Which dragon are we going to eat first?"
 
@@ -144,7 +144,7 @@ So Chiyo-chan was revived with only 5% HP back then… No wonder she died so eas
 
 "Oh, that's right~. Let's try talking if we can~"
 
-"They may not be a very normal species, but some of them can talk! Hm…? Ghost?"
+"They may not be a very normal species, but some of them can talk! Hm...? Ghost?"
 
 '(´；ω；｀)'
 
@@ -158,15 +158,15 @@ So Chiyo-chan was revived with only 5% HP back then… No wonder she died so eas
 
 I had forgotten, but we had put two true whales into the "intentional irregularity occurrence test" to make Oniichan's shield. Actually, it failed 15 times, and Pers-chan gave me 15 [Production Protection Tickets] saying, "I can't use them, so take them all!" That's how it finally got completed.
 
-[★★Whaley Shield]  (Supreme, Mystic, Knight Shield, Slotless)
+[★★Whaley Shield] (Supreme, Mystic, Knight Shield, Slotless)
 
-[Curse] Puts the wearer in [Berserk]  state.
+[Curse] Puts the wearer in [Berserk] state.
 
-[Curse] Guarding is impossible while in [Berserk]  state.
+[Curse] Guarding is impossible while in [Berserk] state.
 
-[Curse] Puts the wearer in [Madness]  state.
+[Curse] Puts the wearer in [Madness] state.
 
-Skill [Emotion: Provoke]  can be used.
+Skill [Emotion: Provoke] can be used.
 
 Hate rate +88%
 
@@ -182,9 +182,9 @@ Blunt resistance +56%
 
 Pierce resistance +40%
 
-…Is this it? My daughter drew on it and said it’s a charm. Apparently, it’s supposed to be a whale… but it looks like a dolphin to me. – A certain knight
+...Is this it? My daughter drew on it and said it's a charm. Apparently, it's supposed to be a whale... but it looks like a dolphin to me. - A certain knight
 
-…It’s so bad~~! Don’t show that to everyone! – A knight annoyed by his colleague
+...It's so bad~~! Don't show that to everyone! - A knight annoyed by his colleague
 
 Cannot be enhanced, cannot be destroyed, weight 5.5kg
 
@@ -192,13 +192,13 @@ Cannot be enhanced, cannot be destroyed, weight 5.5kg
 
 'Frioniel activated [Provoke], but there was no target.'
 
-"That… somehow, it’s really annoying!"
+"That... somehow, it's really annoying!"
 
-"It seems if you use it on a target, it’ll draw aggro!"
+"It seems if you use it on a target, it'll draw aggro!"
 
 "It's strong. But the emoticon is just, well, something."
 
-I have a lot to say about this, but it’s strong, so it’s fine! It’s supposed to be a cursed shield that forces the wearer into berserk and madness states, but since those don’t affect Oniichan, there are no downsides! It’s a shield with only benefits! It lacks a card slot, so it can’t be expanded, but… it’s high-performance enough that it doesn’t need one!
+I have a lot to say about this, but it's strong, so it's fine! It's supposed to be a cursed shield that forces the wearer into berserk and madness states, but since those don't affect Oniichan, there are no downsides! It's a shield with only benefits! It lacks a card slot, so it can't be expanded, but... it's high-performance enough that it doesn't need one!
 
 '(´∀｀)'
 
@@ -206,59 +206,59 @@ I have a lot to say about this, but it’s strong, so it’s fine! It’s suppos
 
 '(´；ω；｀)'
 
-"Time to say goodbye… Didn't Connor want this? It’s second-hand, but could you take it to Kaku-san? He's in the exploration team."
+"Time to say goodbye... Didn't Connor want this? It's second-hand, but could you take it to Kaku-san? He's in the exploration team."
 
-"That’s right! I’m friends with Kaku-san. Shall I send it to him?"
+"That's right! I'm friends with Kaku-san. Shall I send it to him?"
 
-"Send it~. Let’s make more allies happy with gifts~"
+"Send it~. Let's make more allies happy with gifts~"
 
 "Let's increase them~!"
 
 "Please do!"
 
-The only one who can use the shield is Oniichan, and it’s practically a complete upgrade, so it’s time to retire Hotate! There’s a Guardian class player named Connor in the exploration team, so he’d be the best one to use it!
+The only one who can use the shield is Oniichan, and it's practically a complete upgrade, so it's time to retire Hotate! There's a Guardian class player named Connor in the exploration team, so he'd be the best one to use it!
 
-"Alright, let’s go! Oh, just in case, I’ll say hi to Big sis and Laura-chan before we leave!"
+"Alright, let's go! Oh, just in case, I'll say hi to Big sis and Laura-chan before we leave!"
 
-"Okay, I’ll check the potion lineup downstairs first!"
+"Okay, I'll check the potion lineup downstairs first!"
 
 "The shop on the first floor changes its lineup often~. Don-chan, want to eat?"
 
 'Woof!! (Food!?)'
 
-"You remember the word for ‘food’, good job. Shall we go?"
+"You remember the word for 'food', good job. Shall we go?"
 
 'Woof!!!'
 
-"I’ll grab something light to eat too!"
+"I'll grab something light to eat too!"
 
 "Me as well!"
 
-"It’s never light."
+"It's never light."
 
-"It is light!! It’s not heavy at all!!!"
+"It is light!! It's not heavy at all!!!"
 
 '(´∀｀)'
 
-"See? It’s not heavy, right, Ghost-san!!!"
+"See? It's not heavy, right, Ghost-san!!!"
 
 '(´゜д゜｀)'
 
 "Oh,Oniichan got his head blown off by Chiyo-chan again... Those two are as usual. Alright, let's head to room 201. If I go without saying anything, they might sulk like Oniichan does."
 
-◆ Demon Temple - Guild Room  [Room 201]  ◆
+◆ Demon God Temple - Guild Room [Room 201] ◆
 
-When I knock on the door, there's no sound from inside. It seems when a room is in private area mode, no sound leaks out, and this applies to NPCs as well. It's pretty impressive that NPCs can use these private rooms and make them private areas too. I’m more surprised by that.
+When I knock on the door, there's no sound from inside. It seems when a room is in private area mode, no sound leaks out, and this applies to NPCs as well. It's pretty impressive that NPCs can use these private rooms and make them private areas too. I'm more surprised by that.
 
-"Maybe they fell asleep... If it's just sleeping, they don’t have to go back to the corpse storage like Lia-chan, they can stay here. So—"
+"Maybe they fell asleep... If it's just sleeping, they don't have to go back to the corpse storage like Lia-chan, they can stay here. So—"
 
-'Tornado has deactivated the private area of [Room 201] in the Demon Temple'
+'Tornado has deactivated the private area of [Room 201] in the Demon God Temple'
 
 "We're a bit late, but I'm here..."
 
 Oh, Big sis replied. It seems the knocking sound does serve as a calling function even when in private mode. Did I wake them up? Well, if they opened the door, I should take a look—
 
-"Oh, wait, don’t open it yet—"
+"Oh, wait, don't open it yet—"
 
 "Hmm... Well, well, well. Screenshot, screenshot, screenshot, screenshot, screenshot...
 

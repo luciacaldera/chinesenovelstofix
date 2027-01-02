@@ -1,58 +1,60 @@
+Chapter 51: Interlude - Setting Data for Part Two, Part 2 (With Illustrations)
+
 ・Status
 
-【Name】Captain Tornado
+[Name] Captain Tornado
 
-【Level】5
+[Level] 5
 
-【Attributes】Boss Attribute, Water Attribute, Demon Type, Medium-sized
+[Attributes] Boss Attribute, Water Attribute, Demon Type, Medium-sized
 
-【Gender】Female
+[Gender] Female
 
-【Occupation】★Pirate King ★Brawler
+[Occupation] ★Pirate King ★Brawler
 
-【Karma Value】-800 (Legendary Pirate King)
+[Karma Value] -800 (Legendary Pirate King)
 
-【HP】44,570
+[HP] 44,570
 
-【MP】0
+[MP] 0
 
-【VP】5
+[VP] 5
 
-【STR】55+400
+[STR] 55+400
 
-【AGI】55+200
+[AGI] 55+200
 
-【TEC】4
+[TEC] 4
 
-【VIT】55+440
+[VIT] 55+440
 
-【MAG】0
+[MAG] 0
 
-【MND】4
+[MND] 4
 
-【Skills】
+[Skills]
 
-【Pirate King】
+[Pirate King]
 
-★Tornado Special 【VP1】【Acceleration per attack】【Armor Destruction】
+★Tornado Special [VP1][Acceleration per attack][Armor Destruction]
 
-Great Severing 【VP1】【Instant Death】
+Great Severing [VP1][Instant Death]
 
-Boomerang Axe 【VP1】
+Boomerang Axe [VP1]
 
-Command of Attack 【VP1】【1.5x Increase in Attack Power】
+Command of Attack [VP1][1.5x Increase in Attack Power]
 
-Plunder! 【Upon attacking, restore VP 1 time every time enemy HP drops below 50%】
+Plunder! [Upon attacking, restore VP 1 time every time enemy HP drops below 50%]
 
-My Treasure Trove! 【A different dimension space where various items can be stored】
+My Treasure Trove! [A different dimension space where various items can be stored]
 
-Heavy Drinker 【Passive: VIT+100】
+Heavy Drinker [Passive: VIT+100]
 
-Pirate King 【Passive: Karma lower limit -100】
+Pirate King [Passive: Karma lower limit -100]
 
 ・Like a storm! [Passive: Wind attribute absorption・Enhancement upon absorption]
 
-【Brawler】
+[Brawler]
 
 ・Guillotine Chop [Instant death]
 
@@ -68,11 +70,11 @@ Pirate King 【Passive: Karma lower limit -100】
 
 ・Devotion to the Demon God・Madness [Passive: Karma lower limit -200]
 
-【Equipment Effects (★Bacterium Axe)】
+[Equipment Effects (★Bacterium Axe)]
 
 ・Dark attribute attack
 
-【Equipment】
+[Equipment]
 
 Right hand: ★Bacterium Axe +4
 
@@ -114,63 +116,63 @@ Feet: ★Pirate Captain's Boots
 
 ・Equipment surprisingly has modest performance
 
-【Status】
+[Status]
 
-【Name】Lorelei
+[Name] Lorelei
 
-【Level】1
+[Level] 1
 
-【Attributes】Boss・Dark・Demon・Medium-sized
+[Attributes] Boss・Dark・Demon・Medium-sized
 
-【Gender】Female
+[Gender] Female
 
-【Occupation】★★★Siren
+[Occupation] ★★★Siren
 
-【Karma Value】-900 (Witch of Ruination)
+[Karma Value] -900 (Witch of Ruination)
 
-【HP】5,500
+[HP] 5,500
 
-【MP】119,000
+[MP] 119,000
 
-【STR】30
+[STR] 30
 
-【AGI】447
+[AGI] 447
 
-【TEC】494
+[TEC] 494
 
-【VIT】321+15
+[VIT] 321+15
 
-【MAG】667+400
+[MAG] 667+400
 
-【MND】4
+[MND] 4
 
-【Skills】
+[Skills]
 
-【Siren】
+[Siren]
 
-・Nocturne【MP15,000】【Instant death to enemy angels・High damage】
+・Nocturne[MP15,000][Instant death to enemy angels・High damage]
 
-・Requiem【MP15,000】【Instant death to enemy undead・High damage】
+・Requiem[MP15,000][Instant death to enemy undead・High damage]
 
-・Rhapsody of Madness【MP15,000】【Mental shock to all enemy races】
+・Rhapsody of Madness[MP15,000][Mental shock to all enemy races]
 
-・Destruction of Lament【MP30,000】【Huge damage to frontal area】
+・Destruction of Lament[MP30,000][Huge damage to frontal area]
 
-・Resonating Echo【Passive: Effects persist even after ceasing singing】
+・Resonating Echo[Passive: Effects persist even after ceasing singing]
 
-・Resonance【Passive: Effects triggered multiple times by singing】
+・Resonance[Passive: Effects triggered multiple times by singing]
 
-・Yokai【Passive: MAG+400】
+・Yokai[Passive: MAG+400]
 
-・Flight【Passive: Able to fly at all times】
+・Flight[Passive: Able to fly at all times]
 
-・Charm【Passive: Potential to immobilize opponents】
+・Charm[Passive: Potential to immobilize opponents]
 
-・Mana Drain【Passive: MP natural recovery rate +500%】
+・Mana Drain[Passive: MP natural recovery rate +500%]
 
-・Chilling Joke【MP1,000】【Freezes all】
+・Chilling Joke[MP1,000][Freezes all]
 
-【Equipment】
+[Equipment]
 
 Both Hands: Silver Harp
 
@@ -184,13 +186,13 @@ Body 2: Pink Ribbon
 
 Feet: Leather Boots
 
-Accessory [Finger]: ★Ring That Couldn't Be Given【Abnormal status success rate +50%】
+Accessory [Finger]: ★Ring That Couldn't Be Given[Status ailment success rate +50%]
 
-Accessory [Arm]: Gold Bracelet【VIT+5】
+Accessory [Arm]: Gold Bracelet[VIT+5]
 
-Accessory [Neck]: Gold Necklace【VIT+5】
+Accessory [Neck]: Gold Necklace[VIT+5]
 
-Accessory [Other]: Gold Earrings【VIT+5】
+Accessory [Other]: Gold Earrings[VIT+5]
 
 ・Didn't have the energy to draw the background for the illustrations.
 

@@ -1,4 +1,4 @@
-Chapter 9: The Truth About the ‘Third Time’s the Charm’
+Chapter 9: The Truth About the 'Third Time's the Charm'
 
 ◆ Rinne and Perseus, Rocky Area near Lorelei ◆
 
@@ -8,19 +8,19 @@ The undead evolution displayed, 'Level is short by 14. Evolution required materi
 
 "Perforate, Curse Spear."
 
-“Curse Spear activated, dealing 1 damage to Stone Armor Slime (Lv.34). It is now cursed.”
+"Curse Spear activated, dealing 1 damage to Stone Armor Slime (Lv. 34). It is now cursed."
 
 "Now, the curse takes effect, and..."
 
-"As a result of the ongoing damage from the cursed state, Stone Armor Slime (Lv.34) has died. Experience gained: 3,900."
+"As a result of the ongoing damage from the cursed state, Stone Armor Slime (Lv. 34) has died. Experience gained: 3,900."
 
 "In roughly 5 seconds, it's dead. The curse damage was around 10 per second, so the calculations don't add up... Why is it defeated when it should have had 500 HP?"
 
-Right now, I find myself relentlessly taking down those Stone Armor Slimes. Pure extermination. If Donta spots one, I unleash Curse Spear and wipe it out. No hesitations, just swift extermination. It's a straightforward job – eliminating cursed creatures.
+Right now, I find myself relentlessly taking down those Stone Armor Slimes. Pure extermination. If Donta spots one, I unleash Curse Spear and wipe it out. No hesitations, just swift extermination. It's a straightforward job - eliminating cursed creatures.
 
-By the way, you can also defeat them using Negative Aura and spread curses around, but unless there are three or more clustered together, it's not used much compared to Curse Spear since it costs a lot of MP. When I defeated ‘The Golden One,' back then, I initially believed it was poison slip damage, but it seems there's damage from the curse itself. I misunderstood because I associated damage from abnormal conditions with poison.
+By the way, you can also defeat them using Negative Aura and spread curses around, but unless there are three or more clustered together, it's not used much compared to Curse Spear since it costs a lot of MP. When I defeated 'The Golden One,' back then, I initially believed it was poison slip damage, but it seems there's damage from the curse itself. I misunderstood because I associated damage from abnormal conditions with poison.
 
-“Wauu?!”
+"Wauu?!"
 
 "What? Donta, did you see something?"
 
@@ -28,9 +28,9 @@ By the way, you can also defeat them using Negative Aura and spread curses aroun
 
 When Donta noticed he had discovered something, there was a creature over ten times larger than the Stone Armor Slime. It's easily discernible as the rocks attached to the slime's body sway when it moves. Despite the external rock armor covering the slime's vulnerability, the interior remains soft and gooey. Attacking until the rocks are removed might seem like a viable strategy, but these rocks appear to be reinforced and much tougher than usual. Even large hammer-like striking weapons encounter solid resistance, bouncing off with only 1 damage.
 
-“So, it's the boss area for these creatures. Does that mean it's an enhanced version?”
+"So, it's the boss area for these creatures. Does that mean it's an enhanced version?"
 
-“Boss area?"
+"Boss area?"
 
 "Oh, speaking of boss areas..."
 
@@ -48,9 +48,9 @@ I thought I would ask just in case, and it turns out area bosses have quite inte
 
 * Yes, that's right. By the way, this one is an area boss that is left alone because there's no way to defeat it."
 
-“I see. Perforate, Curse Spear!"
+"I see. Perforate, Curse Spear!"
 
-“Curse Spear activated, dealing 1 damage to Stone Armor King Slime (Lv.??). It is now cursed.”
+"Curse Spear activated, dealing 1 damage to Stone Armor King Slime (Lv. ??). It is now cursed."
 
 For now, let's just hit it once. Uh-oh, it's surprisingly fast for its size. Ah, it's catching up!
 
@@ -58,49 +58,49 @@ For now, let's just hit it once. Uh-oh, it's surprisingly fast for its size. Ah,
 
 "I attacked it without thinking! I have no idea how much HP it has!"
 
-“Wauwauwauwauwauwauwauwau! (If it hits, it's definitely going to hurt!!)”
+"Wauwauwauwauwauwauwauwau! (If it hits, it's definitely going to hurt!!)"
 
-“Gasp... (Panic)”
+"Gasp... (Panic)"
 
-“The curse state has worn off from Stone Armor King Slime (Lv.??).”
+"The curse state has worn off from Stone Armor King Slime (Lv. ??)."
 
 "No way, it only lasts for about 10 seconds! Too short! Perforate, Curse Spear!"
 
-“Curse Spear activated, causing 1 damage to Stone Armor King Slime (Lv.??). It is now cursed”
+"Curse Spear activated, causing 1 damage to Stone Armor King Slime (Lv. ??). It is now cursed"
 
-Mounted on Donta, the only choice is to circle around and occasionally launch Curse Spear. As long as we maintain this running strategy, it should be fine….
+Mounted on Donta, the only choice is to circle around and occasionally launch Curse Spear. As long as we maintain this running strategy, it should be fine....
 
 "...Aegis!!!"
 
-'Perseus (Lv.24) nullified the Stone Missile.'
+'Perseus (Lv. 24) nullified the Stone Missile.'
 
 "Phew... that was close!"
 
 No, this won't work. Our defense relies heavily on Pers-chan. Donta's role is to avoid direct attacks, I'm the attacker, and Pers-chan is responsible for blocking magical attacks. If Aegis fails, we're in trouble... Aurelia! Can't you do something?! Anything at all!!!
 
-“The curse state has worn off from Stone Armor King Slime (Lv.??).”
+"The curse state has worn off from Stone Armor King Slime (Lv. ??)."
 
 "Perforate, Curse Spear!"
 
-“Curse Spear activated, causing 1 damage to Stone Armor King Slime (Lv.??). It is now cursed.”
+"Curse Spear activated, causing 1 damage to Stone Armor King Slime (Lv. ??). It is now cursed."
 
 "Donta, go right!"
 
 "Donta, turn right!"
 
-“Wauuuu?!”
+"Wauuuu?!"
 
 Being pursued by such a massive, round boulder is not something I ever imagined happening in my life. Riding on a large wolf, evading the giant rock, dodging or nullifying the projectiles, and intermittently launching attacks with magic...What a pathetic scene this is.
 
 "Donta, go left!"
 
-“W-Wauuuu?!”
+"W-Wauuuu?!"
 
 "That's your right! Donta, the opposite way!!"
 
 "To the side of the paw that asks for food, Donta!"
 
-"It’s not that pawl!! Perforate, Curse Spear!!!"
+"It's not that pawl!! Perforate, Curse Spear!!!"
 
 "The one that asks for more food, Donta!!!"
 
@@ -108,7 +108,7 @@ Being pursued by such a massive, round boulder is not something I ever imagined 
 
 "Ahhhh, bad dogggg!!!"
 
-"It’s a wolf!!!!"
+"It's a wolf!!!!"
 
 "Ahhhhhh, in fronttttt!!!"
 
@@ -118,17 +118,17 @@ Being pursued by such a massive, round boulder is not something I ever imagined 
 
 ◆ ◆ ◆
 
-“Stone Armor King Slime (Lv.55) has been defeated. Experience gained: 322,000.”
+"Stone Armor King Slime (Lv. 55) has been defeated. Experience gained: 322,000."
 
-“Congratulations! You are the MVP! MVP reward: [☆3 Magic Crystal Box].”
+"Congratulations! You are the MVP! MVP reward: [☆3 Magic Crystal Box]."
 
-“You’ve reached level 29! Congrats!”
+"You've reached level 29! Congrats!"
 
-“Perseus hit Level 29. Congrats!”
+"Perseus hit Level 29. Congrats!"
 
-“Donta reached Level 20.”
+"Donta reached Level 20."
 
-“Aurelia hit Level 13.”
+"Aurelia hit Level 13."
 
 We did it... We did it... We did it... We did it... I really thought we couldn't defeat it...
 
@@ -136,9 +136,9 @@ We did it... We did it... We did it... We did it... I really thought we couldn't
 
 "If I hadn't seen the HP bar decreasing, I was considering giving up..."
 
-“Whewww…”
+"Whewww..."
 
-“'Gasp... (Weakened)”
+"'Gasp... (Weakened)"
 
 However, it was worth defeating it... We gained experience equivalent to defeating about 90 small fry monsters at once, and the level-up amount! We also got close to level 30, and it was satisfying to defeat it. It's good... it's really good.
 
@@ -146,19 +146,19 @@ However, it was worth defeating it... We gained experience equivalent to defeati
 
 "Let's open it!"
 
-“Wau…”
+"Wau..."
 
 That's right, when you beat a boss area, a treasure chest appears. I forgot that this was more of the main event. Let's open it, let's open it! I'm excited, I wonder what's inside!
 
 "All right. Open sesame!"
 
-"Open sesa...?! Cu-cute, respec…nnngh! What's inside?! What is it?!"
+"Open sesa...?! Cu-cute, respec...nnngh! What's inside?! What is it?!"
 
-“............kun (Not food, unfortunately)”
+"............kun (Not food, unfortunately)"
 
 "A book, a book..."
 
-"It might be a skill acquisition book! It's an unidentified book…Ah!!! I forgot to identify my equipment!!!"
+"It might be a skill acquisition book! It's an unidentified book...Ah!!! I forgot to identify my equipment!!!"
 
 "Later, later. It's okay, it's okay."
 
@@ -168,21 +168,21 @@ That's right, when you beat a boss area, a treasure chest appears. I forgot that
 
 "Well, that's okay!"
 
-So, that book looks like a skill acquisition book, huh? Unidentified books are displayed as 【? Book】. Although you can open the book itself, the contents are entirely unreadable. Does identifying it magically turn this gibberish into readable text?... Hold on, did they invent all these fictional words just for this game? Seriously? That's incredible... a true display of dedication...
+So, that book looks like a skill acquisition book, huh? Unidentified books are displayed as [? Book]. Although you can open the book itself, the contents are entirely unreadable. Does identifying it magically turn this gibberish into readable text?... Hold on, did they invent all these fictional words just for this game? Seriously? That's incredible... a true display of dedication...
 
-“Gasp...! Gasp... (Depressed)”
+"Gasp...! Gasp... (Depressed)"
 
 "Aurelia is trying to express something!"
 
-"But she can’t speak!"
+"But she can't speak!"
 
-“Ga...sp (Super depressed)”
+"Ga...sp (Super depressed)"
 
 "I apologize. Let's quickly level up two more times."
 
 "I'm sorry too. Even though she's a zombie, she seems somehow cute."
 
-“'Gaaasp…”
+"'Gaaasp..."
 
 Aurelia reacted to the book, it seemed like she wanted to express something, but I forgot about her inability to speak, and she became visibly disheartened. She's truly, deeply downhearted. Despite being a zombie with pale blue skin and a face so decayed that distinguishing features is a challenge, she radiates a unique charm. It's unfair. Adorable zombies like her are a rare find.
 
@@ -196,7 +196,7 @@ Aurelia reacted to the book, it seemed like she wanted to express something, but
 
 "Just hold on a little longer."
 
-"Oh, are you hungry? Then…”
+"Oh, are you hungry? Then..."
 
 "No, don't. He needs to endure. After coming this far, we can't let him associate it with getting food. We shouldn't spoil him."
 
@@ -204,17 +204,17 @@ Aurelia reacted to the book, it seemed like she wanted to express something, but
 
 "Yes, it is."
 
-“Kuuu…”
+"Kuuu..."
 
 Donta receives too much food and snacks from Pers-chan. He should endure a little. Besides, if he gets any bigger, he might not fit into the town anymore. Even now, he's more than three times the size of that Great Pyrenees or Irish Wolfhound. It's nice that he's fluffy despite being so big, but he's too large. When he stands up, he's taller than me. Despite his size and weight, he moves quite nimbly, but if he collides with a player, it would be like a traffic accident. If he gets too excited, he might topple carriages or something?
 
-'Wau (I'm here)”
+'Wau (I'm here)"
 
 "Now you don't seem excited at all... Perforate, Curse Spear."
 
-“Activated Curse Spear, dealing 1 damage to Stone Armor Slime (Lv.37). It is now cursed.”
+"Activated Curse Spear, dealing 1 damage to Stone Armor Slime (Lv. 37). It is now cursed."
 
-"Donta, when we get back, Hage will make delicious food for you!"
+"Donta, when we get back, Baldy will make delicious food for you!"
 
 "The bald guy, remember the one who said you look tasty? If you work hard, he'll prepare food for you."
 
@@ -224,7 +224,7 @@ Donta is such a straightforward guy. Maybe he's from a race that eventually prod
 
 ◆ ◆ ◆
 
-“...Aurelia has reached Level 15. Evolution conditions have been met.”
+"...Aurelia has reached Level 15. Evolution conditions have been met."
 
 Finally, Aurelia reached Level 15. Our experience point requirements appear to differ, and hitting Level 15 for Aurelia felt like a distant goal. Despite needing only two more levels, she had to gain around 200,000 experience points. With that, I've surpassed Level 30 and 31, reaching Level 32. Donta also reached Level 22.
 
@@ -232,7 +232,7 @@ Finally, Aurelia reached Level 15. Our experience point requirements appear to d
 
 "This time, let's be careful... Let's make her someone who can talk."
 
-“Yeah…”
+"Yeah..."
 
 Now, let's explore Aurelia's evolution options.
 
@@ -244,11 +244,11 @@ Consider this carefully before choosing this evolution. To use magic, one must e
 
 "By the way, do you have any knowledge of dragon language or anything related to dragons?"
 
-“No…”
+"No..."
 
 "I figured as much."
 
-“...”
+"..."
 
 The Dragner Witch looks like a trap profession. It's definitely better to avoid this. She's already a bit challenging to manage, and there's a high likelihood that she'll become even more difficult. If that occurs, we'll be forced to retire her, and considering all the effort put into raising her, that would be disheartening. Therefore, this option is dismissed!
 
@@ -256,11 +256,11 @@ Finally, there's the [Little Witch]: Dark attribute, demon form, small size. The
 
 "Which sounds better for an introduction, referring to yourself as the Maiden Witch or as the Little Witch? Or is Maiden Witch preferable?"
 
-“...”
+"..."
 
 "Alright, then, Little Witch."
 
-“Yes…”
+"Yes..."
 
 Considering Aurelia's preference, let's go with the Little Witch! Seriously, using dragon meat just because we have some extra... I can't believe it. Anyway, let's see if she can talk this time...
 
@@ -268,15 +268,15 @@ Considering Aurelia's preference, let's go with the Little Witch! Seriously, usi
 
 "I hope she can talk this time."
 
-“Aurelia (Level MAX) has evolved from Zombie Witch to [Little Witch, Aurelia (Lv.1)].”
+"Aurelia (Level MAX) has evolved from Zombie Witch to [Little Witch, Aurelia (Lv. 1)]."
 
-“Dragon attribute has been removed, and [Fire Breath] has been lost.”
+"Dragon attribute has been removed, and [Fire Breath] has been lost."
 
-“Zombie traits have been lost, and Aurelia's weakness to [Fire] has disappeared.”
+"Zombie traits have been lost, and Aurelia's weakness to [Fire] has disappeared."
 
-“Several skills have been set.”
+"Several skills have been set."
 
-“Some stats have decreased.”
+"Some stats have decreased."
 
 "Some stats have greatly increased."
 
@@ -284,37 +284,37 @@ Considering Aurelia's preference, let's go with the Little Witch! Seriously, usi
 
 Stats
 
-【Name】 Aurelia
+[Name] Aurelia
 
-【Level】 1
+[Level] 1
 
-【Gender】 Female
+[Gender] Female
 
-【Profession】 Little Witch
+[Profession] Little Witch
 
-【Karma】 -66
+[Karma] -66
 
-【HP】 90/90
+[HP] 90/90
 
-【MP】 666/666
+[MP] 666/666
 
-【WP】 3/3
+[WP] 3/3
 
-【STR】 4
+[STR] 4
 
-【AGI】 4
+[AGI] 4
 
-【TEC】 4+54
+[TEC] 4+54
 
-【VIT】 4
+[VIT] 4
 
-【MAG】 108
+[MAG] 108
 
-【MND】 54
+[MND] 54
 
-【Skills】
+[Skills]
 
-【Magic】
+[Magic]
 
 Napalm [MP150]
 
@@ -322,7 +322,7 @@ Blizzard Cracker [MP150]
 
 Cyclone Blast [MP150]
 
-【Witch】
+[Witch]
 
 Spellbook Creation [WP3]
 
@@ -336,7 +336,7 @@ Magical Technique [Passive]
 
 Broom Control [Passive]
 
-【Equipment】
+[Equipment]
 
 Right Hand: Mage's Staff
 
@@ -360,9 +360,9 @@ Accessories [Other]: None
 
 * Aurelia is always of the dark attribute.
 
-* Aurelia is favored by the demon god Babylon.
+* Aurelia is favored by the Demon God Babylon.
 
-* Aurelia worships the demon god Babylon.
+* Aurelia worships the Demon God Babylon.
 
 * Aurelia is designated as a heretic by the Holy Church of Meltis.
 
@@ -374,22 +374,22 @@ Is this for real? These low HP stats can't be accurate. Without summoning her fa
 
 Oh, Aurelia can speak! She's able to talk!!! Making her capable of speech was the primary objective, even more crucial than her overall performance!
 
-"Ua…aahhhhhh!!!"
+"Ua...aahhhhhh!!!"
 
 "Hey, hey, don't cry. There, there, there, there. It must have been tough not being able to talk, Aurelia."
 
 "...!!!!"
 
-Come on, Pers-chan, instead of being frozen in surprise, help her stop crying! She's crying so much! Why is she so… What?!!
+Come on, Pers-chan, instead of being frozen in surprise, help her stop crying! She's crying so much! Why is she so... What?!!
 
 "Eeeeeeeehhhhhhhhhh!!!"
 
-Wait a second, Aurelia, seriously, what’s going on...?!
+Wait a second, Aurelia, seriously, what's going on...?!
 
-"She's so cute…!!!"
+"She's so cute...!!!"
 
-"Look at her forehead pattern!!! It belongs to the royal family of Stellavelce, right…??!!"
+"Look at her forehead pattern!!! It belongs to the royal family of Stellavelce, right...??!!"
 
 "...Huh?"
 
-She's so cute, but it's not because of that she's surprised, right?! Wait, is this girl from the royal family?! Royalty?! Seriously?! This is…completely, a bombshell!!!
+She's so cute, but it's not because of that she's surprised, right?! Wait, is this girl from the royal family?! Royalty?! Seriously?! This is...completely, a bombshell!!!

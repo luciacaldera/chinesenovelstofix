@@ -1,6 +1,6 @@
 Chapter 7: Conquering the Marsh
 
-◆ Rinne and Perseus: Journey Across the Marshes of Jeed ◆
+◆ Rinne and Perseus - Journey Across the Marshes of Jeed ◆
 
 Moving further south from the Tarlash Forest, on the west side of Jeed City, the marshes are treacherous terrain. A grassy area with high humidity, puddles, large ponds, and swampland make it challenging for anyone to walk.
 
@@ -32,7 +32,7 @@ By the way, my level keeps going up, but my skills haven't seen much improvement
 
 "I understand!"
 
-“Wauu (I understand!)”
+"Wauu (I understand!)"
 
 "Oh, it's somewhat similar... nn! It's nothing! Well, but if it's you, Rinne, I'll show you!"
 
@@ -40,77 +40,77 @@ So, here's Pers-chan's status.
 
 ・Status
 
-【Name】 Perseus
+[Name] Perseus
 
-【Level】 16
+[Level] 16
 
-【Gender】 Female
+[Gender] Female
 
-【Occupation】 (Disguised) Swordsman 【Concealed】 Dark Princess
+[Occupation] (Disguised) Swordsman [Concealed] Dark Princess
 
-【Karma Value】 -500 (Sinner)
+[Karma Value] -500 (Sinner)
 
-【HP】 889/889
+[HP] 889/889
 
-【MP】 421/570
+[MP] 421/570
 
-【PP】 5/5
+[PP] 5/5
 
-【STR】 4+32
+[STR] 4+32
 
-【AGI】 4+32
+[AGI] 4+32
 
-【TEC】 4
+[TEC] 4
 
-【VIT】 4+48
+[VIT] 4+48
 
-【MAG】 64+22
+[MAG] 64+22
 
-【MND】 4
+[MND] 4
 
-【Skills】
+[Skills]
 
-【Magic Sword Arts】【Concealment】
+[Magic Sword Arts][Concealment]
 
-・Magic Sword Summoning【Per Second MP5 Consumption】
+・Magic Sword Summoning[Per Second MP5 Consumption]
 
-・Hyper Slash【MP50】
+・Hyper Slash[MP50]
 
-【Dark Princess】【Concealment】
+[Dark Princess][Concealment]
 
-・Maiden's Charge【PP1】
+・Maiden's Charge[PP1]
 
-・Maiden's Blessing【PP1】
+・Maiden's Blessing[PP1]
 
-・Magic Shield Aegis【PP1】【Penetrate 1】
+・Magic Shield Aegis[PP1][Penetrate 1]
 
-・Elegant & Dynamic【Passive】
+・Elegant & Dynamic[Passive]
 
-【Equipment】
+[Equipment]
 
 Right Hand: Not Available
 
 Left Hand: Not Available
 
-Head: Platinum Helm +7【Avatar: ★Princess Crown】
+Head: Platinum Helm +7[Avatar: ★Princess Crown]
 
-Body 1: Platinum Armor +7【Avatar: ★Princess Knight's Armor - Red】
+Body 1: Platinum Armor +7[Avatar: ★Princess Knight's Armor - Red]
 
-Body 2: Platinum Underarmor +7【Avatar: White Leotard】
+Body 2: Platinum Underarmor +7[Avatar: White Leotard]
 
-Legs: Platinum Greaves +7【Avatar: ★Princess Knight's Greaves - White】
+Legs: Platinum Greaves +7[Avatar: ★Princess Knight's Greaves - White]
 
-Accessory【Ring】: Platinum Ring
+Accessory[Ring]: Platinum Ring
 
-Accessory【Arm】: Princess Gauntlet【Concealment】【Disguised Name: Golden Gauntlet】
+Accessory[Arm]: Princess Gauntlet[Concealment][Disguised Name: Golden Gauntlet]
 
-Accessory【Neck】: Turquoise Necklace
+Accessory[Neck]: Turquoise Necklace
 
-Accessory【Other】: Ruby Earrings
+Accessory[Other]: Ruby Earrings
 
 Her stats are incredible! There might be variations due to the quality of her equipment, but I can't shake off this unbelievable sense of a gap, feeling it!!!
 
-Moreover, what's the deal with the Princess Gauntlet? I checked the details, and it's seriously high-performing! The VIT value is tripled to what is increased when you level-up. And it’s +48, what kind of bug is that?! Will it keep increasing in the future? Oh no.
+Moreover, what's the deal with the Princess Gauntlet? I checked the details, and it's seriously high-performing! The VIT value is tripled to what is increased when you level-up. And it's +48, what kind of bug is that?! Will it keep increasing in the future? Oh no.
 
 "I'm strong..."
 
@@ -118,7 +118,7 @@ Moreover, what's the deal with the Princess Gauntlet? I checked the details, and
 
 "It's already high-performance. What's happening here... And what about this Magic Shield Aegis? What is PP?"
 
-It really has insane performance. It's no wonder it's a hidden class in a hidden event... But more than that, I'm really curious about this unique point system, 【PP】. Given that Dark Princess skills seem to consume PP, is it an abbreviation for Princess Points, perhaps...?
+It really has insane performance. It's no wonder it's a hidden class in a hidden event... But more than that, I'm really curious about this unique point system, [PP]. Given that Dark Princess skills seem to consume PP, is it an abbreviation for Princess Points, perhaps...?
 
 "It's Princess Points! It regenerates every 120 seconds now! Aegis? Oh, that one seems to have improved somehow. Why is that?"
 
@@ -128,9 +128,9 @@ So it is Princess Points! I wonder if regeneration every 120 seconds is fast or 
 
 "Aegis!!! Oh, it's here. It seems like a barrier? And it has 'Perforate 1' displayed."
 
-"Perforate, that means… pierce, breakthrough? Maybe it means the barrier will block attacks only once?"
+"Perforate, that means... pierce, breakthrough? Maybe it means the barrier will block attacks only once?"
 
-"I see. Since it doesn’t go off with time, maybe you should use it as soon as it’s used?"
+"I see. Since it doesn't go off with time, maybe you should use it as soon as it's used?"
 
 "It also adds to the accumulating PP consumption, which is good, right?"
 
@@ -146,15 +146,15 @@ Now, is this Magic Shield Aegis strong or weak? It only has Penetrate 1, but cou
 
 ◆ ◆ ◆
 
-“...Your level has increased to 20! Congratulations!”
+"...Your level has increased to 20! Congratulations!"
 
 "............Perforate, Curse Spear!!"
 
 "Unleash! Hyper Slash!"
 
-“Giant Frog (Lv.22) defeated. Experience gained: 2,220.”
+"Giant Frog (Lv. 22) defeated. Experience gained: 2,220."
 
-“Perseus has reached level 20. Congratulations!”
+"Perseus has reached level 20. Congratulations!"
 
 "Wauwau."
 
@@ -162,25 +162,25 @@ Now, is this Magic Shield Aegis strong or weak? It only has Penetrate 1, but cou
 
 "Wau."
 
-“Wauuuu!”
+"Wauuuu!"
 
 "Wau."
 
 "Wau."
 
-“..........(Knocking)”
+"..........(Knocking)"
 
 After the customary celebratory wauwau chants upon leveling up, both reached level 20 in just over 2 hours from the start. It's likely a game where leveling up is relatively easy.
 
 Oh, and regarding the damage and defeat logs, I'll be making some adjustments moving forward. I figured out a better way to display them. I've also configured the game to show red HP gauges above the monsters' heads. These appear when their HP drops below a certain level, making it easier for us to estimate how much health they have left.
 
-For when I want a more detailed damage display, I've created a separate battle log. When I’m curious, I can give it a look. It was a bit confusing until Pers-chan explained it to me, so having this option is quite handy. This flexibility in customization might be one of the charms of this game.
+For when I want a more detailed damage display, I've created a separate battle log. When I'm curious, I can give it a look. It was a bit confusing until Pers-chan explained it to me, so having this option is quite handy. This flexibility in customization might be one of the charms of this game.
 
 "But seriously, isn't Aegis too convenient...?"
 
 "Yes, it is! Aegis completely blocks all damage except for direct hits. Even for direct hits, there's knockback immunity until the Penetrate Shield breaks. It's incredibly strong! It stops surprise long-range attacks completely!"
 
-"That’s powerful... But it might be just the right trade-off for not being able to equip weapons or shields."
+"That's powerful... But it might be just the right trade-off for not being able to equip weapons or shields."
 
 "Well, indeed. Not being able to equip weapons and shields means I can't use the Executioner's Axe +12 I was using before..."
 
@@ -204,13 +204,13 @@ On the surface, it might seem like an incredibly overpowered skill, but she can'
 
 Heavy spenders do have some incredible considerations. If it were me, I'd definitely sell high-value equipment I can't use anymore.
 
-“Wau? (Did the wet sounds stop?)”
+"Wau? (Did the wet sounds stop?)"
 
 "Oh, it looks like we're about to leave the wetlands."
 
 "We completely skipped Jeed City. Which direction was it?"
 
-"It's that way. On the east side of the marshes, but it’s very similar to Tarlash, there's nothing particularly interesting to see."
+"It's that way. On the east side of the marshes, but it's very similar to Tarlash, there's nothing particularly interesting to see."
 
 "I see. Well, I'm thinking it might be time for me to get some equipment too."
 
@@ -222,13 +222,13 @@ Heavy spenders do have some incredible considerations. If it were me, I'd defini
 
 "Alright then, let's head to Lorelei, where we can shop without any worries."
 
-"...That's right, well, there's also an official auction function, but there are many items with high prices, so I don’t really recommend it."
+"...That's right, well, there's also an official auction function, but there are many items with high prices, so I don't really recommend it."
 
 "I see..."
 
 Yeah, I get it. It might be challenging for Pers-chan to shop outside her home since she's famous. That must be tough... She doesn't recommend the auction because the prices are high. Got it, got it...
 
-“Wauu!! (It's tough! Hard!)”
+"Wauu!! (It's tough! Hard!)"
 
 "...From around here, the ground becomes a hard layer mixed with sandstone and gravel. Lorelei is a trade city with a port. This area is close to the sea, and it's said that it used to be the sea around here."
 
@@ -242,7 +242,7 @@ Yeah, I get it. It might be challenging for Pers-chan to shop outside her home s
 
 Certainly, it's delightful to see Pers-chan enjoying herself. Moving forward, as the terrain becomes more rocky, it indicates that we're saying goodbye to the region of those enormous frogs. The types of monsters will probably change, and I'm already looking forward to it.
 
-【Magic Shield Aegis】
+[Magic Shield Aegis]
 
 A magical shield that can be used by the Dark Princess class. Despite its classification as a shield, its shape deviates from the typical shield design, leaning more towards resembling armor.
 

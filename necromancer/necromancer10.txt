@@ -1,6 +1,6 @@
 Chapter 10: Unveiling the Truth
 
-◆ Unfolding Aurelia’s Story ◆
+◆ Unfolding Aurelia's Story ◆
 
 In the kingdom to the west of Tarlash, amidst the arid expanse known as the Stellavelce Kingdom, Aurelia was the youngest princess. In this desert domain, ruled by a king whose health was deteriorating, a swift decision was needed to determine the rightful heir to the throne.
 
@@ -36,7 +36,7 @@ The karma value is assigned to both players and NPCs. A higher positive value si
 
 "...I wonder whose standards define good and evil deeds."
 
-"There's a theory that if you perform acts praised by the goddess Meltis, you get a positive value, and vice versa for a negative value. I find this theory more credible. After all, you’re quite low at -500."
+"There's a theory that if you perform acts praised by the goddess Meltis, you get a positive value, and vice versa for a negative value. I find this theory more credible. After all, you're quite low at -500."
 
 "Eh?"
 
@@ -48,25 +48,25 @@ Just checked, and yes... it was -500. A major sinner, perhaps due to excessive p
 
 "...Ah. Angels are considered good just because they're angels? Huh? It's annoying; why is it assumed that angels are inherently good? It's really infuriating."
 
-"They're beings that offer players equal opportunities and means to grow, guiding them in performing praiseworthy deeds.  We both beat them up, right?"
+"They're beings that offer players equal opportunities and means to grow, guiding them in performing praiseworthy deeds. We both beat them up, right?"
 
 "Grumble..."
 
 Setting aside the hate towards angels for now... Regarding Kashpa, who is Aurelia-chan's archenemy:
 
-* Kashpa likely commands skilled soldiers and may have an ally skilled in locating positions.
+・Kashpa likely commands skilled soldiers and may have an ally skilled in locating positions.
 
-* From what I've gathered, Kashpa's plans seem quite haphazard, as he forcibly seized the throne.
+・From what I've gathered, Kashpa's plans seem quite haphazard, as he forcibly seized the throne.
 
-* His elder sisters might be under manipulation, but there's no confirmation.
+・His elder sisters might be under manipulation, but there's no confirmation.
 
-* Kashpa uses dark magic. It could be poison or curses, but it's safe to assume he can inflict damage over time. There might be other attack methods as well.
+・Kashpa uses dark magic. It could be poison or curses, but it's safe to assume he can inflict damage over time. There might be other attack methods as well.
 
-* Currently, there's no justified reason to kill Kashpa. If it happens, it would undoubtedly be seen as an assassination.
+・Currently, there's no justified reason to kill Kashpa. If it happens, it would undoubtedly be seen as an assassination.
 
-* Confronting him with evidence seems challenging. It might be erased or twisted, putting us at a disadvantage.
+・Confronting him with evidence seems challenging. It might be erased or twisted, putting us at a disadvantage.
 
-* Unfortunately, taking action at the moment seems difficult. It's regrettable, but there's no benefit. Killing Kashpa, completing the quest, and calling it a day feels unsatisfying. I'm sorry for Aurelia-chan, but forgetting the past and starting a new life would be more gratifying for us.
+・Unfortunately, taking action at the moment seems difficult. It's regrettable, but there's no benefit. Killing Kashpa, completing the quest, and calling it a day feels unsatisfying. I'm sorry for Aurelia-chan, but forgetting the past and starting a new life would be more gratifying for us.
 
 "Aurelia-chan, it's unfortunate, but there's no benefit for me in killing Kashpa. Taking the life of a king demands considerable resolve."
 
@@ -88,7 +88,7 @@ Setting aside the hate towards angels for now... Regarding Kashpa, who is Aureli
 
 "Absolutely, let's build our strength and take down Kashpa, shall we?!"
 
-“Kyuun... (I hope these two will be okay...)”
+"Kyuun... (I hope these two will be okay...)"
 
 The treasure hall of Stellavelce! We have to do it. We must... If we hold the key, we have the right to open it, don't we?! We do!
 
@@ -100,15 +100,15 @@ The treasure hall of Stellavelce! We have to do it. We must... If we hold the ke
 
 "Leveling up...! Oh! First, let's identify our items, and then Don-chan's meal."
 
-“Wauuu!! (Meal!?)”
+"Wauuu!! (Meal!?)"
 
 "You've only learned the word 'meal,' huh?"
 
-“Wan!! (Learned!)”
+"Wan!! (Learned!)"
 
 "Oh my, you learned the word 'meal'? Impressive, impressive! Good boy, good boy!"
 
-Alright, let's move on. Stellavelce. Let's proceed with the preparations... It's a game, so we have to do as we please. The quest has even changed its name to 【Aurelia's Revenge】! The game is giving us the green light! There's no choice but to go through with it, right?
+Alright, let's move on. Stellavelce. Let's proceed with the preparations... It's a game, so we have to do as we please. The quest has even changed its name to [Aurelia's Revenge]! The game is giving us the green light! There's no choice but to go through with it, right?
 
 "Let's head back to the guild house! I'll summon the guild house portal."
 
@@ -118,7 +118,7 @@ What! Returning to the guild house is convenient with a portal! Why wasn't this 
 
 "Donta, step through this wavy dimensional door."
 
-“Wau (Got it!)”
+"Wau (Got it!)"
 
 I see, only guild members can enter. Perhaps it's to prevent outsiders from barging into the guild house the moment it opens. It's a good precaution. Oh, Don-chan went in first. Aurelia-chan is in too.
 
@@ -138,7 +138,7 @@ Ah... Don-chan went in first, so they might be surprised by the huge dog in the 
 
 "Woohoo! Fluffy doggie is amazing! Don-chan? Don-chan, is that your name, Don-chaan?! So fluffy!"
 
-“Wauuuuuuuuuuu! (Good at petting, this person!)”
+"Wauuuuuuuuuuu! (Good at petting, this person!)"
 
 "Rage-san! It's rude to someone else's pet!"
 
@@ -146,7 +146,7 @@ Ah... Don-chan went in first, so they might be surprised by the huge dog in the 
 
 "Ni...ce to meet..."
 
-“Wan!”
+"Wan!"
 
 Don-chan is immediately adored by the fluffy-loving Rage-san. Rage-san is a samurai, though. He does have a sword... I often hear it's difficult for amateurs to wield, is he doing well?
 
@@ -178,7 +178,7 @@ Rage-san is a submaster. It seems like they have five members with slightly diff
 
 "Golden hair, red eyes, suuuuuuuuper... High-level, high-quality enchantment permeates the body..."
 
-...She's been caught by the guild ladies. Haha, haha... She’s totally become a dress-up doll... Huh, where did the 'Stellavelce Princess' pattern on the forehead go? Maybe it can be concealed? Oh, right, it might not have been there before entering the portal. Good, there wasn't an instant reveal.
+...She's been caught by the guild ladies. Haha, haha... She's totally become a dress-up doll... Huh, where did the 'Stellavelce Princess' pattern on the forehead go? Maybe it can be concealed? Oh, right, it might not have been there before entering the portal. Good, there wasn't an instant reveal.
 
 If it had been exposed, my share of the treasure might have been reduced in the end... hehehehehe...
 
@@ -194,7 +194,7 @@ Aurelia-chan is 14 years old, but when she became a Little Witch, she rejuvenate
 
 "Well, I heard there's a little girl here, so I jumped in from another chat."
 
-"I’m Eris! How's it going, Aurelia-chan?! So, you’re Rinne-chan's little sister, right?! "
+"I'm Eris! How's it going, Aurelia-chan?! So, you're Rinne-chan's little sister, right?! "
 
 "I'm an NPC... I became a companion through a quest..."
 
@@ -230,7 +230,7 @@ Alright, I secured a safe place for Don-chan and Aurelia-chan while I am logged 
 
 "Hmm... what is that about?"
 
-"These. Aren’t they heavy? Do they really float in hot water?!"
+"These. Aren't they heavy? Do they really float in hot water?!"
 
 Ahhh!!! My, um, chest... She's been fixated on it since our first meeting. This is harassment, definitely harassment!
 
@@ -276,7 +276,7 @@ By the way, what I currently have on me is the "Accessory?" that Don-chan found 
 
 "Huh? What's wrong...? Uh, yeah..."
 
-【★Wolf Headband】(Avatar・Head or Accessory【Others】)
+[★Wolf Headband](Avatar・Head or Accessory[Others])
 
 Wow-ooooh!! Equip this, and you too can become a werewolf?! A costume avatar item!
 
@@ -304,19 +304,19 @@ No way, the accessory Don-chan picked up was an avatar... I thought it was a rar
 
 And now, the other necklace... This one was an ultra-rare piece of equipment too.
 
-【★Stellavelce Royal Necklace】(Top-Quality・Legendary・Necklace・Empty Slot 1【●○】)
+[★Stellavelce Royal Necklace](Top-Quality・Legendary・Necklace・Empty Slot 1[●○])
 
-* This equipment is cursed!!!
+・This equipment is cursed!!!
 
-* When worn by an unauthorized individual, a curse is triggered, causing the wearer to suffer one of the following abnormal status effects at regular intervals: Instant Death, Petrification, Freezing, Silence, Stun, Paralysis, or Sleep.
+・When worn by an unauthorized individual, a curse is triggered, causing the wearer to suffer one of the following status ailment effects at regular intervals: Instant Death, Petrification, Freezing, Silence, Stun, Paralysis, or Sleep.
 
-* MP consumption is doubled due to the curse.
+・MP consumption is doubled due to the curse.
 
-* HP no longer automatically recovers due to the curse.
+・HP no longer automatically recovers due to the curse.
 
-* The curse is bestowed upon the unauthorized.
+・The curse is bestowed upon the unauthorized.
 
-* 【First Generation Stellavelce Queen◆◆◆◆ Card Effect】: When consuming MP, recover twice the amount of consumed MP as HP.
+・[First Generation Stellavelce Queen◆◆◆◆ Card Effect]: When consuming MP, recover twice the amount of consumed MP as HP.
 
 "..."
 
@@ -326,7 +326,7 @@ And now, the other necklace... This one was an ultra-rare piece of equipment too
 
 Bad news, the Stellavelce Royal Necklace requires authorization, and without it, it seems almost impossible to wear.
 
-"I could endure it thanks to the golden card... Also, since I’m an undead, the Sleep and Paralysis effects don't work. Even without the qualifications, it can be equipped forcefully… That’s how it is now."
+"I could endure it thanks to the golden card... Also, since I'm an undead, the Sleep and Paralysis effects don't work. Even without the qualifications, it can be equipped forcefully... That's how it is now."
 
 "Is it because there's another card inserted into it?"
 
@@ -386,13 +386,13 @@ I see, so they're extremely unfavorable matchups against me."
 
 "Probably, that's right, huh? With HP around 500, they would be weak against curses, and the HP would decrease more than ten times the pace."
 
-So, it means those creatures originally had only about 50 HP, and their survival was supposed to be difficult due to the HP recovery feature, but the curse caused the recovery to stop, leading to their quick death. I think this hypothesis is correct. I don’t have any other equipment elements that would cause damage to suddenly increase, I believe.
+So, it means those creatures originally had only about 50 HP, and their survival was supposed to be difficult due to the HP recovery feature, but the curse caused the recovery to stop, leading to their quick death. I think this hypothesis is correct. I don't have any other equipment elements that would cause damage to suddenly increase, I believe.
 
 "In that case, according to the description, this would mean the MP consumption rate of the cursed opponent doubles, right?"
 
 "...Perforate, Curse Spear!"
 
-"Oh, no, weren’t we talking?!"
+"Oh, no, weren't we talking?!"
 
 "Activated Curse Spear, dealing 331 damage to Perseus (Level 32) and inflicting a cursed state."
 
@@ -400,7 +400,7 @@ So, it means those creatures originally had only about 50 HP, and their survival
 
 "Wawawawa..."
 
-At least, the effects of this necklace have been confirmed now. I am constantly cursed, and various abnormal states are occurring, but thanks to the 'Golden Card' and the 'Undead Attribute,' the curse effects are hardly activating. Some curse effects are applied to the target, stopping HP auto-recovery, and doubling MP consumption. MP consumption times two, and HP recovery when consuming MP. By the way, potions have become ineffective. That’s terrible.
+At least, the effects of this necklace have been confirmed now. I am constantly cursed, and various abnormal states are occurring, but thanks to the 'Golden Card' and the 'Undead Attribute,' the curse effects are hardly activating. Some curse effects are applied to the target, stopping HP auto-recovery, and doubling MP consumption. MP consumption times two, and HP recovery when consuming MP. By the way, potions have become ineffective. That's terrible.
 
 "My HP recovery methods are too limited..."
 
@@ -426,4 +426,4 @@ Died at the age of 14. Born as the youngest princess of the Stellavelce royal fa
 
 Resurrected as a Little Witch, she stands at a height of 135 cm with bust 67, waist 48, and hips 61, having a body age of 9 years. Soft golden hair, red eyes, and snow-white, smooth skin. Smooth.
 
-Now surrounded by the kind older sisters of the guild, she is given sweets, drinks tea, has her silky long hair played with, and is dressed up like a doll. Oh, she's a witch, and she has a magic book – she showed it to the older sisters and even studied together. Good girl!
+Now surrounded by the kind older sisters of the guild, she is given sweets, drinks tea, has her silky long hair played with, and is dressed up like a doll. Oh, she's a witch, and she has a magic book - she showed it to the older sisters and even studied together. Good girl!

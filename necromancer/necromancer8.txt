@@ -14,15 +14,15 @@ Honestly, the real-world sea doesn't compare. There's trash scattered around yea
 
 "Yeah, that would be nice. You work too hard in real life."
 
-"But I've lightened my workload. Once the transition is fully done, the world will keep turning even if I don’t do anything!"
+"But I've lightened my workload. Once the transition is fully done, the world will keep turning even if I don't do anything!"
 
 "Give it your best shot. I'll be rooting for you!"
 
 "Just having you cheering for me is enough. Um, there's something I've wanted to talk to you about, Rinne."
 
-“Pigi.”
+"Pigi."
 
-You received 31 damage from the Stone Armor Slime (Lv.34).
+You received 31 damage from the Stone Armor Slime (Lv. 34).
 
 Now, Pers-chan was trying to tell me something important, right? This, this slime, seriously, slimes are... Slime, slime, slime, slime...!!!
 
@@ -30,19 +30,19 @@ Kyuun... (I'm sorry, I didn't notice.)
 
 "...I'll kill it!!! Perforate, Curse Spear!!!"
 
-Curse Spear activated, dealing 1 damage to the Stone Armor Slime (Lv.34) and inflicting it a curse.
+Curse Spear activated, dealing 1 damage to the Stone Armor Slime (Lv. 34) and inflicting it a curse.
 
 "Kill it!! Donta!!!"
 
 Gaaaah!!!
 
-Donta (Lv.15) executed [Two-Stage Palm]. Dealt 1 damage... defeated. Experience gained: 3,900
+Donta (Lv. 15) executed [Two-Stage Palm]. Dealt 1 damage... defeated. Experience gained: 3,900
 
 Evil has been vanquished. Slimes are evil. There's no such thing as a good slime in this world. Slimes must be killed. But seriously, aren't the experience points for this one high?
 
 "Isn't the experience points for this slime high? It's almost 4,000, isn't it? Right, Pers-chan?"
 
-"T-t-t-that slime... you defeated it?! That can’t be true! How were you able to defeat it?!"
+"T-t-t-that slime... you defeated it?! That can't be true! How were you able to defeat it?!"
 
 "Huh? It died when Donta touched it. However, Curse Spear and the Two-Stage Palm only managed to inflict 1 damage each. Why, though?"
 
@@ -72,9 +72,9 @@ Woof!! (I found it!)
 
 "Good job, Donta. Perforate, Curse Spear."
 
-Activated Curse Spear, dealt 1 damage to Stone Armor Slime (Lv.35). Inflicted a curse.
+Activated Curse Spear, dealt 1 damage to Stone Armor Slime (Lv. 35). Inflicted a curse.
 
-Stone Armor Slime (Lv.35) succumbed to the slip damage caused by the curse. Experience gained: 4,000.
+Stone Armor Slime (Lv. 35) succumbed to the slip damage caused by the curse. Experience gained: 4,000.
 
 "Oh, that was easy."
 
@@ -84,17 +84,17 @@ It died immediately again. Was its HP low as well? It was nearby; maybe someone 
 
 Woof woof!! (There are two of them!)
 
-"Good, you’re such a good boy. Perforate, Curse Spear!!"
+"Good, you're such a good boy. Perforate, Curse Spear!!"
 
-Activated Curse Spear, dealt 1 damage to Stone Armor Slime (Lv.35). Inflicted a curse.
+Activated Curse Spear, dealt 1 damage to Stone Armor Slime (Lv. 35). Inflicted a curse.
 
 "Perforate, Curse Spear!!"
 
-Activated Curse Spear, dealt 1 damage to Stone Armor Slime (Lv.34). Inflicted a curse.
+Activated Curse Spear, dealt 1 damage to Stone Armor Slime (Lv. 34). Inflicted a curse.
 
-Stone Armor Slime (Lv.35) succumbed to the slip damage caused by the curse. Experience gained: 4,000.
+Stone Armor Slime (Lv. 35) succumbed to the slip damage caused by the curse. Experience gained: 4,000.
 
-Stone Armor Slime (Lv.34) succumbed to the slip damage caused by the curse. Experience gained: 3,900.
+Stone Armor Slime (Lv. 34) succumbed to the slip damage caused by the curse. Experience gained: 3,900.
 
 Level increased to 21! Congratulations!
 
@@ -126,7 +126,7 @@ I'm almost certain, but could this one be... a bonus monster with ridiculously h
 
 "Yeah! L-let's do that!"
 
-"Donta, run. Let’s do some shopping in Lorelei, evolve Aurelia, and then come back here!"
+"Donta, run. Let's do some shopping in Lorelei, evolve Aurelia, and then come back here!"
 
 Woof, waaun!! (Understood!!)
 
@@ -146,7 +146,7 @@ Just wait, Stone Armor Slimes... When Aurelia evolves, I'll slaughter all of you
 
 "Wow!! Hey, hey, can I, um, pet that dog? Can I touch it?!"
 
-“Donta s-t-a-y c-a-l-m!!!”
+"Donta s-t-a-y c-a-l-m!!!"
 
 Even before reaching the guild house, I had already caused quite a sensation. Now, as I look at my avatar closely, I see the neckline is daringly open, the corset is emphasizing my bust, I just... I just wanted to die. The cuteness of my Princess Gothic Lolita dazzled me. I want to die. I want to die. If it weren't for Pers-chan, I would have already died a hundred times.
 
@@ -162,11 +162,11 @@ Even before reaching the guild house, I had already caused quite a sensation. No
 
 Oh, I want to disappear... Just because I'm a woman doesn't mean it's okay to be gawked at like that...
 
-"Hmm… if only there was a touch feature...! I'm flat, so I envy…teehee?!"
+"Hmm... if only there was a touch feature...! I'm flat, so I envy...teehee?!"
 
-"Even among women, gazing at Rinne's double balls is rude! Feel free to indulge in your love for eternal sleep!!”
+"Even among women, gazing at Rinne's double balls is rude! Feel free to indulge in your love for eternal sleep!!"
 
-Thank goodness, Pers-chan really spoke up for me. There wasn’t any hitting involved, but she's attacking with her usual ‘Maiden’s Charge’. LovesNapping is really on the verge of eternal rest…
+Thank goodness, Pers-chan really spoke up for me. There wasn't any hitting involved, but she's attacking with her usual 'Maiden's Charge'. LovesNapping is really on the verge of eternal rest...
 
 "S-sorry, sorry, Rinne, I'm really sorry. It was an inconsiderate act..."
 
@@ -178,23 +178,23 @@ Thank goodness, Pers-chan really spoke up for me. There wasn’t any hitting inv
 
 "Seems like the karma value might be heading into the negative."
 
-"It’s negative already, it's a church no-entry level!"
+"It's negative already, it's a church no-entry level!"
 
-“Arrgh!”
+"Arrgh!"
 
 "Arrgh! Ah, indeed! I can't enter either. I've already been reincarnated."
 
-"Arghhh!!”
+"Arghhh!!"
 
 LovesNapping might not be a bad person. She seems like a laid-back older sister, sporting large gauntlets on both hands, but her avatar, on the contrary, is thinly dressed, resembling an adapted cheongsam. The fabric is red, adorned with a large golden phoenix embroidery, looking cool.
 
-Her hair is brown, and her eyes are golden, huh. It's a real-life module avatar, and she’s definitely really flat... just like this in the real world. I wish she'd take that aspect into consideration. Being too flat is challenging, but so is being too big. It's the opposite issue, but I hoped she would understand. Well, expecting her to realize that while I boldly expose my neckline might be too much, impossible actually. Impossible. I want to disappear...
+Her hair is brown, and her eyes are golden, huh. It's a real-life module avatar, and she's definitely really flat... just like this in the real world. I wish she'd take that aspect into consideration. Being too flat is challenging, but so is being too big. It's the opposite issue, but I hoped she would understand. Well, expecting her to realize that while I boldly expose my neckline might be too much, impossible actually. Impossible. I want to disappear...
 
 "It's fine not to enter the church?"
 
 "Well, for now? Oh, more importantly, now that you've got to know each other, you can join the guild!"
 
-"Yeah, sure. But just in case, our rules are…"
+"Yeah, sure. But just in case, our rules are..."
 
 Oh, sure thing. I came here to join Pers-chan's guild. There might be a few troublesome members, but basically, everyone here is someone she's allowed to join, so they're all fundamentally good people. I'm not sure about the atmosphere, but I think it's better than elsewhere, so I was allowed to join. And as for the rules...
 
@@ -202,7 +202,7 @@ Oh, sure thing. I came here to join Pers-chan's guild. There might be a few trou
 
 - Share information within the guild when finding a dungeon. The discoverer gets to name the undiscovered dungeon.
 
-- Guild warehouse is free to take from. Massive withdrawals are discouraged and prohibited. The  system automatically records who takes what, so if someone tries to make off with stuff, they'll be dealt with accordingly.
+- Guild warehouse is free to take from. Massive withdrawals are discouraged and prohibited. The system automatically records who takes what, so if someone tries to make off with stuff, they'll be dealt with accordingly.
 
 - PK is allowed. Just don't engage in malicious, persistent PKing.
 
@@ -240,7 +240,7 @@ There was already someone caught by Donta. Seems like they smell delicious or so
 
 "Baldy, he looks delicious!"
 
-"Baldy’s profession is chef, he seems to be good at finding tasty-looking things! Your huge dog!"
+"Baldy's profession is chef, he seems to be good at finding tasty-looking things! Your huge dog!"
 
 "Hey hey, don't eat me..."
 
@@ -252,11 +252,11 @@ There was already someone caught by Donta. Seems like they smell delicious or so
 
 "Woof wuuhhh!!! (Donta!)"
 
-"Baldy are you alright…? There's even a chef as a profession. Truly, so much freedom..."
+"Baldy are you alright...? There's even a chef as a profession. Truly, so much freedom..."
 
 "Why on earth is he named Donta?"
 
-“Because he was a sluggish, chubby dog..."
+"Because he was a sluggish, chubby dog..."
 
 "Donta, a sluggish chubby one..."
 
@@ -266,7 +266,7 @@ There was already someone caught by Donta. Seems like they smell delicious or so
 
 "But it's too expressive for a wolf, isn't it, Donta? Oh no, I've been bitten again!!"
 
-"Hmm... it seems he wants to eat... why don’t you..."
+"Hmm... it seems he wants to eat... why don't you..."
 
 "Woah?! (Not food?! Oh, I'm sorry! I bit you!)"
 
@@ -278,7 +278,7 @@ There was already someone caught by Donta. Seems like they smell delicious or so
 
 "But Baldy's dishes give buffs for a long time, so they're strong."
 
-"Well, there's no meat or anything…How about this?!"
+"Well, there's no meat or anything...How about this?!"
 
 "We got something! Marbled meat!"
 
@@ -286,7 +286,7 @@ There was already someone caught by Donta. Seems like they smell delicious or so
 
 "As expected of Perseus! She always knows everyone's needs!"
 
-"Yeah, I didn’t have any meat or anything... Oh well, I hope it turns out delicious!"
+"Yeah, I didn't have any meat or anything... Oh well, I hope it turns out delicious!"
 
 "I've got it! Marbled meat!!"
 
@@ -294,9 +294,9 @@ There was already someone caught by Donta. Seems like they smell delicious or so
 
 "Alright, it looks like a tasty piece of meat. I'll cook it now..."
 
-“Seems like everyone is having a good time.”
+"Seems like everyone is having a good time."
 
-Hmm... this place is really free-spirited. Also, it's interesting that the game system has various features, like the long-lasting buffs from cooking. Melty's Online is truly a game with incredible depth.
+Hmm... this place is really free-spirited. Also, it's interesting that the game system has various features, like the long-lasting buffs from cooking. Meltis Online is truly a game with incredible depth.
 
 The frost-covered dragon steak that Baldy-san cooked just melts. It feels like it's melting into my stomach. The sensation of satisfaction lingers in my mouth, and the regret surfaces, wishing I had savored it more. It was so delicious... I want to eat it again. By the way, the effects were extraordinary: "+500 to maximum HP, 100% increase in natural recovery speed for 2 hours." I feel like I've figured out why everyone treats Baldy so well. On another note, Donta seemed delighted too. Despite being a wolf, he was eating with a broad smile. What a cute guy.
 
@@ -304,7 +304,7 @@ The frost-covered dragon steak that Baldy-san cooked just melts. It feels like i
 
 "Sorry I left you waiting outside."
 
-“(Shivering)”
+"(Shivering)"
 
 I found a rocky area that appeared safe before entering Lorelei and left Aurelia there. Walking around with a skeleton witch felt risky, so I preferred being cautious. Consequently, everyone started referring to me as 'Beast Tamer Rinne,' but I didn't feel the need to correct them, it's fine as it is.
 
@@ -312,7 +312,7 @@ I found a rocky area that appeared safe before entering Lorelei and left Aurelia
 
 "Yeah."
 
-“!”
+"!"
 
 I retrieved the evolution materials for Aurelia from the guild warehouse. Everyone had mentioned, "We have tons lying around, so feel free to use them," and the materials numbered in the tens of thousands. It should be okay to use them.
 
@@ -332,7 +332,7 @@ The last option is the 'Zombie Witch (Undead Attribute, Humanoid Form, Medium-si
 
 So, it's confirmed—the Zombie Witch! The materials are '☆1 Magic Crystals x20,' 'Unstoppable Heart,' and 'Meat Items 30 kilograms or more'! This time, I'll use a surplus of 'Small Dragon Meat - 30 kilograms' that I had in abundance!
 
-"Aurelia (Lv.MAX) has evolved from Skeleton Witch to [Zombie Witch, Aurelia (Lv.1)]!"
+"Aurelia (Lv.MAX) has evolved from Skeleton Witch to [Zombie Witch, Aurelia (Lv. 1)]!"
 
 "She gains the Dragon attribute, changing from humanoid to dragonkin, and Aurelia has learned the skill [Breath of Flame]."
 
@@ -342,7 +342,7 @@ So, it's confirmed—the Zombie Witch! The materials are '☆1 Magic Crystals x2
 
 ...Wasn't that just an incredibly unexpected and unfortunate combination? Am I imagining things? No, surely not. There's no way she could get burned by her own breath, right? She'll be fine, right?!
 
-"Cough...hack-hack, cough-cough, cough...ugh…" (Flailing and scrambling)
+"Cough...hack-hack, cough-cough, cough...ugh..." (Flailing and scrambling)
 
 "Is this a joke..."
 

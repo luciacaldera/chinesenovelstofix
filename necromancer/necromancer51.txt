@@ -1,8 +1,8 @@
-Chapter 51: Interlude: Setting Data for Part Two ※ With Illustrations Part 1
+Chapter 51: Interlude - Setting Data for Part Two, Part 1 (With Illustrations)
 
 [Author Words]
 
-After completing the construction of the Demon Temple, I've roughly outlined the status of the key characters who have appeared up to this point (excluding players and NPCs who haven't undergone significant changes). This section serves as an interlude and a collection of setting data. I hope those who enjoy this kind of thing will read it and think, "Oh, so this is roughly what their status is like now." There are also some skills that have been acquired outside of the story and have not yet been used.
+After completing the construction of the Demon God Temple, I've roughly outlined the status of the key characters who have appeared up to this point (excluding players and NPCs who haven't undergone significant changes). This section serves as an interlude and a collection of setting data. I hope those who enjoy this kind of thing will read it and think, "Oh, so this is roughly what their status is like now." There are also some skills that have been acquired outside of the story and have not yet been used.
 
 !!!!!! Due to the nature of the above, there are some minor spoilers !!!!!!
 
@@ -10,111 +10,111 @@ Please note that the contents of the status and skills were written by the autho
 
 ・Status
 
-【Name】Rinne
+[Name] Rinne
 
-【Level】81
+[Level] 81
 
-【Attributes】Boss Attribute・Undead Attribute・Human Race・Medium-sized
+[Attributes] Boss Attribute・Undead Attribute・Human Race・Medium-sized
 
-【Gender】Female
+[Gender] Female
 
-【Occupation】Death Thanatos
+[Occupation] Death Thanatos
 
-【Karma Value】-1000 (Beloved Child of the Demon God Babylon)
+[Karma Value] -1000 (Beloved Child of the Demon God Babylon)
 
-【HP】1
+[HP] 1
 
-【MP】101,448
+[MP] 101,448
 
-【NP】10/10
+[NP] 10/10
 
-【STR】4
+[STR] 4
 
-【AGI】4
+[AGI] 4
 
-【TEC】4
+[TEC] 4
 
-【VIT】83
+[VIT] 83
 
-【MAG】87+100
+[MAG] 87+100
 
-【MND】166
+[MND] 166
 
-【Skills】
+[Skills]
 
 ※All values are doubled after consumption.
 
-【Special】
+[Special]
 
 ・Beloved Child of the Demon God Babylon
 
-┣【Highest Rank in Worship】【Proof of Mutual Love】
+┣[Highest Rank in Worship][Proof of Mutual Love]
 
-┗【Forced Lowest Limit of Karma Value】【Passive: MAG+100】
+┗[Forced Lowest Limit of Karma Value][Passive: MAG+100]
 
-【Necromancy】【Hidden】
+[Necromancy][Hidden]
 
-・Undead Creation【Special】
+・Undead Creation[Special]
 
-・Undead Enhancement【Special】
+・Undead Enhancement[Special]
 
-・Abyss Walker【Special】
+・Abyss Walker[Special]
 
-・Animate Fetish【NP1】【Special】
+・Animate Fetish[NP1][Special]
 
-・Animate Mix Fetish【NP10】【Special】
+・Animate Mix Fetish[NP10][Special]
 
-・Corpse Storage【10】【Donta】【Aurelia】【Frioniel】【Princess Chiyo】【Tornado】【Lorelei】
+・Corpse Storage[10][Donta][Aurelia][Frioniel][Princess Chiyo][Tornado][Lorelei]
 
-・Reanimation Ritual【Full NP Consumption】
+・Reanimation Ritual[Full NP Consumption]
 
-・Bone Shield【MP100】
+・Bone Shield[MP100]
 
-・Zombie Powder【MP500】
+・Zombie Powder[MP500]
 
-・Lich Explosion【Special】
+・Lich Explosion[Special]
 
-・Enhanced Support Magic【Passive】
+・Enhanced Support Magic[Passive]
 
-【Dark Magic】
+[Dark Magic]
 
-・Curse Spear【MP80】
+・Curse Spear[MP80]
 
-・Negative Aura【MP100】
+・Negative Aura[MP100]
 
-・Negative Burst【MP400】
+・Negative Burst[MP400]
 
-【Equipment Skills】
+[Equipment Skills]
 
-・Dark Rain【MP4,000】
+・Dark Rain[MP4,000]
 
-・Flight【MP300】
+・Flight[MP300]
 
-【Awakening Skills】
+[Awakening Skills]
 
-・Death's Erosion【NP Break】【Gradual Decrease in HP・MP】【Undead・Demon Enhancement】
+・Death's Erosion[NP Break][Gradual Decrease in HP・MP][Undead・Demon Enhancement]
 
-【Equipment】
+[Equipment]
 
-Right Hand: Skull Staff +7【Avatar: Black Princess Parasol】
+Right Hand: Skull Staff +7[Avatar: Black Princess Parasol]
 
 Left Hand: Left Hand of Announcing Demise・Broken
 
-Head: Magician's Hat【Avatar: Gothic Head Dress・Black】
+Head: Magician's Hat[Avatar: Gothic Head Dress・Black]
 
 Body 1: ★★★ Demon God Babylon's Lolita Dress +15
 
-Body 2: ★★ Wings of Madness【Black Rain】【Flight】
+Body 2: ★★ Wings of Madness[Black Rain][Flight]
 
-Feet: Leather Boots【Avatar: Lace-Up Long Boots・Black】
+Feet: Leather Boots[Avatar: Lace-Up Long Boots・Black]
 
-Accessory【Finger】: ★ Abyssal Desire・Of・Them【Undead Attribute Enhancement】【Boss Attribute Enhancement】
+Accessory[Finger]: ★ Abyssal Desire・Of・Them[Undead Attribute Enhancement][Boss Attribute Enhancement]
 
-Accessory【Arm】: ★ Crimson Bangle【+30% Success Rate for Status Ailment Infliction】【Fire Nullification】
+Accessory[Arm]: ★ Crimson Bangle[+30% Success Rate for Status Ailment Infliction][Fire Nullification]
 
-Accessory【Neck】: ★ Necklace of the Stella Velche Royal Family【Curse Amplification】【Cease HP Auto-Recovery】【MP Consumption Doubled】【MP Consumption Doubled for HP Recovery】
+Accessory[Neck]: ★ Necklace of the Stella Velche Royal Family[Curse Amplification][Cease HP Auto-Recovery][MP Consumption Doubled][MP Consumption Doubled for HP Recovery]
 
-Accessory【Others】: ★ Crimson Pearl【+20% Success Rate for Status Ailment Infliction】【Water Nullification】
+Accessory[Others]: ★ Crimson Pearl[+20% Success Rate for Status Ailment Infliction][Water Nullification]
 
 ・The Skull Staff weapon increases the power of magic by 1.14 times. Margin of error level.
 
@@ -200,7 +200,7 @@ Accessory【Others】: ★ Crimson Pearl【+20% Success Rate for Status Ailment 
 
 ┗ The flight speed is almost the same as running speed, so it's not particularly useful for emergency escapes.
 
-・The Awakening Skill 【Death's Erosion】 reduces HP and MP by 1% per second.
+・The Awakening Skill [Death's Erosion] reduces HP and MP by 1% per second.
 
 ┣ The stats of summoned undead are increased by 1.5 times.
 
@@ -210,103 +210,103 @@ Accessory【Others】: ★ Crimson Pearl【+20% Success Rate for Status Ailment 
 
 ・Status
 
-【Name】Princess Chiyo
+[Name] Princess Chiyo
 
-【Level】10
+[Level] 10
 
-【Attributes】Boss Attribute・Undead Attribute・Demon Race・Medium-sized
+[Attributes] Boss Attribute・Undead Attribute・Demon Race・Medium-sized
 
-【Gender】Female・Hidden Fox Spirit【Demon Race】
+[Gender] Female・Hidden Fox Spirit[Demon Race]
 
-【Occupation】★★ Battle Miko Princess ★★ Swordmaster ★★ Hidden Fox Spirit
+[Occupation] ★★ Battle Miko Princess ★★ Swordmaster ★★ Hidden Fox Spirit
 
-【Karma Value】-700 (Sin of National Destruction)
+[Karma Value] -700 (Sin of National Destruction)
 
-【HP】10,557
+[HP] 10,557
 
-【MP】600
+[MP] 600
 
-【Seals】10
+[Seals]10
 
-【STR】47+200
+[STR] 47+200
 
-【AGI】47+200
+[AGI] 47+200
 
-【TEC】47+400
+[TEC] 47+400
 
-【VIT】47+200
+[VIT] 47+200
 
-【MAG】4
+[MAG] 4
 
-【MND】4
+[MND] 4
 
-【Skills】
+[Skills]
 
-【Swordsmanship Unrivaled】
+[Swordsmanship Unrivaled]
 
-・Destroying Demon Slash【MP10%】【Undead・Demon Effective】【Psionic Attribute Effective】
+・Destroying Demon Slash[MP10%][Undead・Demon Effective][Psionic Attribute Effective]
 
-・Hundred Flowers Dance【MP5% per activation】
+・Hundred Flowers Dance[MP5% per activation]
 
-・True Circular Slash【MP10%】【Area Attack】
+・True Circular Slash[MP10%][Area Attack]
 
-・One Sword Severing Iron【MP20%】【Instant Death】【Equipment Damage】
+・One Sword Severing Iron[MP20%][Instant Death][Equipment Damage]
 
-・Wave of Killing Intent【MP5%】【Area Attack Negation】
+・Wave of Killing Intent[MP5%][Area Attack Negation]
 
-・Swordsmanship Unrivaled【Passive: AGI+200, TEC+400】
+・Swordsmanship Unrivaled[Passive: AGI+200, TEC+400]
 
-【Hidden Fox Spirit】
+[Hidden Fox Spirit]
 
-・Fox Transformation【Activated when mask is worn】【Triple all stats】【Continuous HP reduction】
+・Fox Transformation[Activated when mask is worn][Triple all stats][Continuous HP reduction]
 
-・Monstrous Strength【Passive: STR+200】
+・Monstrous Strength[Passive: STR+200]
 
-・Sturdy Body【Passive: VIT+200】
+・Sturdy Body[Passive: VIT+200]
 
-・Bewitching Charm【Passive: Karma Value -500】
+・Bewitching Charm[Passive: Karma Value -500]
 
-・Fox Power【Passive: MP increases 60 times the level】
+・Fox Power[Passive: MP increases 60 times the level]
 
-・Demonic Worship・Madness【Passive: Lower Limit of Karma Value -200】
+・Demonic Worship・Madness[Passive: Lower Limit of Karma Value -200]
 
-【Battle Miko Princess】
+[Battle Miko Princess]
 
-・Water Moon【Seal 1】【Evade・Teleportation】
+・Water Moon[Seal 1][Evade・Teleportation]
 
-・Self-Discipline【Seal 1】【Recovery・Status Ailment】
+・Self-Discipline[Seal 1][Recovery・Status Ailment]
 
-・Clear Mirror, Still Water【Seal 1】【Recovery・MP50% Recovery】
+・Clear Mirror, Still Water[Seal 1][Recovery・MP50% Recovery]
 
-・Battle Spirit Enhancement【Recovers Seal 1 per enemy defeated】
+・Battle Spirit Enhancement[Recovers Seal 1 per enemy defeated]
 
-【Equipment Skill (Only when used as the main weapon)】
+[Equipment Skill (Only when used as the main weapon)]
 
-・Scarlet Shadow Lady【HP50%】【When attacking, crimson strikes fly】
+・Scarlet Shadow Lady[HP50%][When attacking, crimson strikes fly]
 
-【Equipment】
+[Equipment]
 
 Main: ★★ Mad Cherry Daigaku-Naigin +4
 
 Secondary: ★★ Head-Cutting Scarlet Shadow Gomen +4
 
-Head: War Miko's Headband・Black【Avatar: Headband・Red】
+Head: War Miko's Headband・Black[Avatar: Headband・Red]
 
-Body 1: Battle Miko Princess Costume・Black【Avatar: Black Sailor Suit・Red Tie】
+Body 1: Battle Miko Princess Costume・Black[Avatar: Black Sailor Suit・Red Tie]
 
-Body 2: Sarashi【Avatar: Black Tights】
+Body 2: Sarashi[Avatar: Black Tights]
 
-Feet: Battle Miko's Sandals【Avatar: Loafers・Black】
+Feet: Battle Miko's Sandals[Avatar: Loafers・Black]
 
-Accessory【Finger】: ★★ Heirloom of the Mother Fox【Clear Mirror, Still Water】【Water Moon】
+Accessory[Finger]: ★★ Heirloom of the Mother Fox[Clear Mirror, Still Water][Water Moon]
 
-Accessory【Arm】: ★★ Battle Demon's Gauntlets【Self-Discipline】【Battle Spirit Enhancement】
+Accessory[Arm]: ★★ Battle Demon's Gauntlets[Self-Discipline][Battle Spirit Enhancement]
 
-Accessory【Neck】: ★★ Crane Origami Amulet for Good Health【Status Ailment Recovery Speed +1000%】
+Accessory[Neck]: ★★ Crane Origami Amulet for Good Health[Status Ailment Recovery Speed +1000%]
 
-Accessory【Others】: ★★ Black Fox Mask【Fox Transformation】
+Accessory[Others]: ★★ Black Fox Mask[Fox Transformation]
 
-・The troublemaker number one in this work (excluding Linne).
+・The troublemaker number one in this work (excluding Rinne).
 
 ┗ All three occupations are at a high level.
 
@@ -324,7 +324,7 @@ Accessory【Others】: ★★ Black Fox Mask【Fox Transformation】
 
 ┣ All are dedicated accessories, heirlooms from mother and father.
 
-┣ Abnormal statuses recover at an incredible speed.
+┣ Status ailments recover at an incredible speed.
 
 ┣ Moreover, self-recovery is possible with skills.
 

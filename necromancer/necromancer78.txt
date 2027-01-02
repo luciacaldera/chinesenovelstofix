@@ -1,4 +1,4 @@
-Chapter 78: Emergency Quest 7 - On a Different Scale
+Chapter 78: Emergency Quest, Part 7 - On a Different Scale
 
 ◆ Lorelei Coast - Emergency Venue ◆
 
@@ -64,29 +64,29 @@ Violent Dragon Emperor Damage Ranking - 3rd place: 14 damage
 
 3rd place: [Altra], [Moimoi], [Saria], [Nox], [Johnss], [Mika], [Bazz], [Melianne]
 
-Most of these are from my team, but there's someone who soloed the Middle Dragon in just 23 seconds! And as for the Violent Flame Emperor, I bet most people got vaporized before they could even touch it, which explains why a 14-damage hit has held 3rd place for so long. Oh, this Altra guy—he’s the one who gave me three weapons. By the way, I casually threw them into the guild storage, and someone from the exploration team took them, leaving behind a bunch of potions and maps in exchange. I really like this "take something, leave something" vibe.
+Most of these are from my team, but there's someone who soloed the Middle Dragon in just 23 seconds! And as for the Violent Flame Emperor, I bet most people got vaporized before they could even touch it, which explains why a 14-damage hit has held 3rd place for so long. Oh, this Altra guy—he's the one who gave me three weapons. By the way, I casually threw them into the guild storage, and someone from the exploration team took them, leaving behind a bunch of potions and maps in exchange. I really like this "take something, leave something" vibe.
 
 "The Super Red Dragon has become a permanent dungeon as weekly content! It seems a Memorial Battle Dungeon will be set up just before the marshes north of Lorelei!"
 
-"You can only defeat it once a week, huh? Wait, does that mean we can’t do it because we already took it down?"
+"You can only defeat it once a week, huh? Wait, does that mean we can't do it because we already took it down?"
 
 "Nope, we can still do it. This emergency quest is separate. You can defeat it more during emergencies."
 
-"Oh! So, if we make them extinct, will it become permanent content? Does that mean if we defeat the Violent Flame Emperor too, it’ll become a Memorial Battle Dungeon?"
+"Oh! So, if we make them extinct, will it become permanent content? Does that mean if we defeat the Violent Flame Emperor too, it'll become a Memorial Battle Dungeon?"
 
-"It’s possible!"
+"It's possible!"
 
-"If you make it into the rankings, you get a bonus after the emergency ends. Either for subjugation time or damage ranking. Since there's only one of the bosses, the fastest subjugation time ranks first, and then the top two rankings become second and third. Only the first three battles count towards the ranking, so anything beyond the fourth subjugation is pointless. Besides, you won’t be allowed into Grimhilde’s area anymore."
+"If you make it into the rankings, you get a bonus after the emergency ends. Either for subjugation time or damage ranking. Since there's only one of the bosses, the fastest subjugation time ranks first, and then the top two rankings become second and third. Only the first three battles count towards the ranking, so anything beyond the fourth subjugation is pointless. Besides, you won't be allowed into Grimhilde's area anymore."
 
 "They've really thought this through... Grimhilde-san is keeping us from overhunting, huh?"
 
-Ah, I see. I was wondering what the point of the rankings was... In that case, we should definitely defeat it and knock Altra out of the Violent Flame Emperor's ranking! Once we take it down, those guys in third place will be safely pushed out. They were the ones doing borderline malicious PK, so they don’t deserve any rewards.
+Ah, I see. I was wondering what the point of the rankings was... In that case, we should definitely defeat it and knock Altra out of the Violent Flame Emperor's ranking! Once we take it down, those guys in third place will be safely pushed out. They were the ones doing borderline malicious PK, so they don't deserve any rewards.
 
 "Beep... Thank you for waiting. The party in the challenge has been confirmed to be wiped out. Violent Dragon Emperor, transfer request... approved. Best of luck."
 
-"We’re off!"
+"We're off!"
 
-"Let’s go~!"
+"Let's go~!"
 
 "Here I go!"
 
@@ -94,21 +94,21 @@ Ah, I see. I was wondering what the point of the rankings was... In that case, w
 
 "The Violent Dragon Emperor subjugation battle has been selected. You will enter the combat area in 10 seconds."
 
-Oh, finally, the registered party was completely wiped out! That waiting time was long. I mean, with only 14 damage dealt and still being ranked 3rd, everyone’s been trying their luck, thinking they had a chance. In the end, though, it seems they couldn't even deal a single point of damage and returned after getting wiped out.
+Oh, finally, the registered party was completely wiped out! That waiting time was long. I mean, with only 14 damage dealt and still being ranked 3rd, everyone's been trying their luck, thinking they had a chance. In the end, though, it seems they couldn't even deal a single point of damage and returned after getting wiped out.
 
-The strategy remains unchanged for now. First, we’ll block its breath attack as planned, and then we’ll deal with the Explosive Annihilation Flame Hammer when it comes! We just have to give it a try!
+The strategy remains unchanged for now. First, we'll block its breath attack as planned, and then we'll deal with the Explosive Annihilation Flame Hammer when it comes! We just have to give it a try!
 
-“3... 2... 1... Transfer.”
+"3... 2... 1... Transfer."
 
-◆ Lorelei Beach: Battle Area ◆
+◆ Lorelei Beach - Battle Area ◆
 
-“Geug Naudas!! Lyela Prinela Levennga!!! Kyira Aul!! Anyela!!! Kaaa——!!!!!!”
+"Geug Naudas!! Lyela Prinela Levennga!!! Kyira Aul!! Anyela!!! Kaaa—!!!!!!"
 
 "Rise, Stone Wall!"
 
 "Aurelia has activated [Stone Wall]. Multiple stone walls have been generated around the area."
 
-"Violent Dragon Emperor (Lv.140) has activated [All-Out] and unleashed [Super Annihilation Napalm Breath]!"
+"Violent Dragon Emperor (Lv. 140) has activated [All-Out] and unleashed [Super Annihilation Napalm Breath]!"
 
 "Stone Wall blocked multiple attacks. The Stone Wall has been superheated. (Durability 61%/100%)"
 
@@ -116,7 +116,7 @@ The strategy remains unchanged for now. First, we’ll block its breath attack a
 
 "Princess Chiyo has entered [Scarlet Shadow Lady] state. HP decreased by 50%. Suffered 1 point of damage due to self-harm, now able to sheath her weapon."
 
-Whoa, that breath attack comes with no warning at all. No wonder people get turned to ash before they can even land a hit. Even though we’re over 20 meters away, it completely ignores that distance and still hits us. I can see why people get wiped out. It’s incredible that Napping-san and Takana-san managed to survive this and deal damage... Alright, if we’ve survived, it’s time to start rotating buffs.
+Whoa, that breath attack comes with no warning at all. No wonder people get turned to ash before they can even land a hit. Even though we're over 20 meters away, it completely ignores that distance and still hits us. I can see why people get wiped out. It's incredible that Napping-san and Takana-san managed to survive this and deal damage... Alright, if we've survived, it's time to start rotating buffs.
 
 "Impede, Bone Shield!"
 
@@ -136,27 +136,27 @@ Whoa, that breath attack comes with no warning at all. No wonder people get turn
 
 "[All party members' stats increased by 43 for 3 minutes.]"
 
-"[Violent Dragon Emperor (Lv.140) is now cursed.]"
+"[Violent Dragon Emperor (Lv. 140) is now cursed.]"
 
 m9(^Д^)9m
 
-"[Frioniel activated Provoke! Violent Dragon Emperor (Lv.140) is provoked! Violent Dragon Emperor (Lv.140) is now in Enraged state.]"
+"[Frioniel activated Provoke! Violent Dragon Emperor (Lv. 140) is provoked! Violent Dragon Emperor (Lv. 140) is now in Enraged state.]"
 
-"Aniela, Aniela!!!! Gaaaa——!!!!!!"
+"Aniela, Aniela!!!! Gaaaa—!!!!!!"
 
-"[Violent Dragon Emperor (Lv.140) took flight and is now preparing to activate Explosive Annihilation Flame Hammer!!!]"
+"[Violent Dragon Emperor (Lv. 140) took flight and is now preparing to activate Explosive Annihilation Flame Hammer!!!]"
 
-So this is it, huh? I thought maybe I could chase after it when it flew up, but... no way. The speed it's ascending at is insane, beyond anything you could follow. That massive body, many times larger than Donta, shot up faster than a pro baseball pitcher’s fastball. If it falls back down even faster... the impact is going to be ridiculous.
+So this is it, huh? I thought maybe I could chase after it when it flew up, but... no way. The speed it's ascending at is insane, beyond anything you could follow. That massive body, many times larger than Donta, shot up faster than a pro baseball pitcher's fastball. If it falls back down even faster... the impact is going to be ridiculous.
 
 "I'll slaughter you all, Kyira Aul...!!"
 
 "[Aurelia has entered Concentration state. The power of her next spell will be increased.]"
 
-“Rhadha - Nadha Syerena!!! Ewules!!! Mute Blizzard!!! (Quell the masses for eternity!!! White Silence!!!)”
+"Rhadha - Nadha Syerena!!! Ewules!!! Mute Blizzard!!! (Quell the masses for eternity!!! White Silence!!!)"
 
-‘Aurelia activated [White Silent Mute Blizzard].’
+'Aurelia activated [White Silent Mute Blizzard].'
 
-The first move of the counterattack was Lia-chan’s Mute Blizzard. If this stops it, everything will be fine... Oh, it’s descending now. That thing’s practically a meteor... How on earth are we supposed to survive that? The sheer difference in scale between the dragon’s attack and a human’s is overwhelming...
+The first move of the counterattack was Lia-chan's Mute Blizzard. If this stops it, everything will be fine... Oh, it's descending now. That thing's practically a meteor... How on earth are we supposed to survive that? The sheer difference in scale between the dragon's attack and a human's is overwhelming...
 
 "Dispelled! [White Silent Mute Blizzard] was nullified due to extreme heat!"
 
@@ -170,9 +170,9 @@ The first move of the counterattack was Lia-chan’s Mute Blizzard. If this stop
 
 "[Frioniel activated [Dark Aspiration]! All party members' HP have been fully restored. For 5 seconds, they are completely immune to status ailments.]"
 
-Alright, everyone, hide behind Donta! We’re going to evade this attack in our own party's style!
+Alright, everyone, hide behind Donta! We're going to evade this attack in our own party's style!
 
-"[Violent Dragon Emperor (Lv.140) has landed its Explosive Annihilation Flame Hammer!!! A powerful shockwave and heatwave spread around!!!]"
+"[Violent Dragon Emperor (Lv. 140) has landed its Explosive Annihilation Flame Hammer!!! A powerful shockwave and heatwave spread around!!!]"
 
 "[Donta's Penetrate state has been removed.]"
 
@@ -186,107 +186,107 @@ Alright, everyone, hide behind Donta! We’re going to evade this attack in our 
 
 "[Frioniel activated Dark Aspiration again, restoring 110,200 HP to Donta.]"
 
-"[Violent Dragon Emperor (Lv.140) has become defenseless due to the intense impact.]"
+"[Violent Dragon Emperor (Lv. 140) has become defenseless due to the intense impact.]"
 
-Nice, Donta! You withstood that without even a whimper! You did great! We’ll have roasted meat from these guys tonight! And Oniichan, perfect timing on preventing the status ailments—great job!!
+Nice, Donta! You withstood that without even a whimper! You did great! We'll have roasted meat from these guys tonight! And Oniichan, perfect timing on preventing the status ailments—great job!!
 
-Alright, now? You messed with us, didn’t you, damn lizard? Now it’s our turn to strike back!
+Alright, now? You messed with us, didn't you, damn lizard? Now it's our turn to strike back!
 
 "Now!! Kill it!!"
 
 "[Perseus activated Execution Command! For 1 minute, all party members' attack power is increased by 1.5 times.]"
 
-"I’ll slaughter you all, Kyira Aul!! “Rhadha - Nadha Syerena!!! Ewules!!! Mute Blizzard!!! (Quell the masses for eternity!!! White Silence!!!)”
+"I'll slaughter you all, Kyira Aul!! "Rhadha - Nadha Syerena!!! Ewules!!! Mute Blizzard!!! (Quell the masses for eternity!!! White Silence!!!)"
 
-"[Aurelia activated Concentration and White Silent Mute Blizzard! Weak!!! Violent Dragon Emperor (Lv.140) received 532,591 damage and is trapped in frozen space.]"
+"[Aurelia activated Concentration and White Silent Mute Blizzard! Weak!!! Violent Dragon Emperor (Lv. 140) received 532,591 damage and is trapped in frozen space.]"
 
-"[Violent Dragon Emperor (Lv.140) has been rendered immobile due to hypothermia.]"
+"[Violent Dragon Emperor (Lv. 140) has been rendered immobile due to hypothermia.]"
 
 Alright, it landed! This will be the final blow!
 
 "Perforate, Curse Spear!"
 
-"[Violent Dragon Emperor (Lv.140) received 5 damage. It is now in a cursed state.]"
+"[Violent Dragon Emperor (Lv. 140) received 5 damage. It is now in a cursed state.]"
 
-Five damage... Five damage...? Hm...!? Well, the curse is the main point here... Now we’ve stacked up all these status ailments: rage, defenseless, frozen in space, and hypothermia! If I remember right, rage increases attack power but lowers defense, doesn’t it? That means we’ll deal more damage now!
+Five damage... Five damage...? Hm...!? Well, the curse is the main point here... Now we've stacked up all these status ailments: rage, defenseless, frozen in space, and hypothermia! If I remember right, rage increases attack power but lowers defense, doesn't it? That means we'll deal more damage now!
 
 "[07XB785Y activated the awakened skill Shooting Requiem!]"
 
-"[Princess Chiyo activated Astonishing World and Destroying Demon Slash, dealing a total of 461,229 damage to Violent Dragon Emperor (Lv.140)!]"
+"[Princess Chiyo activated Astonishing World and Destroying Demon Slash, dealing a total of 461,229 damage to Violent Dragon Emperor (Lv. 140)!]"
 
-"[Violent Dragon Emperor (Lv.140) escaped from spatial freezing!]"
+"[Violent Dragon Emperor (Lv. 140) escaped from spatial freezing!]"
 
 "[07XB785Y activated Attribute Change to Water!]"
 
-"[07XB785Y activated Quick Draw Shot continuously! Weak!!! Critical hit! Violent Dragon Emperor (Lv.140) received a total of 3,538,331 damage!]"
+"[07XB785Y activated Quick Draw Shot continuously! Weak!!! Critical hit! Violent Dragon Emperor (Lv. 140) received a total of 3,538,331 damage!]"
 
 "Pulse of the abyss, Negative Burst!!!"
 
 "[For 3 minutes, all party members' stats are increased by 43.]"
 
-"[Violent Dragon Emperor (Lv.140) is now in a cursed state.]"
+"[Violent Dragon Emperor (Lv. 140) is now in a cursed state.]"
 
-Whoa, 20 shots fired and over 3.5 million damage! That’s an insane amount of firepower...! But it’s not over yet, this is just one set! There are still six more sets to go! Can you handle it, Violent Dragon Emperor~~!!!
+Whoa, 20 shots fired and over 3.5 million damage! That's an insane amount of firepower...! But it's not over yet, this is just one set! There are still six more sets to go! Can you handle it, Violent Dragon Emperor~~!!!
 
-"[Princess Chiyo activated One Sword Severing Iron! Critical hit! Violent Dragon Emperor (Lv.140) received 891,668 damage!]"
+"[Princess Chiyo activated One Sword Severing Iron! Critical hit! Violent Dragon Emperor (Lv. 140) received 891,668 damage!]"
 
 "[Perseus used a Supreme Mana Potion on 07XB785Y, restoring MP to 100%!]"
 
-"[07XB785Y activated Quick Draw Shot continuously! Weak!!! Critical hit! Violent Dragon Emperor (Lv.140) received a total of 3,524,383 damage!]"
+"[07XB785Y activated Quick Draw Shot continuously! Weak!!! Critical hit! Violent Dragon Emperor (Lv. 140) received a total of 3,524,383 damage!]"
 
-"[Violent Dragon Emperor (Lv.140)'s body temperature has dropped further, extending its period of immobility.]"
+"[Violent Dragon Emperor (Lv. 140)'s body temperature has dropped further, extending its period of immobility.]"
 
-"[Princess Chiyo activated One Sword Severing Iron! Critical hit! Violent Dragon Emperor (Lv.140) took 899,214 damage!]"
+"[Princess Chiyo activated One Sword Severing Iron! Critical hit! Violent Dragon Emperor (Lv. 140) took 899,214 damage!]"
 
 "[Princess Chiyo activated Clear Mirror, Still Water! MP was restored by 50%!]"
 
-The flow of battle is exactly the same as before! Could it be that you’ve run out of options? You might have come to fight, but we’re here to hunt... We’ve made the proper preparations to make sure we take you down. If we fought you head-on, the species difference would mean we’d lose in no time. We never intended to fight you directly.
+The flow of battle is exactly the same as before! Could it be that you've run out of options? You might have come to fight, but we're here to hunt... We've made the proper preparations to make sure we take you down. If we fought you head-on, the species difference would mean we'd lose in no time. We never intended to fight you directly.
 
-"[Princess Chiyo activated One Sword Severing Iron! Critical hit! Violent Dragon Emperor (Lv.140) took 899,515 damage!]"
+"[Princess Chiyo activated One Sword Severing Iron! Critical hit! Violent Dragon Emperor (Lv. 140) took 899,515 damage!]"
 
 "[Princess Chiyo activated Clear Mirror, Still Water! MP was restored by 50%!]"
 
 "[Supreme Mana Potion was used on 07XB785Y, restoring MP to 100%!]"
 
-"[07XB785Y activated Quick Draw Shot continuously! Weak!!! Critical hit! Violent Dragon Emperor (Lv.140) took a total of 3,722,239 damage!]"
+"[07XB785Y activated Quick Draw Shot continuously! Weak!!! Critical hit! Violent Dragon Emperor (Lv. 140) took a total of 3,722,239 damage!]"
 
-"[Princess Chiyo activated One Sword Severing Iron! Critical hit! Violent Dragon Emperor (Lv.140) took 984,333 damage!]"
+"[Princess Chiyo activated One Sword Severing Iron! Critical hit! Violent Dragon Emperor (Lv. 140) took 984,333 damage!]"
 
 "[Princess Chiyo activated Clear Mirror, Still Water! MP was restored by 50%!]"
 
-"[Princess Chiyo activated One Sword Severing Iron! Critical hit! Violent Dragon Emperor (Lv.140) took 983,555 damage!]"
+"[Princess Chiyo activated One Sword Severing Iron! Critical hit! Violent Dragon Emperor (Lv. 140) took 983,555 damage!]"
 
 "I will make sure to cut off that head!!"
 
 "[Perseus activated Execution Command! For 1 minute, all party members' attack power is increased by 1.5 times!]"
 
-What kind of HP does this guy have? As expected from someone with "Emperor" in his name. His HP is monstrous. We’ve already done over 16 million damage, and he’s still not dead. This is insane...
+What kind of HP does this guy have? As expected from someone with "Emperor" in his name. His HP is monstrous. We've already done over 16 million damage, and he's still not dead. This is insane...
 
 "[07XB785Y used a Supreme Mana Potion, restoring MP to 100%!]"
 
-"[Princess Chiyo activated One Sword Severing Iron! Critical hit! Violent Dragon Emperor (Lv.140) took 991,511 damage!]"
+"[Princess Chiyo activated One Sword Severing Iron! Critical hit! Violent Dragon Emperor (Lv. 140) took 991,511 damage!]"
 
-"[07XB785Y activated Quick Draw Shot continuously! Weak!!! Critical hit! Violent Dragon Emperor (Lv.140) took a total of 3,823,001 damage!]"
+"[07XB785Y activated Quick Draw Shot continuously! Weak!!! Critical hit! Violent Dragon Emperor (Lv. 140) took a total of 3,823,001 damage!]"
 
 "[Perseus used a Supreme Mana Potion on 07XB785Y, restoring MP to 100%!]"
 
-"[07XB785Y activated Quick Draw Shot continuously! Weak!!! Critical hit! Violent Dragon Emperor (Lv.140) took a total of 3,624,383 damage!]"
+"[07XB785Y activated Quick Draw Shot continuously! Weak!!! Critical hit! Violent Dragon Emperor (Lv. 140) took a total of 3,624,383 damage!]"
 
 "[Princess Chiyo activated Clear Mirror, Still Water! MP was restored by 50%!]"
 
-"[Princess Chiyo activated One Sword Severing Iron! Critical hit! Violent Dragon Emperor (Lv.140) took 993,055 damage!]"
+"[Princess Chiyo activated One Sword Severing Iron! Critical hit! Violent Dragon Emperor (Lv. 140) took 993,055 damage!]"
 
 "[07XB785Y used a Supreme Mana Potion, restoring MP to 100%!]"
 
-"[Princess Chiyo activated One Sword Severing Iron! Critical hit! Violent Dragon Emperor (Lv.140) took 991,500 damage!]"
+"[Princess Chiyo activated One Sword Severing Iron! Critical hit! Violent Dragon Emperor (Lv. 140) took 991,500 damage!]"
 
-"[07XB785Y activated Quick Draw Shot continuously! Weak!!! Critical hit! Violent Dragon Emperor (Lv.140) took a total of 3,823,009 damage!]"
+"[07XB785Y activated Quick Draw Shot continuously! Weak!!! Critical hit! Violent Dragon Emperor (Lv. 140) took a total of 3,823,009 damage!]"
 
 "Ah, I can't shoot anymore. I'll make 10 more magic bullets, and that'll be it."
 
 "[07XB785Y's Shooting Requiem has ended.]"
 
-"We’ve dealt over 30M and it’s still not dead! Impede, Bone Shield!"
+"We've dealt over 30M and it's still not dead! Impede, Bone Shield!"
 
 "[All party members entered Bone Shield status.]"
 
@@ -294,33 +294,33 @@ What kind of HP does this guy have? As expected from someone with "Emperor" in h
 
 "[Perseus entered Penetrate-10 status.]"
 
-"[Violent Dragon Emperor (Lv.140) activated Self-Burning and has recovered from being incapacitated.]"
+"[Violent Dragon Emperor (Lv. 140) activated Self-Burning and has recovered from being incapacitated.]"
 
-Ah, we couldn’t finish it off. So, what do we do now? Is this bad? No, no, we still have Donta, Pers-chan, me, Lia-chan, and Chiyo-chan's awakenings left. We should be able to kill it.
+Ah, we couldn't finish it off. So, what do we do now? Is this bad? No, no, we still have Donta, Pers-chan, me, Lia-chan, and Chiyo-chan's awakenings left. We should be able to kill it.
 
 "GAAAAAAAAAAA!!!"
 
-"[Violent Dragon Emperor (Lv.140) activated Tail Slam!]"
+"[Violent Dragon Emperor (Lv. 140) activated Tail Slam!]"
 
 "(`・ω・´)"
 
-"[Frioniel activated Hyper Guard and Multi Counter, receiving 120,117 damage while blocking the attack. Counter! Gave 33,147 damage to Violent Dragon Emperor (Lv.140).]"
+"[Frioniel activated Hyper Guard and Multi Counter, receiving 120,117 damage while blocking the attack. Counter! Gave 33,147 damage to Violent Dragon Emperor (Lv. 140).]"
 
 "(`・ω:;.:...)"
 
 He stopped that massive tail without being knocked back. Wow, my Oniichan is amazing... Wait, he could also enlarge his shield with that Hyper Guard... Alright, since he stopped it, I can make my next move—
 
-"[GAAAA…!!! You dare…!!]"
+"[GAAAA...!!! You dare...!!]"
 
-"[Violent Dragon Emperor (Lv.140) jumped up, preparing to activate its trump card!!!]"
+"[Violent Dragon Emperor (Lv. 140) jumped up, preparing to activate its trump card!!!]"
 
 "Huh!? A trump card!?"
 
 "Does it still have something hidden!? This is bad, what should we do?"
 
-"We’ll fly away! If I can take it down in 10 more shots..."
+"We'll fly away! If I can take it down in 10 more shots..."
 
-"We’ll take off!! But before that...!"
+"We'll take off!! But before that...!"
 
 "(`・ω・´)"
 
@@ -332,13 +332,13 @@ He stopped that massive tail without being knocked back. Wow, my Oniichan is ama
 
 Wait, he still had the energy to fly!? No way, this guy is really a monster! If it has a trump card stronger than the Explosive Flame Hammer, I need to endure here too!
 
-“Rise, Stone Wall!!!"
+"Rise, Stone Wall!!!"
 
 "[Aurelia activated Stone Wall. Multiple stone walls were generated in the area.]"
 
-"[Violent Dragon Emperor (Lv.140) activated Ultimate Dragon Transformation, transforming into Flame Dragon Empress Drake (Lv.????)! HP is reset!]"
+"[Violent Dragon Emperor (Lv. 140) activated Ultimate Dragon Transformation, transforming into Flame Dragon Empress Drake (Lv. ????)! HP is reset!]"
 
-"Ah…?! Resetting HP... does that mean it's the second round!? Oh, then I’ll use it now. I'm using it, okay? If it goes up to the third round, I might cry, but if this is the trump card, then it should end here! Here I go!"
+"Ah...?! Resetting HP... does that mean it's the second round!? Oh, then I'll use it now. I'm using it, okay? If it goes up to the third round, I might cry, but if this is the trump card, then it should end here! Here I go!"
 
 "I am death! Submerge, decay, be annihilated! Death's Erosion!!!"
 
@@ -346,13 +346,13 @@ Wait, he still had the energy to fly!? No way, this guy is really a monster! If 
 
 "[For one minute, all party members' stats will be multiplied by 1.5.]"
 
-"[Flame Dragon Empress Drake (Lv.????) is now in a state where HP and MP decrease by 1% every second.]"
+"[Flame Dragon Empress Drake (Lv. ????) is now in a state where HP and MP decrease by 1% every second.]"
 
-"[The Explosive Flame Hammer of Flame Dragon Empress Drake (Lv.????) has landed!!! Powerful shockwaves and heat waves spread around!!!]"
+"[The Explosive Flame Hammer of Flame Dragon Empress Drake (Lv. ????) has landed!!! Powerful shockwaves and heat waves spread around!!!]"
 
 "[The Stone Wall took multiple attacks and collapsed. (Durability 0%/100%)]"
 
-Alright, Donta! Let’s be protected by Oniichan! This is the critical moment!
+Alright, Donta! Let's be protected by Oniichan! This is the critical moment!
 
 "[Princess Chiyo activated Aqua Moon and dodged.]"
 
@@ -378,37 +378,37 @@ Everyone held on with sheer determination! Thanks to Oniichan enlarging the shie
 
 "I'll kill you all, you humans!!!!!!!!"
 
-“You sure talk a lot. This is amusing; I’ll have some fun with you.”
+"You sure talk a lot. This is amusing; I'll have some fun with you."
 
-“Wow, you can understand human language despite being a lizard! You're quite skilled, aren’t you? …Run with my brother, Donta!”
+"Wow, you can understand human language despite being a lizard! You're quite skilled, aren't you? ...Run with my brother, Donta!"
 
-“Wow!! (Got it!!!)”
+"Wow!! (Got it!!!)"
 
-“I’ll take care of you first!!!!”
+"I'll take care of you first!!!!"
 
 The Flame Dragon Empress Drake (Lv. ????) activates [Annihilation Blaster], negating damage that includes fire attributes.
 
-“Pathetic, it won’t affect me!!!”
+"Pathetic, it won't affect me!!!"
 
-“Gaaahhh!!!???”
+"Gaaahhh!!!???"
 
-You fell for it, fool! Attacking with fire beams was a mistake; fire won’t work on me!! If it had been another attribute, I would have been in trouble—note to self.
+You fell for it, fool! Attacking with fire beams was a mistake; fire won't work on me!! If it had been another attribute, I would have been in trouble—note to self.
 
-“Got an opening. I'll take it!”
+"Got an opening. I'll take it!"
 
-“Execute them!”
+"Execute them!"
 
 Perseus activates [Execution] command, increasing the attack power of all party members by 1.5 times for one minute.
 
 07XB785Y activates [Snipe Shot]. Weak!!! Critical! Deals 1,123,009 damage to the Flame Dragon Empress Drake (Lv. ????)
 
-“Gaaahhh!!! I won’t forgive you……!!!”
+"Gaaahhh!!! I won't forgive you......!!!"
 
 The Flame Dragon Empress Drake (Lv. ????) activates [Annihilation Blaster].
 
-“Watch out!!”
+"Watch out!!"
 
-“Ah…”
+"Ah..."
 
 Aurelia takes 882,147 damage and dies.
 
@@ -416,9 +416,9 @@ The familiar Bat takes the hit instead.
 
 Aurelia is revived.
 
-It seems she's attacking the one with the highest hate…? Provoking my brother might be dangerous, but if we don’t, we’ll be picked off one by one with counters… If an opening appears, we should be able to take her down! Perseus also locked eyes with me. I get it; he’s aiming for a single strike, so!!!
+It seems she's attacking the one with the highest hate...? Provoking my brother might be dangerous, but if we don't, we'll be picked off one by one with counters... If an opening appears, we should be able to take her down! Perseus also locked eyes with me. I get it; he's aiming for a single strike, so!!!
 
-“Oniichan! Do that thing!”
+"Oniichan! Do that thing!"
 
 m9(^Д^)9m
 
@@ -428,27 +428,27 @@ Frioniel activates [Frisbee], dealing 3 damage to the Flame Dragon Empress Drake
 
 m9(^Д^) Pugyaa!
 
-“You insolent fool!!!! You dare to mock me!!!!”
+"You insolent fool!!!! You dare to mock me!!!!"
 
 The Flame Dragon Empress Drake (Lv. ????) activates [Flame Dragon Charge].
 
-Alright, that got the hate off Rena-chan. My brother’s provoke effect is too strong… I mean, slamming the shield and going “m9(^Д^) Pugyaa!” would make anyone furious—it's just cruel. That’s pure talent right there.
+Alright, that got the hate off Rena-chan. My brother's provoke effect is too strong... I mean, slamming the shield and going "m9(^Д^) Pugyaa!" would make anyone furious—it's just cruel. That's pure talent right there.
 
 I wonder if Donta realized that this was the turning point; he changed direction to gather everyone. Now the scattered party members can regroup, slowly tightening the encirclement around Drake. She seems too enraged to notice, focusing only on Oniichan—this is why Perseus is about to attack from the side without her realizing it.
 
-“Oh my! Looking away, are we? Can you… dodge this?!”
+"Oh my! Looking away, are we? Can you... dodge this?!"
 
 Perseus activates PP Break! Awakens the skill [Princess Crisis]! Deals 2,131,800 damage to the Flame Dragon Empress Drake (Lv. ????).
 
-“Not done yet! Oooohohohoho!!!!”
+"Not done yet! Oooohohohoho!!!!"
 
 Perseus activates [Princess Climax]! Deals 4,263,600 damage to the Flame Dragon Empress Drake (Lv. ????).
 
-“Gugaaaahhh……!!!??”
+"Gugaaaahhh......!!!??"
 
 The Flame Dragon Empress Drake (Lv. ????) fails [Flame Dragon Charge] and falls over, becoming defenseless.
 
-Whoa, Perseus's awakening skill became a double activation!!! So it wasn’t just about appearance that the gauntlet became unnecessary; it was part of a skill acquisition event! After surpassing a certain climax, the awakening skills increase…!
+Whoa, Perseus's awakening skill became a double activation!!! So it wasn't just about appearance that the gauntlet became unnecessary; it was part of a skill acquisition event! After surpassing a certain climax, the awakening skills increase...!
 
 Donta activates [Limit Break].
 
@@ -458,13 +458,13 @@ Donta activates [Limit Break].
 
 07XB785Y activates [Dead End Shot]. Weak!!! Critical! Deals 1,623,988 damage to the Flame Dragon Empress Drake (Lv. ????).
 
-“Ah, no… I’m falling…!!”
+"Ah, no... I'm falling...!!"
 
-“Rena-san!!!”
+"Rena-san!!!"
 
-Oh no, Rena-chan is about to drop because she mismanaged her MP and ran out… That’s dangerous! If Lia hadn’t caught her, she would’ve fallen over ten meters, even if the ground is sand… falling to her death was a real possibility. Well then, since Donta has activated Limit Break… I’m counting on the melee group to finish this! They’ll pull through, right?
+Oh no, Rena-chan is about to drop because she mismanaged her MP and ran out... That's dangerous! If Lia hadn't caught her, she would've fallen over ten meters, even if the ground is sand... falling to her death was a real possibility. Well then, since Donta has activated Limit Break... I'm counting on the melee group to finish this! They'll pull through, right?
 
-“When you take on human form, it’s just unappetizing. Be gone!”
+"When you take on human form, it's just unappetizing. Be gone!"
 
 Princess Chiyo activates [Fox Transformation]. All stats are tripled. HP is now in a gradually decreasing state.
 
@@ -472,19 +472,19 @@ Princess Chiyo activates [One Sword Severing Iron]. Critical! Deals 1,393,055 da
 
 Princess Chiyo activates [Destroying Demon Slash]. Critical! Deals 911,239 damage to the Flame Dragon Empress Drake (Lv. ????).
 
-“Guh…!! Gaaahhh!!!! You underestimate me, don’t you…?!”
+"Guh...!! Gaaahhh!!!! You underestimate me, don't you...?!"
 
 The Flame Dragon Empress Drake (Lv. ????) recovers.
 
 The Flame Dragon Empress Drake (Lv. ????) activates [Crimson Fist].
 
-“Power is neutralized!! Donta’s [Ultimate Warg Shot] matches its power!!”
+"Power is neutralized!! Donta's [Ultimate Warg Shot] matches its power!!"
 
-“Gahha…!? So fast…!!?”
+"Gahha...!? So fast...!!?"
 
-“GrrrAAAAA!!!! (Too slow!!)”
+"GrrrAAAAA!!!! (Too slow!!)"
 
-Alright, now it’s up to Donta and Chiyo-chan to take care of this. Since we’re at it, let me give them a little boost with this!
+Alright, now it's up to Donta and Chiyo-chan to take care of this. Since we're at it, let me give them a little boost with this!
 
 "Pulse of the abyss, Negative Burst!!!"
 
@@ -498,172 +498,172 @@ Donta activates [Thorough Annihilation]. The Flame Dragon Empress Drake (Lv. ???
 
 2 COMBO! Donta activates [Ultimate Warg Shot]. The Flame Dragon Empress Drake (Lv. ????) takes 532,117 damage and loses balance.
 
-“Guh…! Gaa…!? No way…!!?”
+"Guh...! Gaa...!? No way...!!?"
 
 Donta Doppel has revived.
 
 Princess Chiyo deactivates [Fox Transformation]. She sheaths Scarlet Shadow Lady.
 
-Ah, Chiyo-chan senses the enemy’s death… She usually picks up on deaths that aren’t mechanical. Since that boss has a type of HP gauge that can’t be seen, we can’t tell if it’s going to die. So does that mean it’s going to die with this next attack?
+Ah, Chiyo-chan senses the enemy's death... She usually picks up on deaths that aren't mechanical. Since that boss has a type of HP gauge that can't be seen, we can't tell if it's going to die. So does that mean it's going to die with this next attack?
 
 07XB785Y activates [Quick Draw Shot] in succession. Weak!!! Critical! Deals a total of 2,138,331 damage to the Flame Dragon Empress Drake (Lv. ????).
 
-“I’m completely out of ammo.”
+"I'm completely out of ammo."
 
-“Gah…! Am I… going to die…?”
+"Gah...! Am I... going to die...?"
 
 3 COMBO! Donta activates [Ultimate Warg Fistt]. The ultimate golden right foot explodes! Critical! Deals a total of 2,776,425 damage to the Flame Dragon Empress Drake (Lv. ????), defeating it. Experience gained: 144,589,032.
 
-“Congratulations! The clear time was 3 minutes and 22 seconds!”
+"Congratulations! The clear time was 3 minutes and 22 seconds!"
 
-“The encroachment of death from the surroundings has vanished…”
+"The encroachment of death from the surroundings has vanished..."
 
-“All status boosts have been removed.”
+"All status boosts have been removed."
 
-Wow… We did it… It turned into a brute-force battle where almost everyone died at least once and had to endure, but can I check the total damage log? Whoa, we dealt 49 million combined… And since the death encroachment reduced HP by over 40% towards the end, this thing had 60 million HP?! Ugh… I’m starting to question whether they intended for us to clear this! It makes sense why the NPC instructors would come in to take it down if players couldn’t after 8 PM.
+Wow... We did it... It turned into a brute-force battle where almost everyone died at least once and had to endure, but can I check the total damage log? Whoa, we dealt 49 million combined... And since the death encroachment reduced HP by over 40% towards the end, this thing had 60 million HP?! Ugh... I'm starting to question whether they intended for us to clear this! It makes sense why the NPC instructors would come in to take it down if players couldn't after 8 PM.
 
-“Level 89 has been reached.”
+"Level 89 has been reached."
 
-“Perseus has reached level 89. Let’s celebrate!”
+"Perseus has reached level 89. Let's celebrate!"
 
-“07XB785Y has reached level 89. Let’s celebrate!”
+"07XB785Y has reached level 89. Let's celebrate!"
 
-“Donta has reached level 12.”
+"Donta has reached level 12."
 
-“Aurelia has reached level 75. Level cap reached. Let’s evolve!”
+"Aurelia has reached level 75. Level cap reached. Let's evolve!"
 
-“Princess Chiyo has reached level 37.”
+"Princess Chiyo has reached level 37."
 
-“Frioniel has reached level 37.”
+"Frioniel has reached level 37."
 
-“The MVP was 07XB785Y.”
+"The MVP was 07XB785Y."
 
-“The [Corpse Storage - 7] has been designated for the remains of [Flame Dragon Empress Drake (Lv. ????)].”
+"The [Corpse Storage - 7] has been designated for the remains of [Flame Dragon Empress Drake (Lv. ????)]."
 
-Almost everyone has used up their awakening skills… Only Lia-chan’s awakening skill remains, but I’ve never seen it, so I didn’t know what it would be like. I know she can use as much MP as she wants, but there might be some drawbacks. I also don’t know the details about the preparation time.
+Almost everyone has used up their awakening skills... Only Lia-chan's awakening skill remains, but I've never seen it, so I didn't know what it would be like. I know she can use as much MP as she wants, but there might be some drawbacks. I also don't know the details about the preparation time.
 
 Well, we managed to take it down! Okay, okay!!
 
-“Please collect all the treasure chests that have appeared.”
+"Please collect all the treasure chests that have appeared."
 
-“Huh!?”
+"Huh!?"
 
-“What? Oh!?”
+"What? Oh!?"
 
-“Whoa….”
+"Whoa...."
 
-The treasure chests have appeared, but this is…!
+The treasure chests have appeared, but this is...!
 
-“It’s a gem box with a black aura…!!?”
+"It's a gem box with a black aura...!!?"
 
-“It’s definitely ultimate. If it’s not, I might cry.”
+"It's definitely ultimate. If it's not, I might cry."
 
-“We can take all six of these home, right? They’re all better than gem boxes!”
+"We can take all six of these home, right? They're all better than gem boxes!"
 
-“Wow wow!! Wow? Kuu~n… (Meat!! Oh, but I don’t want to eat that one from earlier.)”
+"Wow wow!! Wow? Kuu~n... (Meat!! Oh, but I don't want to eat that one from earlier.)"
 
-“I can feel an incredibly powerful force…!”
+"I can feel an incredibly powerful force...!"
 
-“Σ(‘∀｀；)!?”
+"Σ('∀｀；)!?"
 
-“What an overwhelming aura…!”
+"What an overwhelming aura...!"
 
-A black, aura-imbued gem box…! What could possibly be inside? At this point, it would be fine to just gather up all five treasure chests! I want to see what’s inside that chest! I want to see the contents of the aura-imbued one!
+A black, aura-imbued gem box...! What could possibly be inside? At this point, it would be fine to just gather up all five treasure chests! I want to see what's inside that chest! I want to see the contents of the aura-imbued one!
 
-“I want to see it quickly.”
+"I want to see it quickly."
 
-“Me too!!”
+"Me too!!"
 
-“I want to see it as well! So let’s open all five together!?”
+"I want to see it as well! So let's open all five together!?"
 
-“Lia-chan, what about this one? Shouldn’t we let Oniichan open the one with the black aura!?”
+"Lia-chan, what about this one? Shouldn't we let Oniichan open the one with the black aura!?"
 
-“I agree. The contents might already be decided, but I want him to open it.”
+"I agree. The contents might already be decided, but I want him to open it."
 
-“I understand…! I want Frioniel to open it!!”
+"I understand...! I want Frioniel to open it!!"
 
-“((((；゜Д゜))))”
+"((((；゜Д゜))))"
 
-Let’s have Oniichan open the one with the black aura! The other five boxes will be opened simultaneously by me, Pers-chan, Rena-chan, Lia-chan, and Chiyo-chan!
+Let's have Oniichan open the one with the black aura! The other five boxes will be opened simultaneously by me, Pers-chan, Rena-chan, Lia-chan, and Chiyo-chan!
 
-“On three! Pers-chan, please!”
+"On three! Pers-chan, please!"
 
-“Okay!”
+"Okay!"
 
-“Sure!”
+"Sure!"
 
-“Yes!”
+"Yes!"
 
-“Alright, here we go! One, two, three!!”
+"Alright, here we go! One, two, three!!"
 
-“““““Pampakapan!!”””””
+"""""Pampakapan!!"""""
 
-With five people opening the boxes at the same time, let’s see the results—
+With five people opening the boxes at the same time, let's see the results—
 
-“You have obtained [? Helmet (Rainbow)] .”
+"You have obtained [? Helmet (Rainbow)] ."
 
-“You have obtained [? Hat (Rainbow)] .”
+"You have obtained [? Hat (Rainbow)] ."
 
-“You have obtained [? Armor (Rainbow)] .”
+"You have obtained [? Armor (Rainbow)] ."
 
-“You have obtained [? Clothes (Rainbow)] .”
+"You have obtained [? Clothes (Rainbow)] ."
 
-“You have obtained [? Garment (Rainbow)] .”
+"You have obtained [? Garment (Rainbow)] ."
 
-“You have obtained [? Garment (Rainbow)] .”
+"You have obtained [? Garment (Rainbow)] ."
 
-“You have obtained [? Shoes (Rainbow)] .”
+"You have obtained [? Shoes (Rainbow)] ."
 
-“You have obtained [? Shoes (Rainbow)] .”
+"You have obtained [? Shoes (Rainbow)] ."
 
-“You have obtained [? Full Armor (Rainbow)] .”
+"You have obtained [? Full Armor (Rainbow)] ."
 
-“You have obtained [? Book] .”
+"You have obtained [? Book] ."
 
-“You have obtained [? Book] .”
+"You have obtained [? Book] ."
 
-“You have obtained [? Book (Rainbow)] .”
+"You have obtained [? Book (Rainbow)] ."
 
 No weapons!! Almost all armor, and almost all rainbow! Amazing, as expected of the Flame Dragon Emperor; he really has a lot stored away!!
 
-“Oniichan.”
+"Oniichan."
 
-“((((；゜Д゜))))”
+"((((；゜Д゜))))"
 
-“Frioniel!”
+"Frioniel!"
 
-“( ( ( ( ；゜ Д゜ ) ) ) )”
+"( ( ( ( ；゜ Д゜ ) ) ) )"
 
-“Oniichan. I’m counting on you.”
+"Oniichan. I'm counting on you."
 
-“(　д)　゜　゜　”
+"( д) ゜ ゜ "
 
-Now it’s time for Oniichan to open this treasure chest with the black aura!!！！！
+Now it's time for Oniichan to open this treasure chest with the black aura!!!!!
 
-“ヾ(´∀｀)ノ”
+"ヾ(´∀｀)ノ"
 
-“Ah…?”
+"Ah...?"
 
-“Huh?”
+"Huh?"
 
-“Eh, ah, whoa…!”
+"Eh, ah, whoa...!"
 
-This is… Oniichan’s luck, his luck…!!!
+This is... Oniichan's luck, his luck...!!!
 
-“You have obtained [Avatar: Piyopiyo Cat Ears (Hair Color Reflective)] .”
+"You have obtained [Avatar: Piyopiyo Cat Ears (Hair Color Reflective)] ."
 
-“You have obtained [Avatar: Fluffy Cat Tail (Hair Color Reflective)] .”
+"You have obtained [Avatar: Fluffy Cat Tail (Hair Color Reflective)] ."
 
-In a way, his luck is off the charts… Oniichan!!??
+In a way, his luck is off the charts... Oniichan!!??
 
-“Σ(´∀｀；)”
+"Σ(´∀｀；)"
 
-“Is this… a huge win…?!”
+"Is this... a huge win...?!"
 
-“I can’t even imagine how many millions this could be worth.”
+"I can't even imagine how many millions this could be worth."
 
-“In this game, animal ear-type avatars don’t come out from the gacha, right?”
+"In this game, animal ear-type avatars don't come out from the gacha, right?"
 
-“That’s right, they don’t. And yet, here they are…”
+"That's right, they don't. And yet, here they are..."
 
-An item so incredibly rare that it could shake the very foundations of this world has just appeared…!!!!??
+An item so incredibly rare that it could shake the very foundations of this world has just appeared...!!!!??

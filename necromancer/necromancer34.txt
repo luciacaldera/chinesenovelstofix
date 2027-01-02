@@ -1,4 +1,4 @@
-Chapter 34: The Expressive Headless Knight. A Clear-cut Klutz
+Chapter 34: The Expressive Headless Knight, a Clear-cut Klutz
 
 ◆ Abandoned Church Road ◆
 
@@ -14,11 +14,11 @@ Chapter 34: The Expressive Headless Knight. A Clear-cut Klutz
 
 "Yes, and next time, I won't lose!"
 
-With Perseus and Rena-senpai joining us, and reconciling with Princess Chiyo, everything turned out well. I was worried about what would happen if Rena-senpai fired a magic cannon without hesitation. Since Princess Chiyo is back to level 1, her stats aren't that high. By the way, here's the status of Freonil and Princess Chiyo.
+With Perseus and Rena-senpai joining us, and reconciling with Princess Chiyo, everything turned out well. I was worried about what would happen if Rena-senpai fired a magic cannon without hesitation. Since Princess Chiyo is back to level 1, her stats aren't that high. By the way, here's the status of Frioniel and Princess Chiyo.
 
 ・Status
 
-[Name] Freonil
+[Name] Frioniel
 
 [Level] 1
 
@@ -48,9 +48,9 @@ With Perseus and Rena-senpai joining us, and reconciling with Princess Chiyo, ev
 
 [MND] 199
 
-【Skills】
+[Skills]
 
-【Chivalry】
+[Chivalry]
 
 Shield Bash
 
@@ -62,7 +62,7 @@ High Guard
 
 Energy Light [MP 20%]
 
-【Headless Knight】
+[Headless Knight]
 
 Armor Complete Restoration [NP 5]
 
@@ -70,11 +70,11 @@ Etherealization [NP 3]
 
 Demon Worship [Passive]
 
-【Equipment Skills (Axe)】
+[Equipment Skills (Axe)]
 
 Execution [Can be activated when enemy HP is below 10%] [Boss Nullification]
 
-【Equipment】
+[Equipment]
 
 Right Hand: Execution Battle Axe +12
 
@@ -84,7 +84,7 @@ Head: Not Applicable [Avatar: Bronze Full Plate Armor Blessed by Demons [Cannot 
 
 Body 1: Bronze Full Plate Armor Blessed by Demons [Cannot be removed]
 
-Body 2: Friornir's Soul [Undead Property]
+Body 2: Frioniel's Soul [Undead Property]
 
 Feet: Bronze Full Plate Armor Blessed by Demons [Cannot be removed]
 
@@ -98,39 +98,39 @@ Accessory [Other]: Not Applicable
 
 ・Status
 
-【Name】Princess Chiyo
+[Name] Princess Chiyo
 
-【Level】1
+[Level] 1
 
-【Attribute】Boss Attribute・Undead Attribute・Demon Type・Medium
+[Attribute] Boss Attribute・Undead Attribute・Demon Type・Medium
 
-【Gender】Female・Hidden Fox 【Demon Type】
+[Gender] Female・Hidden Fox [Demon Type]
 
-【Occupation】★★ Battle Priestess Princess ★★ Swordsman ★★ Hidden Fox
+[Occupation] ★★ Battle Priestess Princess ★★ Swordsman ★★ Hidden Fox
 
-【Karma Value】-700 (Crime of National Destruction)
+[Karma Value] -700 (Crime of National Destruction)
 
-【HP】9,999
+[HP] 9,999
 
-【MP】50
+[MP] 50
 
-【Seal】10
+[Seal]10
 
-【STR】35+200
+[STR] 35+200
 
-【AGI】35+200
+[AGI] 35+200
 
-【TEC】35+400
+[TEC] 35+400
 
-【VIT】35+200
+[VIT] 35+200
 
-【MAG】4
+[MAG] 4
 
-【MND】4
+[MND] 4
 
-【Skills】
+[Skills]
 
-【Unrivaled Swordsmanship】
+[Unrivaled Swordsmanship]
 
 Destroying Demon Slash [MP10%][Undead・Demon Effectiveness][Mental Attribute Effectiveness]
 
@@ -144,7 +144,7 @@ Wave of Killing Intent [MP5%][Cancel Area Attack]
 
 Unrivaled Swordsmanship [Passive: AGI+200, TEC+400]
 
-【Hidden Fox】
+[Hidden Fox]
 
 Fox Transformation [Activated by wearing the mask][All Stats x3][Continuous HP Reduction]
 
@@ -158,21 +158,21 @@ Fox Power [Passive: MP increases 50 times the level]
 
 Worshipper of Demons - Madness [Passive: Lower limit of Karma Value -200]
 
-【Battle Priestess Princess】
+[Battle Priestess Princess]
 
 Aqua Moon [Seal 1][Evasion・Teleportation]
 
-Self-Discipline [Seal 1][Healing・Abnormal Status]
+Self-Discipline [Seal 1][Healing・Status ailment]
 
 Clear Mirror, Still Water [Seal 1][Healing・MP50% Recovery]
 
 Heightened Battle Spirit [1 Seal recovery for every enemy defeated]
 
-【Equipment Skill (only when used as the main weapon)】
+[Equipment Skill (only when used as the main weapon)]
 
 Peerless Scarlet Shadow [HP50%][When attacking, crimson slashes fly out]
 
-【Equipment】
+[Equipment]
 
 Main: ★★Mad Cherry Dai-Nagon
 
@@ -186,13 +186,13 @@ Body 2: Sash
 
 Feet: Battle Priestess Sandals
 
-Accessory【Ring】: ★★Memento of the Mother Fox [Clear Mirror, Still Water][Water Moon]
+Accessory[Ring]: ★★Memento of the Mother Fox [Clear Mirror, Still Water][Water Moon]
 
-Accessory【Arm】: ★★Gauntlets of the Battle Demon [Self-Control][Heightened Battle Spirit]
+Accessory[Arm]: ★★Gauntlets of the Battle Demon [Self-Control][Heightened Battle Spirit]
 
-Accessory【Neck】: ★★Talisman of Good Health - Crane Origami [Abnormal Status Recovery Speed +1000%]
+Accessory[Neck]: ★★Talisman of Good Health - Crane Origami [Status ailment Recovery Speed +1000%]
 
-Accessory【Others】: ★★Black Fox Mask [Fox Transformation]
+Accessory[Others]: ★★Black Fox Mask [Fox Transformation]
 
 Why did Donta win against this monster?
 
@@ -200,7 +200,7 @@ Why and how did Donta win against this monster???
 
 Even Babylon-chan would be surprised to win against this, there's no way an ordinary person could win! And this person was level 125 just a moment ago?! And now level 1?! Seriously... A hidden fox, and when they wear that mask, they transform into a fox... Are they hiding all their fox power in that mask, even though they don't have tails or ears? But wait, are they destroying countries or something? They are, right?
 
-Huh? Freonil? It's obvious they would die, right? That's expected. But this person is also wearing armor blessed by Babylon-chan, so who are they really? It says they're a sinner but... What did they do to end up like this?
+Huh? Frioniel? It's obvious they would die, right? That's expected. But this person is also wearing armor blessed by Babylon-chan, so who are they really? It says they're a sinner but... What did they do to end up like this?
 
 "By the way, is there any point in wearing that helm properly?"
 
@@ -208,13 +208,13 @@ Huh? Freonil? It's obvious they would die, right? That's expected. But this pers
 
 "It seems not..."
 
-『＿|￣|　　　○』
+『＿|￣|   ○』
 
 "If you're not careful, it might come off..."
 
-Freonil always communicates with these kinds of emoticons. And annoyingly, he often chooses unexpectedly cute ones...! Even though he died while peeking...
+Frioniel always communicates with these kinds of emoticons. And annoyingly, he often chooses unexpectedly cute ones...! Even though he died while peeking...
 
-Freonil can't really be active without a head, so I thought I'd try to make use of the full-body armor and cover it up somehow. Even though the equipment effect doesn't apply, I managed to disguise it enough to pass as a full-plate knight. But apparently, the head might come off if you're not careful, so please stay vigilant and make sure it stays on tight.
+Frioniel can't really be active without a head, so I thought I'd try to make use of the full-body armor and cover it up somehow. Even though the equipment effect doesn't apply, I managed to disguise it enough to pass as a full-plate knight. But apparently, the head might come off if you're not careful, so please stay vigilant and make sure it stays on tight.
 
 "By the way, Princess Chiyo-san. What about your ears and tail?"
 
@@ -234,9 +234,9 @@ Freonil can't really be active without a head, so I thought I'd try to make use 
 
 It seems that Princess Chiyo-san also reveals black fox ears and a fox tail made of human souls if she lets her guard down. They're both quite unpredictable... If those things pop out, they'll surely attract attention in no time. She has a beautiful face with a slightly intimidating look, so that alone might catch attention... She's like a bundle of risks, huh...?!
 
-Oh, by the way, I've already given them both weapons. Freonil received the Execution Battle Axe +12 from Pers-chan as a "Celebration of First Defeat." Huh? Is that a good reason? Is that okay...?! Well, if that's the case, I'll gladly accept it... Go ahead and use it, Peeping Tom.
+Oh, by the way, I've already given them both weapons. Frioniel received the Execution Battle Axe +12 from Pers-chan as a "Celebration of First Defeat." Huh? Is that a good reason? Is that okay...?! Well, if that's the case, I'll gladly accept it... Go ahead and use it, Peeping Tom.
 
-As for Princess Chiyo-san, yes, I entrusted her with that cursed sword. She'll draw it if a formidable opponent appears who can't be defeated with that Mad Cherry Dai-Nagon. She'll use the Scarlet Shadow Head-Cutting Lady only when she draws it, as the curse effect only activates then. It seems like she doesn't solely rely on powerful weapons, which might be one of her strengths... By the way, it seems that the skill level of 【Swordsmanship Unmatched】 is higher than the knowledge of swords, and it seems to be a skill that can handle the cursed sword... Oh man, if she wields that, I have absolutely no confidence in winning...
+As for Princess Chiyo-san, yes, I entrusted her with that cursed sword. She'll draw it if a formidable opponent appears who can't be defeated with that Mad Cherry Dai-Nagon. She'll use the Scarlet Shadow Head-Cutting Lady only when she draws it, as the curse effect only activates then. It seems like she doesn't solely rely on powerful weapons, which might be one of her strengths... By the way, it seems that the skill level of [Swordsmanship Unmatched] is higher than the knowledge of swords, and it seems to be a skill that can handle the cursed sword... Oh man, if she wields that, I have absolutely no confidence in winning...
 
 But since it has Reflect Null, there won't be any effective hits this time, right? We'll have to just beat Princess Chiyo-san with pure strength that surpasses hers.
 
@@ -262,7 +262,7 @@ But since it has Reflect Null, there won't be any effective hits this time, righ
 
 『(´；ω；｀)』
 
-“Woof woof! (Don't feel down! Let's cheer up with some fluffiness!)”
+"Woof woof! (Don't feel down! Let's cheer up with some fluffiness!)"
 
 "It's not intentional, so it's really sad to keep treating them like that!"
 
@@ -270,7 +270,7 @@ But since it has Reflect Null, there won't be any effective hits this time, righ
 
 "............ (nervous)"
 
-So, Freonil's nickname has been decided as Onii-chan... Even though they don't have a head and don't speak, I feel like they're the most expressive one... What's going on!?
+So, Frioniel's nickname has been decided as Onii-chan... Even though they don't have a head and don't speak, I feel like they're the most expressive one... What's going on!?
 
 Anyway? Princess Chiyo-san... Why are you so nervous? You're really easy to read, too!!
 
@@ -288,19 +288,19 @@ Anyway? Princess Chiyo-san... Why are you so nervous? You're really easy to read
 
 "I prefer being called Ochiyo-san!! I don't have the courage to be called that..."
 
-“Woof!! (Big sister fox!)”
+"Woof!! (Big sister fox!)"
 
-Princess Chiyo-san is Ochiyo-san. Ochiyo feels like a word that might trigger some sort of magical mishap! It feels like something might activate with "Ochiyo*", doesn't it?! Oh, Freonil is wondering what to call them... They're coming over here, looking thoughtful... I wonder what they're planning?
+Princess Chiyo-san is Ochiyo-san. Ochiyo feels like a word that might trigger some sort of magical mishap! It feels like something might activate with "Ochiyo*", doesn't it?! Oh, Frioniel is wondering what to call them... They're coming over here, looking thoughtful... I wonder what they're planning?
 
-*Ochiyo sounds similar to ‘fall’ in Japanese.
+*Ochiyo sounds similar to 'fall' in Japanese.
 
 "What about Onii-chan? What are you going to do?"
 
 "Huh?! A ghost!!!"
 
-『Uwaaaahhh ▂▅▇█▓▒░(’ω’)░▒▓█▇▅▂ aaaaahhhhh』
+『Uwaaaahhh ▂▅▇█▓▒░(’ω')░▒▓█▇▅▂ aaaaahhhhh』
 
-"Princess Chiyo dealt 1,500 damage to Freonil."
+"Princess Chiyo dealt 1,500 damage to Frioniel."
 
 Onii-chan... Princess Chiyo-san got scared and kicked them so hard they flew away like crazy. She's really a power-type fox... Onii-chan flew out of the cave and all the way to the sea. Oh, their head came off.
 
@@ -314,7 +314,7 @@ Onii-chan... Princess Chiyo-san got scared and kicked them so hard they flew awa
 
 "Let's try to not kill them, okay..."
 
-“Kuuun... (Come on, cheer up with some fluffiness)”
+"Kuuun... (Come on, cheer up with some fluffiness)"
 
 『(´∀｀*)』
 
@@ -342,7 +342,7 @@ Onii-chan... Princess Chiyo-san got scared and kicked them so hard they flew awa
 
 "There was a town nearby...?"
 
-“Woof! (It was there!)”
+"Woof! (It was there!)"
 
 "Yeah, it was there."
 
@@ -362,7 +362,7 @@ What's up with this? Chiyo-san's incredible specs are all being ruined by the kl
 
 『Σ(´∀｀；)』
 
-“Woof woof!! (Those are delicious, right? I want to eat a lot! I get it!)”
+"Woof woof!! (Those are delicious, right? I want to eat a lot! I get it!)"
 
 "Yes! With this, I can finally move! I still want to eat more!"
 
@@ -388,7 +388,7 @@ With this person and Donta around, I wonder if they'll eat up all the food Baldy
 
 『ヮ(゜д゜)ォ!』
 
-Fly away, Freonil.
+Fly away, Frioniel.
 
 "Thank you, Lia-chan! We're counting on you!"
 
@@ -400,13 +400,13 @@ Fly away, Freonil.
 
 Alright, let's move to the original destination! First, let's climb up the cliff. Lia-chan, please send each of us up one by one...
 
-“Freonil has activated Etherealization”
+"Frioniel has activated Etherealization"
 
 "Wait, Chiyo-san! It's Onii-chan! Don't kill him, please!"
 
 『Σ(´∀｀；)』
 
-“Freonil has deactivated Etherealization”
+"Frioniel has deactivated Etherealization"
 
 Onii-chan, when he activates Etherealization, he becomes semi-transparent and can float around. That's convenient! Oh, I also have Levitation... It's lucky that we have fewer people to transport because Lia-chan looked heavy!
 
@@ -414,7 +414,7 @@ Onii-chan, when he activates Etherealization, he becomes semi-transparent and ca
 
 "Huh?"
 
-“Woof woof! (Competition!!)”
+"Woof woof! (Competition!!)"
 
 "Donta-dono, are we competing? Very well!"
 
@@ -448,7 +448,7 @@ Why are they all so lively just from climbing a cliff... Oh, since I can fly too
 
 "Eek?! Oh, right, I can fly!"
 
-Pers-chan is surprisingly light despite her appearance... I wonder if she’s eating properly. Is her body made of cotton or something? Oh, right, it's a fantasy world, so her physical abilities are probably enhanced... Even with an STR of 4, she’s probably stronger than me in the real world. The power of fantasy is astonishing...
+Pers-chan is surprisingly light despite her appearance... I wonder if she's eating properly. Is her body made of cotton or something? Oh, right, it's a fantasy world, so her physical abilities are probably enhanced... Even with an STR of 4, she's probably stronger than me in the real world. The power of fantasy is astonishing...
 
 "...You're cute."
 
@@ -460,7 +460,7 @@ Pers-chan is surprisingly light despite her appearance... I wonder if she’s ea
 
 "I-I'm sorry?! But, you know, it's just...!"
 
-"Pers-chan you’re cuter and I like you."
+"Pers-chan you're cuter and I like you."
 
 "I like you...?!"
 
@@ -482,9 +482,9 @@ Honestly, being looked after by Donta... Well, Onii-chan climbed without knowing
 
 Oh? As expected of the popular leveling dungeon, there are a lot of players passing by on the way to the abandoned church. Someone's coming from over there. But it's tough, isn't it? Both going and returning. Especially if you're not in a guild, the return journey seems like a hassle, with the trek back to Lorelei after giving it your all. But with Donta, the journey there is a breeze, and returning directly to the guild house is the best.
 
-"Freonil activated High Guard and received 1 damage from Milnida (Lv. 59)."
+"Frioniel activated High Guard and received 1 damage from Mirnida (Lv. 59)."
 
-Oh. Onii-chan is being attacked by a player. Excuse me, could you not attack him? Um, how did she think Onii-chan was a monster and that’s why she hit him? At first glance, he doesn't seem any different from regular players or NPCs, right? A knight in full plate armor?
+Oh. Onii-chan is being attacked by a player. Excuse me, could you not attack him? Um, how did she think Onii-chan was a monster and that's why she hit him? At first glance, he doesn't seem any different from regular players or NPCs, right? A knight in full plate armor?
 
 "Excuse me... Um, that's one of our party members..."
 
@@ -498,15 +498,15 @@ Huh? Are these guys PKers? Ah, PKers! Um, how many of them are there? Four?
 
 "Donta activated Powerful Howl!"
 
-“Milnida (Lv. 59) fainted”
+"Mirnida (Lv. 59) fainted"
 
-“Nox (Lv. 59) fainted”
+"Nox (Lv. 59) fainted"
 
-“Saria (Lv. 59) fainted”
+"Saria (Lv. 59) fainted"
 
-“Moimoi (Lv. 59) fainted”
+"Moimoi (Lv. 59) fainted"
 
-“Altra (Lv. 59) deactivated Invisibility. Fainted”
+"Altra (Lv. 59) deactivated Invisibility. Fainted"
 
 Oh, there was someone hiding. There were five of them. And they're pretty high level, huh? And their equipment seems pretty good too, doesn't it?
 
@@ -528,23 +528,23 @@ Before Donta could charge in, Chiyo went ahead~~~!!! Donta's just sitting there~
 
 "True Circular Slash!!!"
 
-“Princess Chiyome activated True Circular Slash”
+"Princess Chiyo activated True Circular Slash"
 
-“Critical hit! Milnida (Lv. 59) takes 21,250 damage and dies”
+"Critical hit! Mirnida (Lv. 59) takes 21,250 damage and dies"
 
-“Nox (Lv. 59) takes 12,411 damage. Recovers from fainting”
+"Nox (Lv. 59) takes 12,411 damage. Recovers from fainting"
 
-“Saria (Lv. 59) takes 14,477 damage and dies”
+"Saria (Lv. 59) takes 14,477 damage and dies"
 
-“Moimoi (Lv. 59) takes 15,221 damage and dies”
+"Moimoi (Lv. 59) takes 15,221 damage and dies"
 
-“Altra (Lv. 59) nullified damage with Shadow Step. Recovers from fainting”
+"Altra (Lv. 59) nullified damage with Shadow Step. Recovers from fainting"
 
-“Acquired [Platinum Sword +6]”
+"Acquired [Platinum Sword +6]"
 
-“Acquired [Robe of the Flame Thunder Mage +5]”
+"Acquired [Robe of the Flame Thunder Mage +5]"
 
-“Acquired [High Leather Boots +5]”
+"Acquired [High Leather Boots +5]"
 
 Wow! Three down in one blow. Oh well, now only the shield bearer and the thief-like person are left. I think Saria, Moimoi, and Altra were all mage types. These three are done for.
 
@@ -552,15 +552,15 @@ Wow! Three down in one blow. Oh well, now only the shield bearer and the thief-l
 
 "There's no escape now!"
 
-“Princess Chiyo activated [One Sword Severing Iron].”
+"Princess Chiyo activated [One Sword Severing Iron]."
 
-“Nox (Lv. 59) takes 33,471 damage. Headgear is damaged. Body armor is damaged. Body armor 2 is damaged”
+"Nox (Lv. 59) takes 33,471 damage. Headgear is damaged. Body armor is damaged. Body armor 2 is damaged"
 
-“Princess Chiyo activated [Demon Slayer Slash]”
+"Princess Chiyo activated [Demon Slayer Slash]"
 
-“Nox (Lv. 59) takes a total of 13,471 damage and dies”
+"Nox (Lv. 59) takes a total of 13,471 damage and dies"
 
-“Acquired [★ Wall Shield]”
+"Acquired [★ Wall Shield]"
 
 Wow, they were tough. Maybe they maxed out their VIT or something? Well, it doesn't matter against such stupidly high firepower. They died after only getting hit by [Destroying Demon Slash] twice, and they had about 60k HP, right? Impressive...
 
@@ -572,41 +572,41 @@ Wow, they were tough. Maybe they maxed out their VIT or something? Well, it does
 
 Oh, the remaining thief-like person went for Onii-chan. Chiyo seems to have sheathed her sword~~~! Is she in spectator mode~~~!? Is Onii-chan okay~~~!? Just in case, let's prepare Cursed Spear...
 
-“Altra (Lv. 59) activated [Assassin Slash]”
+"Altra (Lv. 59) activated [Assassin Slash]"
 
-“Freonil took a [Counter Strike] stance”
+"Frioniel took a [Counter Strike] stance"
 
-“Counter! Altra (Lv. 59) takes 2,991 damage and is in a [Fainted] state”
+"Counter! Altra (Lv. 59) takes 2,991 damage and is in a [Fainted] state"
 
 『(｀・ω・´)』
 
 Wow! A clean counter blow with the axe straight to the head! Go, Onii-chan! This is the kind of shakin' that's forgivable.
 
-“Freonil activated [Shield Bash], dealing 779 damage to Altra (Lv. 59). Recovers from [Fainted] state. Stunned”
+"Frioniel activated [Shield Bash], dealing 779 damage to Altra (Lv. 59). Recovers from [Fainted] state. Stunned"
 
-“Freonil activated [Charge], dealing 972 damage to Altra (Lv. 59). Recovers from stun”
+"Frioniel activated [Charge], dealing 972 damage to Altra (Lv. 59). Recovers from stun"
 
 "Damn it! Die!!!"
 
-“Altra (Lv. 59) activated [Tornado Slash]”
+"Altra (Lv. 59) activated [Tornado Slash]"
 
-“Freonil took a [Counter Strike] stance”
+"Frioniel took a [Counter Strike] stance"
 
-“Counter! Altra (Lv. 59) takes 2,693 damage and is in a [Fainted] state”
+"Counter! Altra (Lv. 59) takes 2,693 damage and is in a [Fainted] state"
 
 『(｀・ω・´)』
 
 Oh, this Altra person is hopeless in terms of compatibility. No matter what they do, they just get countered by Onii-chan, faint, get stunned, and get stuck in a loop of counters. But hey, this kind of shakin' is forgivable too.
 
-“Freonil activated [Shield Bash], dealing 579 damage to Altra (Lv. 59). Recovers from [Fainted] state. Stunned”
+"Frioniel activated [Shield Bash], dealing 579 damage to Altra (Lv. 59). Recovers from [Fainted] state. Stunned"
 
-“Freonil activated [Execution], causing Altra (Lv. 59) to instantly die. Penalty for failed numerical advantage PK, execution penalty activated! Multiple equipment items are lost!”
+"Frioniel activated [Execution], causing Altra (Lv. 59) to instantly die. Penalty for failed numerical advantage PK, execution penalty activated! Multiple equipment items are lost!"
 
-“Acquired [★ Assassin Dagger +7]”
+"Acquired [★ Assassin Dagger +7]"
 
-“Acquired [★ Chaos Dagger +7]”
+"Acquired [★ Chaos Dagger +7]"
 
-“Acquired [Assassin's Cloak +7]”
+"Acquired [Assassin's Cloak +7]"
 
 Wow! Dropped both weapons, super lucky! And they're both Legendary +7, that's like, three overkills! Yeah, I'm so happy, so happy!
 
@@ -618,7 +618,7 @@ Wow! Dropped both weapons, super lucky! And they're both Legendary +7, that's li
 
 "Rinne it is!"
 
-“Wan, Wan（That wasn't even worth coming out for!”
+"Wan, Wan (That wasn't even worth coming out for!"
 
 Hehehe... It feels great to hunt down those who engage in group PK along the way to popular spots! If they come back for revenge, we'll just defeat them again, and besides, there are penalties for losing in group PK, like penalties for numerical or level advantages. This time, it seems we didn't get the level advantage penalty because Donta joined, but if it had been just Chiyo-chan and Onii-chan, we might have lost two equipment items each due to the level advantage penalty, right? Haha... serves them right!
 

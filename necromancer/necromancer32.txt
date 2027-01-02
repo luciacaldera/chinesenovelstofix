@@ -72,7 +72,7 @@ Wow... What's with this feeling of superiority? Conquering it first and then spi
 
 "It must've been huge, right? How did you even deal damage to it?"
 
-"It's still the first attempt, so it's not certain yet–"
+"It's still the first attempt, so it's not certain yet—"
 
 From there on, I couldn't stop talking to Napping about the SS-Rampant Great Whale. Like how Pers-chan was hit by the opening Crimson Blaster but kept going strong, and how the Crimson Blasters kept coming.
 
@@ -210,21 +210,21 @@ Alrighty then!! What's this one's effect?! Slash, blunt, and pierce resistance a
 
 Ohhhhhh!!! Was it because the base was good? But anything above unique says 'does not transform,' so it can't be used for the Animate Fetish. Probably, the quality of this equipment, with 'advanced' or 'superior' written on it, is related?
 
-【★The Abyssal Golden Ring of Slaughter Rotation】(Superior Legendary Ring No Empty Slots【●】)
+[★The Abyssal Golden Ring of Slaughter Rotation](Superior Legendary Ring No Empty Slots[●])
 
-【Cursed】When self becomes afflicted with a status ailment, duration is extended by 5 seconds
+[Cursed]When self becomes afflicted with a status ailment, duration is extended by 5 seconds
 
 Upon successful status ailment infliction, duration is extended by 5 seconds
 
-【Slaughter Taily Whales Card】Skill【Screw Attack】usable. All damage reduced by 5%
+[Slaughter Taily Whales Card]Skill[Screw Attack]usable. All damage reduced by 5%
 
-–Do not be ensnared by gold. Sink to the depths of desire.
+—Do not be ensnared by gold. Sink to the depths of desire.
 
 Cannot be reinforced・Weight 0.01kg
 
 Three made in total... what about the ☆4 Master Orca? There's nothing else left, right, since I just gave them out... Oh, there is one thing... the Raw Crab Blade...
 
-Even the previous ☆2 Yabai Car transformed quite a few times. If it's a ☆4, does that mean it'll transform an incredible number of times? There's no other spare weapons... and technically, it requires the specialized skill【Sword Mastery】to use. How did Rage-san get it? Ah! It's not that it can't be equipped, it just won't fully demonstrate its true value.
+Even the previous ☆2 Yabai Car transformed quite a few times. If it's a ☆4, does that mean it'll transform an incredible number of times? There's no other spare weapons... and technically, it requires the specialized skill[Sword Mastery]to use. How did Rage-san get it? Ah! It's not that it can't be equipped, it just won't fully demonstrate its true value.
 
 "Donta~. Do you think we should keep this?"
 
@@ -262,17 +262,17 @@ Let's believe in Donta-sensei's words and just go for it! The Raw Crab Blade! We
 
 6... percent...? Wha...?
 
-【★★The Beheading Scarlet Shadow Lady】(Top-grade Mystic Phantom Blade No Empty Slots【●●】)
+[★★The Beheading Scarlet Shadow Lady](Top-grade Mystic Phantom Blade No Empty Slots[●●])
 
-【Cursed】Once unsheathed, it won't return to its scabbard until it tastes blood
+[Cursed]Once unsheathed, it won't return to its scabbard until it tastes blood
 
-【Cursed】Cannot be equipped if Karma value is -500 or lower
+[Cursed]Cannot be equipped if Karma value is -500 or lower
 
-【Cursed】50% reduction in experience gained
+[Cursed]50% reduction in experience gained
 
-【Cursed】Skill【Mystic Phantom Blade Mastery】is mandatory for equipping
+[Cursed]Skill[Mystic Phantom Blade Mastery]is mandatory for equipping
 
-Skill【Unrivaled Scarlet Shadow】usable
+Skill[Unrivaled Scarlet Shadow]usable
 
 Absolutely indestructible
 
@@ -280,9 +280,9 @@ Does not incur size penalties
 
 Cannot be reflected
 
-【True Slaughterer Card】Slash attribute attack +100%・Thrust attribute attack +100%
+[True Slaughterer Card]Slash attribute attack +100%・Thrust attribute attack +100%
 
-【True Annihilator Card】Complete ignore of Slash resistance・Complete ignore of Thrust resistance
+[True Annihilator Card]Complete ignore of Slash resistance・Complete ignore of Thrust resistance
 
 "I want to slash... I want to see blood right now... by Scarlet Shadow Lady"
 
