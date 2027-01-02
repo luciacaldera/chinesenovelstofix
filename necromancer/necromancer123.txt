@@ -1,0 +1,311 @@
+Chapter 123: Tenkaichi Tournament Rulebook & Demon God Soldier Library
+
+◆ Rulebook ◆
+
+The Tenkaichi Tournament! A grand event held once a year in the Martial Kingdom of Gatlanta. I've only ever heard stories about it myself. There are also three events a year called the "Martial Festival," which grant a representative slot exempt from the Tenkaichi Tournament qualifiers, but of course the Tenkaichi Tournament is the one that really gets everyone excited! Now then, let's go over the rules!
+
+[Basic Rules: Team]
+
+・If the HP of every member of a party falls below 0 and no one recovers, the party that survives is the winner.
+
+・A player whose HP reaches 0 is incapacitated, but can be revived if they receive the effect of a resurrection item, a resurrection skill, or the like.
+
+・The state in which you endure at a fixed HP for a few seconds when your HP reaches 0 (commonly known as Clench) will not activate.
+
+・No matter what method is used, the maximum number of revivals is 1, and revival is at most up to 50% HP.
+
+・The damage cut rate from worn equipment is capped at 60%.
+
+・Damage cut increases from skill use or the special effects of equipment are exempt from this limit and have no cap.
+
+・Percentage-based defense-ignoring effects may be mitigated by resistance-type effects.
+
+・Only the representative may forfeit.
+
+[Level]
+
+・All participants are forcibly unified to Level 100.
+
+・Stats at Level 100 are automatically allocated according to your stat allocation tendencies.
+
+・This allocation will not prevent you from allocating stats in the future.
+
+[Equipment]
+
+・There is no banned equipment.
+
+・Weapons and armor cannot be swapped during a match.
+
+・Swapping via skills is exempt from this, but some restrictions apply.
+
+・Equipment you let go of during a match will be returned to your inventory after the match.
+
+・No item acquisition from kill bonuses will occur.
+
+[Damage]
+
+・As with PK, the amount of damage dealt between players, or between a player and an NPC, is reduced to 10%.
+
+・Damage caused by status ailments up to Rank 2 is also reduced to 10%-30%.
+
+・For Rank 3 status ailments, it is reduced to 50-80%.
+
+・Rank 4 status ailments take effect as they do in battles against monsters.
+
+[Items]
+
+・The item inventory cannot be opened during a match.
+
+・Skill-acquisition items and the like that you have brought in cannot be used during a match.
+
+・When bringing in items, you may bring up to 2 by holding the items you want to bring in both hands before the match.
+
+・The items that can be brought in are limited to 2 per representative, and the recovery amount of healing potions is capped at 30% of max HP.
+
+・As an exception, if you have a Magic Bag or similar equipped, you may store and bring in up to 1 additional item per Magic Bag.
+
+・Items with the [Rare attribute] or [Legendary attribute or higher] cannot be brought in by any means.
+
+[Summoning, etc.]
+
+・Taking items you have brought into the Colosseum out of Interdimensional Storage is not a problem.
+
+・Calling items or NPCs that were left outside the Colosseum is impossible.
+
+・Corpse Storage is an item that cannot be brought in or called.
+
+・For Interdimensional Storage equipment set in the reserve slots, if you take it out and then put it back in by swapping, a 30-second cooldown applies until it can be taken out again.
+
+・Representative Rinne's servants have the following equipment that falls under this: (Pico Hammer: reserve weapon · if swapped via Interdimensional Storage, a 30-second cooldown) (Dracon Shield: reserve shield · if thrown from Interdimensional Storage, a 30-second cooldown after it is automatically retrieved) (This section is information that has not been disclosed to anyone but you)
+
+・If you own a Weapon Master-type skill, such as quick weapon switching, this cooldown is greatly shortened.
+
+[Skills]
+
+・Damage correction also applies to skills that deal fixed damage, reducing the damage to a minimum of 10%.
+
+・The use of revival and resurrection skills is limited to once.
+
+・Skills that summon players or NPCs cannot be used.
+
+・Awakening skills cannot be used.
+
+[Negative Status Ailments]
+
+・Burn - Severe Burn - Ignited - Ablaze
+
+・Freeze - Super Freeze - Spatial Freeze - Halt
+
+・Bleeding - Severe Bleeding - Fatal Bleeding - Death by Blood Loss
+
+・Poison - Deadly Poison - Super Poison - Lethal Poison
+
+・Stun - Faint - Faint - Unconscious
+
+・Numbness - Paralysis - Paralysis - Immobilized
+
+・Confusion - Confusion - Delirium - Terror
+
+・Fright - Fright - Panic - Insanity
+
+・Anger - Wrath / Enraged - Furious - Livid
+
+・Gradual Petrification - Gradual Petrification - Rapid Petrification - Petrified
+
+・Temptation - Charm - Charm - Bewitchment
+
+・Even if they are of different ranks, status ailments with the same name may rank up and become more severe as they progress.
+
+[Special Status Ailments]
+
+・Curse [Rank 4]
+
+・Instant Death [Rank 2]
+
+・Super Instant Death [Rank 3]
+
+・Vanish [Rank 4]
+
+・Mental Shock [Rank 3]
+
+・Mental Collapse [Rank 4]
+
+・Acid-Poison Contamination [Rank 4]
+
+・Others will be added as they are confirmed or inquired about during the tournament.
+
+[Recovery Effects]
+
+・All recovery effects are limited to 30% of max HP.
+
+・In addition, the cooldown of all recovery skills is greatly increased. Please check the cooldowns of your own recovery skills in advance.
+
+[Representatives]
+
+・Representative players will be awarded a participation prize and perks.
+
+・In addition, if the faction leader judges that a representative player cannot advance to the main event, a representative re-draw match will be held.
+
+・If you forfeit or refuse this re-draw match, your representative status will be revoked, and the faction leader will nominate the player most suitable to be representative at that time and reassign the slot.
+
+・There are 2 groups of representative players per faction in the Team Division.
+
+・In total there are 6 groups, from the Unaffiliated representatives, the Meltis representatives, and the Babylon representatives.
+
+[Main Event]
+
+・Participants who win through to the main event will be assigned to Block A or Block B according to their results.
+
+・Each block has 8 groups, for a total of 16 groups advancing to the main event.
+
+・If a player unavoidably reports to the administration in advance that they will forfeit the main event, the reserve members of each faction will take their place.
+
+・If a player is confirmed to have maliciously forfeited the main event without notice, that player will be banned from participating in future Tenkaichi Tournament events.
+
+・Across all divisions combined, the faction with the most winning factions will be granted [Faction Morale Boost], and benefits such as chest rank-ups and slight increases to gold coin pouches in each faction's controlled areas will continue for 2 months.
+
+[Official Betting]
+
+・A toto-calcio betting pool predicting 1st, 2nd and 3rd place in the main event will be held.
+
+・Rewards are split equally among the winners; if there are no winners, the amount will be added to the next "Martial Festival."
+
+[Other]
+
+・Please understand in advance that the main event matches of participants who win through the qualifiers and the main event will be broadcast live on the official channel.
+
+・If collusion or match-fixing is confirmed, the administration will investigate the player's action logs and, at worst, may impose a suspension of use.
+
+—That's all.
+
+These seem to be the rules for this tournament! The restrictions on items and on recovery are especially strict! I can revive using my familiar, too, but it doesn't heal much, so if you're counting on it, I might let you down! Dondon and Chiyo-chan can't Clench, so please remember very, very well that brute-forcing it is impossible!
+
+◆ A Little Demon God Soldier Introduction Corner - Demon God Soldier Library ◆
+
+[Leon the Lion]
+
+Combat is everything. A battle maniac who only feels alive when he has killed an enemy. A legendary former mercenary who has crossed countless battlefields. He once faced Frioniel on a battlefield and was utterly defeated; he begged Frioniel to finish him off, but Frioniel refused, saying, "Killing and defeating aren't everything. There's a world Leon hasn't seen yet. This is only the entrance. Aren't you thinking you've seen the whole world just because you're standing at the entrance?" Those words struck his heart, and he joined the order.
+
+His style is a standard Swordsman's, with a medium shield and a one-handed sword, but his chain attacks are fast, strong, and beautiful.
+
+Over 180 cm tall, with ice-blue hair and eyes, a handsome face. A guy with a handsome, melancholy mask, but he isn't good with women, and gets mocked with things like "Unrivaled on the battlefield, but a rookie in bed." Sometimes. Incidentally, most of those who mocked him have met with terrible fates.
+
+[Gustav the Bull]
+
+A former ruffian. When Frioniel was ordered to wipe out a certain bandit group, Gustav was the man said to be that group's leader. In truth, though, Gustav and his men were guards-for-hire for a troubled town under the cover of a bandit name, trusted and adored by the townspeople. Seeing this, Frioniel invited him: "With such a clumsy way of living, you'll be wiped out someday. Why don't you become a knight so you can properly protect the town?" Gustav refused. After a fistfight, Frioniel won, a strange sort of trust grew between them during the brawl, and in the end he joined the order.
+
+He was the biggest eater in the order, but after Kamui showed up, he became the second biggest.
+
+[Cougar the Crab]
+
+Superhuman Cougar. Give him a weapon and he crushes the hilt; give him a shield and he crushes the grip. A giant who destroys everything he touches, Cougar grew up suffering from his natural physical abilities.
+
+Even so, Cougar somehow managed to join a knight order, but hardship continued after that, too. Cougar broke training equipment, dormitory beds, tableware, armor, absolutely everything. Unable to handle the Destroyer King Cougar, the order cast him out. Thrown out of the order, Cougar wandered in despair, drowned himself in drink—and before he knew it, he was chained up in an unfamiliar basement!
+
+"Goood morning, guinea pig-kun~♡"
+
+A woman with garish pink hair peered at Cougar, who was restrained on a table, with a grin. But this was the superhuman Destroyer King Cougar. Cougar had thought he could break this much, but to his surprise, no strength would come. For the first time in his life, he had met something he wanted to break and could not break.
+
+"Wow, amaaazing~♡ You actually put a crack in this adamantite shackle? What kind of monstrous strength do you have, you're so amazing~♡"
+
+"Oh, you're awake. You got kicked out of the Second Order, right? The commander of the First Order asked me to. He said he was worried about you, so I tailed you, and wow, did you drink and drink. And you even slept in a heavy snowstorm. Were you trying to die? Well, whatever, you've got nowhere to go anyway, right? Hang around here for a while."
+
+Told this by a man he had never met, Cougar was dumbfounded and couldn't answer. While he was sitting there in a daze, the pink-haired woman had somehow removed the restraints, but strangely he didn't feel like leaving. It was because he couldn't stop thinking about the shackles he had been unable to break earlier. And so Cougar, together with this pink-haired woman, [Sally the Scorpion], repeated "human experiments" to bring his superhuman physical abilities fully under control, and some days conducted experiments on breaking ultra-hard armor born from the experiments of another member—and in time, he had become able to fully control the ability that had tormented him for so many years. After that, Cougar grew into a man trusted to serve as this order's vice commander, and he was active on countless battlefields alongside Commander Frioniel.
+
+[Sally the Scorpion]
+
+Sally's curiosity had been unstoppable since childhood. If something piqued her interest she looked into it. She pursued it to the end. That was true even of the poison that killed her own parents. Which poison had killed them, which ingredient of that poison had worked, why it worked—Sally's curiosity would not stop. Could not be stopped. And so Sally created every forbidden drug, sometimes producing illegal explosives as by-products, and also studied thoroughly the acids that serve as drug ingredients. She conducted experiments on rats and guinea pigs hundreds of times, and gladly used on herself any drug that was safe enough to use on herself.
+
+—One day, drugs stopped working on her. She could no longer experiment on her own body. The moment that happened, Sally began to want fresh test subjects.
+
+Sally tracked down the culprits who had killed her parents and made every one of them a test subject. Sally's body had been remade into a superhuman one by drugs that were by-products of the poisons she had made herself. Therefore, there was no assassin who could escape Sally's clutches. She called the assassins who walk in the dark and kill for a living, and bandits who bring only harm to people, "rats," and Sally had become a murderer who hunted rats night after night.
+
+"You say even the royal family's own assassin organization was no match? You're amazing, aren't you~. How about it? Want to join us?"
+
+The end of Sally's rat hunting came suddenly. The rats she had killed the night before turned out to have been the assassin organization directly under the royal family. The reigning king, Luteola the Tenth, flew into a rage over the destruction of that assassin organization, and the strongest man was sent out to deal with it. And what came out of that man's mouth was "Want to join us?" At first Sally was wary, wondering whether it was a trap, whether he was an idiot, or whether he was someone terrifyingly strong, but she was utterly outmatched by Frioniel and lost. For some reason no poison worked on him either, and Sally gave up on everything.
+
+"See, our king's angry because there's someone he wanted gone who can't be gotten rid of, right? There's a retainer doing terribly bad things—he's definitely embezzling the country's money, but no evidence turns up and we can't just leave him unchecked, can we? So? How about it?"
+
+"How about it, you mean... you want Sally-chan to get rid of him~?"
+
+"Exactly! Good, you catch on fast. Sally-chan is such a good girl~"
+
+"............"
+
+After that, the duty given to Sally was "garbage disposal." The mission was left entirely to Sally alone, and at first Sally thought, "Maybe I'll just run away like this"...... but it seemed that this Frioniel guy, who was clearly dangerous, would chase her to the ends of the world, so she decided to obey quietly. After that she worked diligently under Frioniel, and although there were many times when her curiosity got the better of her, she lived freely and happily alongside the members of the order until her final day.
+
+[Susie the Archer]
+
+There was a recruit who had lost her words. The recruit Frioniel took in was the archer sole survivor of a unit that had failed to subdue a large monster. With hollow eyes like a doll's, trembling like a frightened kitten, tormented by nightmares at night, and ending up trying to kill herself the moment anyone looked away. Unable to look after her any longer, Susie was about to be sent home from the order's recuperation facility. But Susie's hometown had already been destroyed by the large monster that had taken Susie's words from her. And even knowing that, they were trying to cast Susie out to her hometown. Frioniel could not leave this poor recruit to die, and so he took her in, so to speak.
+
+"—and so, you know? An adventurer who'd come into that tavern says: I've fought a dragon before! A dragon, a dragon! And when I listened closely, this guy thought the Big Lizards that show up in the southeast forest were dragons! Man, it was so funny, so funny!"
+
+"............"
+
+And so Frioniel kept chattering endlessly to Susie like this. Frioniel was a chatterbox, and day after day he went on talking to Susie as if he had an endless supply of stories.
+
+"—and so, you know? The adventurer who'd come into the tavern—"
+
+"............Duplicate."
+
+"............Huh!?"
+
+"Story, duplicate............ Another, please."
+
+"Y-y-y-y-you, you, you spoke.........!?"
+
+That day was recognized within the order as a holiday: "The Day Chatterbox Frioniel's Chatter Was Useful for Once." After that Susie gradually opened her heart, and although she still can only speak in broken phrases, she joined the order as a member, and every day she listens to the conversations of its members.
+
+[Kamui the Scales]
+
+Kamui is a cursed child, a mother-killer. The moment Kamui was born, her mother passed all her power on to Kamui, and Kamui's mother died. And the color of the hair of the newborn Kamui was—silver.
+
+According to the village's tradition, silver hair brings calamity. And since she was a mother-killer to boot, she might have been disposed of then and there—or so it seemed, but Kamui's innate yokai power was extremely strong, and until the day she turned fourteen......she was raised like livestock, to be offered as a sacrifice to a terrible magical boar called the mountain god.
+
+And then came her fourteenth birthday. Kamui, about to be offered, resigned herself to death and headed for the mountain trembling with fear......but there she was attacked and captured by slavers. After that, Kamui was to be sold as merchandise, as a "skinny silver fox yokai."
+
+But Kamui was never sold. These slavers were wiped out by the knight order led by Frioniel, and Kamui was rescued with every part of her unharmed.
+
+"You've lived a terrible life until now. For the rest of your life, I hope you'll live happily."
+
+"Happiness, at this point......I'll probably be the same from now on, anyway......"
+
+"Hmmm—well, how should I put it, oh, I know. It's like a scale. The pan of unhappiness has gotten so full for you that I don't think it can hold any more. The weights of unhappiness, I mean? To balance against the weights of unhappiness, you need to put weights of happiness on the opposite side. Right? For now, stay at our place. If you eat until you're full, you'd feel happy for the time being, wouldn't you?"
+
+—That day, Kamui felt for the first time what it was to be happy. She was washed clean, ate until she was full, wore a beautiful kimono, and slept in a warm futon.........She felt a happiness beyond anything of this world.
+
+"—Huh? That's just the ordinary stuff, so let's put some much more amazing happy experiences on there. Well then~......we've got lots of smart people, so—studying for grasping happiness! Hey, Sally! Teach this girl lots of things, starting with how to count money~"
+
+"Okaaay~......ufufu, big sis will teach you all kinds of things~"
+
+"......!"
+
+From then on, Kamui continued to place all kinds of happiness on the scale. So that the pan of unhappiness would rise, come into balance, and on her final day, the happiness side would be the heavier.
+
+"Is Sally-chan's cooking tasty~?♡"
+
+"............Seconds!!!"
+
+It seems that other things besides the pan of happiness are getting heavier, too, but that, too, is.........a form of happiness. Probably?
+
+[Kayoko the Maiden]
+
+Kayoko. A mysterious beauty shrouded in mystery, so much so that it isn't even known whether that is her real name or an alias. She wields every kind of magic there is, and her store of knowledge is bottomless. She was a fellow recruit from the time Frioniel joined as a new soldier, and her looks haven't changed at all since then.
+
+"Where are you from, Kayoko?"
+
+"It's a secret."
+
+"Where and from whom did you learn magic, Kayoko?"
+
+"It's a secret."
+
+"Don't you have a lot of secrets, Kayoko~??? Tell us at least one thing~"
+
+"It's a secret. Ufufu......"
+
+"A maiden's secret, huh~~~"
+
+"Yes, a maiden's secret."
+
+Even now Kayoko still calls herself Kayoko, never tells anyone about herself, and teaches only the knowledge that is out there in the world. Everything is a secret. A maiden's secret.
