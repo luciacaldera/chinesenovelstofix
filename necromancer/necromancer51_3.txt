@@ -1,0 +1,147 @@
+[Status]
+
+[Name] Frioniel
+
+[Level] 18
+
+[Attributes] Boss Attribute, Undead Attribute, Intangible Type, Medium-sized
+
+[Gender] Male
+
+[Occupation] Headless Knight
+
+[Karma Value] -250 (Sinner)
+
+[HP] 30,000
+
+[SP] 5,400
+
+[NP] 5
+
+[STR] 140
+
+[AGI] 58
+
+[TEC] 64
+
+[VIT] 421
+
+[MAG] 4
+
+[MND] 214
+
+[Skills]
+
+[Chivalry]
+
+・Shield Bash
+
+・Charge
+
+・Counter Strike
+
+・High Guard
+
+・Energy Light [SP 20%]
+
+[Headless Knight]
+
+Armor Complete Repair [NP 5]
+
+Etherealization [NP 3]
+
+Demon Worship - Heavy [Passive: Karma Value -200]
+
+[Equipment Skill (Axe)]
+
+Execution [Activatable when enemy HP is 10% or below] [Boss Immunity]
+
+Shield Boomerang [Long-range, Blunt]
+
+[Equipment]
+
+Right Hand: Execution War Axe +12
+
+Left Hand: ★ Ho-Tate [Avatar: Heavy Knight's Large Shield, Bronze Color]
+
+Head: Not Applicable [Avatar: Bronze Full Plate Armor Blessed by a Demon [Cannot be Removed]]
+
+Body 1: Bronze Full Plate Armor Blessed by a Demon [Cannot be Removed]
+
+Body 2: Freonir's Soul [Undead Attribute]
+
+Legs: Bronze Full Plate Armor Blessed by a Demon [Cannot be Removed]
+
+Accessory [Ring]: Not Applicable
+
+Accessory [Arm]: Not Applicable
+
+Accessory [Neck]: Not Applicable
+
+Accessory [Other]: Not Applicable
+
+I didn't even have the energy to insert illustrations.
+
+┗ Sorry, Oniichan…
+
+・Execution is a weapon skill, allowing execution of opponents with HP at 10% or lower.
+
+・Items confiscated from the player side and items confiscated by the church side occur
+
+・Shield Bash has a stunning effect
+
+・Charge also has a stunning effect, with a moderate chance
+
+・Counter Strike causes a higher-level stun effect. It almost always occurs
+
+・High Guard has a 50% damage reduction rate, and damage below a certain threshold is reduced to zero, making it a quite powerful skill
+
+┗ And there's no cooldown
+
+・Energy Light can restore 25% of the user's HP
+
+┗ That's 7,500 HP restored now!
+
+・By the way, Oniichan's resource is SP, not MP. It consumes Soul Points
+
+┣ When it reaches 0, it completely disappears, so be careful
+
+┗ Energy Light has a long cooldown, so even if it's used five times, it should restore about 5% with SP automatic recovery
+
+・It's tough that you can't change anything other than weapons and shields
+
+・Especially since all accessories are destroyed, so if it's not physical damage, they're easily taken out
+
+┗ Although you can theoretically pass through with Etherealization, it's really tough that the damage supposed to be taken by the tank ends up going to the back
+
+That's a brief introduction, but I've introduced the characters who joined in the second part. As for Donta, Aurelia, Perseus, and Rena, I'll omit their stats because they're almost unchanged.
+
+Originally, I planned to have Eris and Rage play active roles in the second part, but due to the sudden increase in characters, it became too heavy, so I decided to split it up. Eris might be more active in the desert chapter in the future. As for Rage, well, it's tough that our activity times don't match...
+
+Well then, to avoid excessive spoilers, this introduction has been brief, but please look forward to the third part!
+
+・Amane Rindo (Rinne): Height: 168 cm. Bust: 102, Waist: 62, Hips: 89. [Real / Virtual] Dark blue hair, [Real] deep yellow eyes, [Virtual] red eyes
+
+・Mayumi Nanase (Perseus): Height: 169 cm, Bust: 94, Waist: 59, Hips: 90. [Real / Virtual] Blonde hair, emerald eyes
+
+・Donta: Big (about 3 meters tall). Fluffy. Cute dog! A wolf...? You're kidding, trying to deceive me.
+
+・Aurelia Stellavelce: Height: 135 cm, Bust: 67, Waist: 48, Hips: 61, Physical age: 9 years old. Pale blonde hair, red eyes, snowy white skin that's soft and smooth. Soft and smooth.
+
+・Princess Chiyo (Chiyo-chan): Height: 172 cm, Bust: 90, Waist: 61, Hips: 93, with very nice thighs.Long black hair, crimson eyes with a three-pointed glare. Plus, she has droopy eyes and a slanted gaze, so even when she's in a good mood, she looks like she's glaring. She has very nice thighs.
+
+・Captain Tornado: Height: 177 cm, Bust: 108, Waist: 66, Hips: 90, red hair and blue eyes. Huge... A heavy drinker.
+
+・Lorelei: Height: 161 cm, Bust: 103, Waist: 62, Hips: 99.9, Light peach hair with purple eyes. Huge... Unfortunate and unlucky, with a bit of a drinking problem, she makes bad jokes and laughs at herself.
+
+・Rena-senpai: Height: 142 cm, Bust: 72, Waist: 51, Hips: 66, Silver hair, red eyes. Legal loli!
+
+・Baldy: Big (around 190 cm), muscular, with a slightly tanned skin that gleams, a chef with sunglasses
+
+・LovesNapping (Napping)Height: 157 cm, Bust: 77, Waist: 55, Hips: 80, Brown hair with golden eyes. Not exactly flat!
+
+・Eris: Height: 153 cm, Bust: 65, Waist: 54, Hips: 81, Silver hair with golden eyes. Her tan skin is dazzling! Eris-chan is flatter!
+
+・Rage: Huh? You're 178 cm tall? You're huge. Lucky.
+
+・Demon God Babylon: Height: Varies depending on the observer, appears as a gothic lolita beauty to Rinne

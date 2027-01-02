@@ -1,0 +1,213 @@
+・Status
+
+【Name】Captain Tornado
+
+【Level】5
+
+【Attributes】Boss Attribute, Water Attribute, Demon Type, Medium-sized
+
+【Gender】Female
+
+【Occupation】★Pirate King ★Brawler
+
+【Karma Value】-800 (Legendary Pirate King)
+
+【HP】44,570
+
+【MP】0
+
+【VP】5
+
+【STR】55+400
+
+【AGI】55+200
+
+【TEC】4
+
+【VIT】55+440
+
+【MAG】0
+
+【MND】4
+
+【Skills】
+
+【Pirate King】
+
+★Tornado Special 【VP1】【Acceleration per attack】【Armor Destruction】
+
+Great Severing 【VP1】【Instant Death】
+
+Boomerang Axe 【VP1】
+
+Command of Attack 【VP1】【1.5x Increase in Attack Power】
+
+Plunder! 【Upon attacking, restore VP 1 time every time enemy HP drops below 50%】
+
+My Treasure Trove! 【A different dimension space where various items can be stored】
+
+Heavy Drinker 【Passive: VIT+100】
+
+Pirate King 【Passive: Karma lower limit -100】
+
+・Like a storm! [Passive: Wind attribute absorption・Enhancement upon absorption]
+
+【Brawler】
+
+・Guillotine Chop [Instant death]
+
+・Buster Knuckle [Armor destruction]
+
+・Air Slasher Kick [Long-range・Slashing]
+
+・Unmatched Strength [Passive: STR+400]
+
+・Robust Body [Passive: VIT+300]
+
+・No room for negotiation! [Passive: AGI+200]
+
+・Devotion to the Demon God・Madness [Passive: Karma lower limit -200]
+
+【Equipment Effects (★Bacterium Axe)】
+
+・Dark attribute attack
+
+【Equipment】
+
+Right hand: ★Bacterium Axe +4
+
+Left hand: ★Gigantic Axe +7
+
+Head: ★Pirate Captain's Hat
+
+Body 1: ★Pirate Captain's Battle Dress
+
+Body 2: ★★Special Guy of Tornado・Black
+
+Feet: ★Pirate Captain's Boots
+
+・Accessory [Finger]: Luxurious diamond ring [VIT+10]
+
+・Accessory [Arm]: Luxurious gold bracelet [VIT+10]
+
+・Accessory [Neck]: Luxurious platinum necklace [VIT+10]
+
+・Accessory [Other]: Luxurious blood diamond earrings [VIT+10]
+
+・Possesses unmatched strength, allowing for single-handed use of two-handed weapons
+
+・Capable of throwing weapons as an attack
+
+┗Thrown axes return with the skill "My Treasure Trove!"
+
+・Items deemed treasures by Tornado can be stored in the inventory of the above skill
+
+・Huge
+
+・Attack skills mostly consume VP for attacks
+
+┗VP recovers once every 30 seconds. Quite fast...!?
+
+・When deemed unnecessary to use VP, will resort to bare-handed punches
+
+┗All skills are incredibly high-performance, especially the instant death effect of Guillotine Chop
+
+・Equipment surprisingly has modest performance
+
+【Status】
+
+【Name】Lorelei
+
+【Level】1
+
+【Attributes】Boss・Dark・Demon・Medium-sized
+
+【Gender】Female
+
+【Occupation】★★★Siren
+
+【Karma Value】-900 (Witch of Ruination)
+
+【HP】5,500
+
+【MP】119,000
+
+【STR】30
+
+【AGI】447
+
+【TEC】494
+
+【VIT】321+15
+
+【MAG】667+400
+
+【MND】4
+
+【Skills】
+
+【Siren】
+
+・Nocturne【MP15,000】【Instant death to enemy angels・High damage】
+
+・Requiem【MP15,000】【Instant death to enemy undead・High damage】
+
+・Rhapsody of Madness【MP15,000】【Mental shock to all enemy races】
+
+・Destruction of Lament【MP30,000】【Huge damage to frontal area】
+
+・Resonating Echo【Passive: Effects persist even after ceasing singing】
+
+・Resonance【Passive: Effects triggered multiple times by singing】
+
+・Yokai【Passive: MAG+400】
+
+・Flight【Passive: Able to fly at all times】
+
+・Charm【Passive: Potential to immobilize opponents】
+
+・Mana Drain【Passive: MP natural recovery rate +500%】
+
+・Chilling Joke【MP1,000】【Freezes all】
+
+【Equipment】
+
+Both Hands: Silver Harp
+
+Not applicable: Not applicable
+
+Head: Valhalla's Flower
+
+Body 1: White Dress
+
+Body 2: Pink Ribbon
+
+Feet: Leather Boots
+
+Accessory [Finger]: ★Ring That Couldn't Be Given【Abnormal status success rate +50%】
+
+Accessory [Arm]: Gold Bracelet【VIT+5】
+
+Accessory [Neck]: Gold Necklace【VIT+5】
+
+Accessory [Other]: Gold Earrings【VIT+5】
+
+・Didn't have the energy to draw the background for the illustrations.
+
+┗Sorry, Lorelei... Just specifying the background is exhausting enough...
+
+・Not the performance expected for Level 1.
+
+┣ Musical and singing skills can each be activated once.
+
+┣ MP fully recovers in just two minutes. Can you believe it?
+
+┣ Flight is possible without consuming MP.
+
+┣ Resonance increases in power depending on the location, increasing the number of echoes.
+
+┗The chilling joke truly freezes the body... If it's a boss attribute, you can endure it...
+
+・All equipment has modest performance. They will likely undergo magical modifications...
+
+┗The ring that couldn't be given isn't cursed, but it's a cursed equipment.

@@ -1,0 +1,655 @@
+Chapter 94: Interlude – Part Three Setting Materials (Main Characters) *Illustrated
+
+Now that the construction of Babylonix is finished, I’ve roughly written out the statuses of the main characters who have appeared so far (Napping-san and the others will be covered in a separate chapter).
+
+This chapter is an interlude, a collection of setting materials. I hope it will be read by people who enjoy this sort of thing, in a “Ahh, so that’s about where their stats are now~” kind of way. There are also a few skills that were acquired outside the story and haven’t been triggered yet.
+
+!!!!! Because of the above, this chapter contains slight spoilers !!!!!
+
+Also, the statuses and skill descriptions were jotted down by the author as memo-style notes while the story progressed, so some of them differ in format or are sloppily displayed. Thank you for your understanding.
+
+In addition, some of the explanatory text is just messing around. Please bear with it. It’s my hobby.
+
+・Status
+[Name] Rinne
+[Level] 90
+[Attributes] Boss Attribute · Undead Attribute · Human-type · Medium
+[Gender] Female
+[Class] Thanatos
+[Karma] -1000 (Beloved Child of Demon God Babylon)
+[HP] 1/10 (Constantly dying)
+[MP] 51,448 *10.0
+[NP] 10/10
+[STR] 8
+[AGI] 8
+[TEC] 8
+[VIT] 8
+[MAG] 90+100
+[MND] 270+150
+[Skills]
+[Special]
+・Beloved Child of Demon God Babylon
+┣[Highest-Tier Worship Type] [Proof of Mutual Love]
+┗[Karma Forced to Minimum] [Passive: MAG+100]
+[Demon God Magic]
+・Death Explosion [Special]
+・Undead Creation [Special]
+・Undead Enhancement [Special]
+・Abyss Walker [Special] [Chant Discarded]
+・Animate Fetish [Special]
+・Elemental Barrier [NP1]
+・Undead Barrier Shield [NP1]
+・Demon World Domain Erosion [Special]
+・Corpse Storage [10] [Donta] [Aurelia] [Frioniel] [Princess Chiyo]
+・Reanimation Ritual [All NP consumed]
+・Babylon Punch [Consumes half of max NP]
+・Servant Undead Possession [NP5] [Donta] [Aurelia] [Frioniel] [Princess Chiyo]
+[Reaper Magic]
+・Bone Shield [MP1%]
+・Curse Spear [MP1%]
+・Negative Aura [MP1%]
+・Negative Burst [MP5%]
+・Zombie Powder [MP5%]
+・Temptation [MP5%]
+[Underworld God Magic]
+・Epiclesis [MP10%]
+・Party-Wide Support Magic [Passive]
+[Unclassified · Equipment Skills]
+・Flight [MP5%]
+[Awakening Skill]
+・Death’s Erosion [NP Break] [HP and MP gradually decrease] [Servant undead and demons strengthened]
+[Equipment]
+Right hand: ★★★Right Hand Colored with Death
+Left hand: ★★★Jet-Black Prosthetic Hand
+Head: ★★Necromancer’s Veil +10
+Body 1: ★★Necromancer’s Formal Wear +12
+Body 2: ★★Necromancer’s Pride +10
+Feet: ★★Necromancer’s Stiletto Heels +10
+Accessory [Finger]: ★Abyssal Death Drive of That Guy [Undead Attribute Grant] [Boss Attribute Grant]
+Accessory [Arm]: ★★Demonic Gold of Babylon
+Accessory [Neck]: ★★Jewel of Death of Grimhilde
+Accessory [Other]: ★★Earrings of the Underworld of Wing
+[★★★Necromancer Babylon Set]
+┣Base attack power +4,000
+┣Magic attack power +90%
+┣Damage cut rate +4% +25%
+┣MP recovery +500%
+┣MND +150
+┣Servant undead HP +20%
+┣Skill [Servant Undead Possession] usable
+┗Skill [Abyss Walker] activation word discarded
+[★★★Hell’s Three Sisters Set]
+┣Sets max HP to 10 and current HP to always 1 (dying state)
+┣No dying-state drawbacks
+┣MP Governance
+┣Complete immunity to equipment weakening, breakage, and forced changes
+┣MP x10
+┣Vanish-type effects negated
+┣Last 4 digits of damage become 0 (damage of 9,999 or less is nullified)
+┣Skill MP costs become percentage-based and are strengthened
+┣Skill [Demon God Magic: Elemental Barrier] usable
+┣Skill [Reaper Magic: Temptation] usable
+┣Skill [Underworld God Magic: Epiclesis] usable
+┗Skill [Flight] usable
+・Right Hand Colored with Death has a special effect against [Goddess Meltis], [Meltis’s Angels], and [Followers]
+┣Demon God magic effect +66%
+┣Reaper magic effect +55%
+┣Underworld God magic effect +55%
+┣Since it boosts effect rather than power, it also reaches some support and healing
+┗Unfortunately, some things show no effect. The balance is kept by a god called the Admins
+[Demon God Magic Notes]
+・Undead Creation makes zombies and skeletons almost regardless of the original corpse
+・If the original corpse is a rare, a named monster, or a boss monster, Undead Creation raises it in its original form
+┗ Be careful: if the level gap is too large, they won’t obey orders
+・Undead Enhancement is a skill that evolves servant undead, so it doesn’t actually raise their stats.
+・Corpse Storage automatically coffins servant undead when they die
+┗ They’re coffined even when outside the party
+・Corpse Storage also automatically coffins anything rare monster or above, if there’s space
+┗ Slots for servant undead are always reserved
+・Reanimation Ritual completely revives an undead
+┗ Not covered by Party-Wide Support Magic. It’s a healing magic type
+・Babylon Punch is destructive power
+・Abyss Walker is dash power
+┗ Using a spell while submerged in the shadows reduces NP by 1
+・Elemental Barrier is a barrier that nullifies one chosen element out of [Fire, Water, Wind, Earth]
+┗ Lasts 3 minutes
+・Undead Barrier Shield is an upgraded version of Napping-san’s Golden Barrier Shield
+┣ Nullifies every attack for 5 seconds!
+┗ But note that while it’s active, HP recovery and MP recovery are nullified, and fire damage taken is quadrupled
+・Demon World Domain Erosion is a skill that subjugates hostile-force areas whose defenders have gone missing
+・Servant Undead Possession—wait until it shows up in the story for the fun of it
+[Reaper Magic Notes]
+・Bone Shield is a bone shield that blocks a non-magic attack just once
+┗ Covered by Party-Wide Support Magic
+・Zombie Powder is generated in about a 1-meter radius around herself.
+┗ Zombification starts the moment it’s inhaled; if not purified before full zombification, they become zombies
+・Curse Spear is a spear fired from the ground. A direct hit inflicts a curse
+・Negative Aura has an effective range of about 3 meters around her
+┣ Undead and demons among the party members are strengthened; all other races are cursed
+┣ The curse’s stat reduction equals the player level
+┗ The boost raises all stats by half of the player level
+・Negative Burst has an effective range of about 15 meters around her. The effect amount is the same
+・Temptation—well of course you’d get charmed, with this appearance, come on
+┗ Severity escalates in the order [Temptation] < [Charm] < [Bewitchment]
+[Underworld God Magic Notes]
+・Epiclesis restores 15% HP for the entire party
+┣ Places a barrier equal to the amount healed
+┣ Classified as healing/support magic
+┗ Meaningless for Rinne herself
+・Party-Wide Support Magic works on [Bone Shield] and [Epiclesis]
+・Flight is an unclassified skill
+┣ On activation, black wing effects appear on her back, allowing free flight for 3 minutes
+┗ Flight speed is about the same as running speed, so it can’t be used as an emergency escape
+
+・The awakening skill [Death’s Erosion] reduces HP and MP by 1% every second
+┣ Servant undead stats are strengthened to 1.5x
+┗ If party members are demon attribute, the party members are strengthened too
+
+・Status
+[Name] Perseus
+[Level] 90
+[Attributes] Dark Attribute · Demon-type · Medium
+[Gender] Female
+[Class] Execution Princess
+[Karma] -750
+[HP] 151,660
+[MP] 9,259 *5
+[PP] 10/10
+[STR] 8+182
+[AGI] 8+182
+[TEC] 8
+[VIT] 8+420
+[MAG] 364+20
+[MND] 8
+[Skills]
+[Magic Sword Art] [Concealed]
+・Magic Sword Summoning [MP 10 consumed per second]
+・Magic Dual Sword Summoning [MP 20 consumed per second]
+・Magic Greatsword Summoning [MP 20 consumed per second]
+・Hyper Slash [MP500]
+・Calamity Wave [MP444]
+・Wallachia [MP2,000]
+[Execution Princess] [Concealed]
+・Maiden’s Charge [PP1]
+・Execution Command [PP1]
+・Magic Shield Aegis [PP1] [Penetrate 10]
+・Execution Grab [PP1 restored]
+・Elegant & Dynamic [Passive]
+・Demon God Worship: Super [Passive]
+[Awakening Skills]
+・Princess Crisis [PP Break] [Ultra-heavy damage]
+・Princess Climax [Combo Skill] [Ultra-heavy damage]
+[Equipment]
+Right hand: Unavailable
+Left hand: Unavailable
+Head: ★★Black Princess’s Blue Rose Hat +10
+Body 1: ★★Black Princess’s Black Garb +12
+Body 2: ★★Black Princess’s Art +10
+Feet: ★★Black Princess’s High Heels +10
+Accessory [Finger]: ★★Unstoppable · Mermaid’s Tears
+Accessory [Arm]: ★Executing Gold
+Accessory [Neck]: Diamond Necklace [VIT+5]
+Accessory [Other]: ★Darkness Pearl of the Giant
+[★★★Black Princess Corda Luteola Set]
+┣Base attack power +4,000
+┣Slash and pierce attribute attack power +90%
+┣Damage cut rate 5% +25%
+┣Max HP becomes 600%
+┣MP x5
+┣MP recovery +120%
+┣VIT +150
+┗Constantly in [Rough Terrain Traversal] state
+・Since weapons can’t be enhanced or equipped, she’s been set up stronger to make up for it
+・Armor enhancement values raise the damage cut rate. With four rare armor pieces at +7, it comes to a cut rate of roughly 11%
+・Her class has stats that make MP hard to raise
+・★★Mermaid’s Tears has a 20% chance to nullify direct attacks
+┗ [Skyfish Card] AGI rises by her level. Slow immunity
+・The bracelet is a gauntlet for holding a magic sword. Grants Dark attribute and demonification.
+┗ 1 empty slot
+・The necklace is lame. VIT+5, seriously?
+・★Darkness Pearl strengthens slash and pierce attribute attacks by 1.1x. So strong
+┣ Halves magic attack power
+┗ [★★Giant Goo Card] Equipment destruction immunity
+・Magic Sword Summoning is a skill that draws the Magic Sword Harper with the right hand.
+・Magic Dual Sword Summoning is dual-wielding Harpers. There were two Harpers!!!!!
+・Magic Greatsword Summoning makes Harper huge. It can be held with just the right hand, so honestly it’s a complete upgrade of Magic Sword Summoning.
+・Hyper Slash is a slash-type skill with 2.5x attack power
+┗ Range extends to 4 meters. In greatsword form it goes up to 6 meters.
+・Calamity Wave is a red-black wave that inflicts [Fear] [Paralysis] [Confusion] [Instant Death]
+┗ Range is up to 8 meters in both distance and width, spreading out radially, starting from a width of 1 meter at the base
+・Wallachia is a skill that activates when she thrusts Harper into the ground
+┗ Skewers enemies within 5 meters ahead with swords from beneath their feet
+・Maiden’s Charge is a blunt-attribute charge attack.
+┗ It uses up precious PP, but inflicts Stun and its higher tier, Faint
+・Execution Command raises the attack power of the entire party, herself included, by 1.5x
+┗ Lasts 1 minute. Gets used a lot
+・Magic Shield Aegis is a vicious skill you could call Perseus’s trademark
+┣ Completely nullifies attacks up to the Penetrate value
+┣ Nullified attacks don’t reduce Penetrate
+┣ While active, she’s in an armor state and doesn’t even flinch
+┣ The value decreases from direct-attack-attribute attacks
+┣ All magic, projectile, and indirect status effects are nullified
+┗ In other words, you have to land 10 direct attacks before damage finally gets through. You’ve got to be kidding me
+・Execution Grab is a skill that, when she grabs an enemy with Executing Gold, thrusts Harper in to attack. No cost?!
+┗ And PP restores by 1 the moment it’s thrust in. You’ve got to be kidding me
+・Elegant & Dynamic raises STR and AGI by 50% of MAG, and raises VIT by 3 times her level
+┣ Wide swings deal 150% damage
+┗ If it’s judged not to have been a wide swing, it drops to 75%
+・It looks like crazy performance, and it really is crazy. Strong.
+
+・Status
+[Name] 07XB785Y Rena
+[Level] 90
+[Attributes] Dark Attribute · Demon-type · Medium
+[Gender] Female
+[Class] Magic Bullet Marksman
+[Karma] -750
+[HP] 31,551
+[MP] 16,550 *3
+[BP] 10
+[STR] 89+90
+[AGI] 8+170
+[TEC] 360+100
+[VIT] 8+95
+[MAG] 8+190
+[MND] 8+90
+[Skills]
+[Shooting Arts]
+・Piercing Shot [MP5%]
+・Splash Shot [MP20%]
+・Snipe Shot [MP15%]
+・Quick Draw Shot [MP5%]
+・Dead End Shot [MP40%]
+・Machine Gun Shot [MP2%]
+[Magic Bullet Marksman]
+・Magic Bullet Creation [BP1] [Stock: 10]
+・Magic Bullet Attribute Change [BP1]
+・Magical Arts [No cost]
+・Technician [Passive]
+・Magical Arts [Passive]
+・Critical Up [Passive]
+・Weak-Point Specialization Enhancement [Passive]
+・Demon God Worship: Super [Passive]
+[Awakening Skill]
+・Shooting Requiem [BP Break]
+[Equipment]
+Main: ★Full Burst · Magic Cannon Zamiel [Requires: Magic Bullet] [All-Out]
+Sub: ★★★Demon God Machine Gun [No Magic Bullet needed]
+Head: ★★★Powerful Mechanical Wing of Lolita Special
+Body 1: ★★★Powerful Mechanical Wing of Lolita Special
+Body 2: ★★★Powerful Mechanical Wing of Lolita Special
+Feet: ★★★Powerful Mechanical Wing of Lolita Special
+Accessory [Finger]: ★Dragon Scale Ring [VIT+5] [Fire, Water, Wind, and Earth attribute damage halved]
+Accessory [Arm]: ★★Needle That Turns Back Time [Cooldown Reset] [Crit Damage +50%]
+Accessory [Neck]: ★Blazing Eye of the Little Red Dragon [AGI+40] [Self-Burning]
+Accessory [Other]: ★★★Powerful Mechanical Wing of Lolita Special
+・[All-Out] boosts the next attack skill’s power by 1.5x
+┣ CT 3 min
+┗ But immediately consumes 45% of max HP
+・[Self-Burning] makes herself Fire attribute for 3 minutes. Freeze-type effects nullified
+┗ CT 30 sec
+・A lucky girl who shot down the world-roaming boss monster [Little Red Dragon] and killed it with the fall damage
+┗ This is what caused the Dragon Subjugation Emergency
+・After reincarnating, she immediately hugged Babylon-chan and proposed. She’s such a Babylon-chan fan that it’s a little worrying how loved Babylon-chan is
+┗ The moment she was handed her favorite weapon, the magic cannon, she named it “Zamiel”
+・The backup weapon is the Demon God Machine Gun. Fires 50 rounds without resupply. Around 10–15 shots per second
+・Attack attributes are “Magic-type” and “Pierce attribute”. Note that it isn’t physical
+[★★★Powerful Mechanical Wing of Lolita Special +10] (Ultimate · Full Body +α · No Empty Slots [●●●●●])
+・[Caution] Handling requires the skill of Miracle Magitech Engineer or higher
+・[Armament] Demon God Machine Gun usable. Consumes 2% MP per shot fired
+・HP and MP Vanish immunity
+・MP x3
+・MP recovery speed +666%
+・When the enhancement value is +10 or higher, all incapacitating status effects are nullified
+・Damage cut rate 20% +20%
+・[Barrier · HP MAX] activates automatically once every 30 seconds
+・Reflected damage from all attacks is nullified
+・AGI +40
+・Equipment weight -100 kg state
+・Skill [Jet Flight] usable
+・[Chatty Conch Card] Cannot be put in a Silence state
+・[Assassin · Reaper Card] On a critical hit, 5% chance to instantly kill the target
+・[Little Red Dragon Card] Fire, Water, Wind, and Earth attribute damage is further halved
+・[Luteola Liberation Army Leader · ◆◆◆◆◆◆ Card] When HP would reach 0, endures at 1 HP once every 10 minutes, and [Barrier · HP MAX x2] activates
+・[True Slaughterer Card] Slash attribute attack +100% · Pierce attribute attack +100%
+・All of her skills consume MP by percentage, so she can’t be without mana-recovery potions
+・The more MP consumed, the higher the power
+・Piercing Shot is a penetrating bullet that ignores a set amount of defense
+┣ Fixed damage is 10. Power rises by the amount of defense ignored
+┗ Has the equipment-damage attribute
+・Splash Shot fires a shotgun-like spread at point-blank range
+┗ Has the direct-attack attribute and hits up to 5 times
+・Snipe Shot fires a high-power long-range bullet
+┗ It hits exactly where she aims without fail, so it’s extremely handy
+・Quick Draw Shot is a low-power rapid-fire attack
+┗ Hitting the aimed spot takes real talent
+・Dead End Shot is low power unless a critical occurs
+┗ If a critical occurs, it can do nearly 4 times the damage of Snipe Shot at most
+・Machine Gun Shot is the fallback for when Zamiel can’t be used.
+・Magic Bullet Creation is a skill that makes the magic bullets loaded into Zamiel
+┗ Stock is up to 10 rounds. In other words, she can fire at most 20 rounds per minute, so beware of running out of options
+・Magic Bullet Attribute Change does what the name says: it lets her change the next bullet fired to one of 6 attributes: Fire, Water, Wind, Earth, Holy, or Dark
+・Technician gives TEC+100. Simply strong
+・Magical Arts raises all stats by 25% of TEC. Strong...
+┗ MAG goes up by 50%. Cheating...
+・Critical Up raises both critical rate and critical damage
+┣ Critical rate +15%
+┗ Critical damage +30%
+・Weak-Point Specialization Enhancement adds 1.5x damage when striking an elemental weakness
+・The awakening skill reduces BP (Bullet Point) consumption to 0 for 2 minutes
+┗ A critical hit is guaranteed
+・BP has recovered by 1 every 20 seconds since she became a Magic Bullet Marksman
+
+・Status
+[Name] Donta
+[Level] 15 (MAX 75)
+[Attributes] Boss Attribute · Undead Attribute · Demon-type · Large
+[Gender] Male
+[Class] ★★Seeker
+[Karma] 0
+[HP] 211,777 *1.2
+[MP] 0
+[Fight] 10
+[STR] 619
+[AGI] 833
+[TEC] 714
+[VIT] 993
+[MAG] 4
+[MND] 8
+[Skills]
+[Ultimate-Seeking Warg]
+・Cleave
+・Explosive Two-Stage Palm
+・Warg Bullet
+・Chomp
+・Powerful Howl
+・Adamantine
+・Ultimate Warg Fist
+・Clench [When HP hits 0, endures at 1 HP for 10 seconds] [Cooldown 10 min]
+・Doppel [Passive]
+・Golden Right Leg [Passive]
+・Beloved Mascot [Passive]
+・Hellbound Express [Passive]
+・Dragon Slayer: Dragon Extermination [Passive]
+[Awakening Skill]
+・Limit Break [All skills enhanced]
+・A magnificent brawn-for-brains build. And behold these broken stats... This is the difference between humans and monsters...
+
+・Cleave is a skill that slashes with his claws. He actually had it since his ☆1 Wolf days, but apparently never needed to use it
+・Explosive Two-Stage Palm is pitter-patter with his front paws. You may find it hard to accept that this has horrifying power, but the power is outrageous
+・Warg Bullet is a charge delivered from his overwhelming bulk. Can stun
+・Chomp is a higher tier of biting. Has an armor-breaking effect
+┣ The breakage effect puts gear in a state that needs repair, and its equipment effects are lost
+┗ It leaves a big opening, so he rarely does it
+・Powerful Howl is an “Awooo” that bursts eardrums. Inflicts Faint
+・Adamantine turns part of his body into adamantine, cutting damage by 90%. Strong against point attacks, weak against area attacks
+・Doppel triggers all of these skills twice. Are you out of your mind?
+・The Commander skill is gone
+・Golden Right Leg is a passive skill that activates when attacking with the right front paw
+┣ When attacking with the right front paw, critical rate +25%
+┣ When attacking with the right front paw, critical damage +50%
+┗ When attacking with the right front paw, ignores 50% of slash, blunt, and pierce attribute resistance
+・Hellbound Express strengthens dash performance
+┗ Warg Bullet gets stronger too!
+・Dragon Slayer: Dragon Extermination deals 1.5x damage to dragon-type enemies
+・He’s very fluffy, very charming, and very cute
+・He’s basically gentle toward anyone who seems like they’d play with him or seems to like him
+・Before he knew it, he’d gained a skill called Beloved Mascot
+┗ Thanks to this skill, people feel he’s “cute” rather than “scary” — what a bargain
+
+・Status
+[Name] Aurelia Stellavelce
+[Level] 1
+[Attributes] Boss Attribute · Dark Attribute · ???-type · Small
+[Gender] Female
+[Class] ★★★Cat Lord
+[Karma] ????
+[HP] 225,000 *1.2
+[MP] 123,456 *5.0
+[CP] 20
+[STR] 2 (4)
+[AGI] 2 (4)
+[TEC] 2 (4) +777
+[VIT] 2 (4) +1,014
+[MAG] 877 (999) +372
+[MND] 400 (444) +222
+[Skills]
+[Nyagic]
+・Transcendent Incendiary Bomb: Giganyapalm [MP?]
+・Burst Freeze Bullet: Blizzanyard Cracker [MP?]
+・Slaughter Space: Claw Sharpening [MP?]
+・Kitty Barrier: Meow-n Wall [MP?]
+・Cat-Cat Nyan-Nyan Super Festival: Festinyal [MP?]
+・Echidna’s Secret Art [Reversible] [Upgraded skill of Sacrifice]
+[Cat Lord]
+・Single-Point Focus [CP1] [Narrows the nyagic’s area of effect and raises its power]
+・Deception [CP1] [Makes the activated nyagic look like a different spell]
+・Hunter’s Eyes [CP1] [Raises the power of the next nyagic activated]
+・Appear and Vanish [CP5] [Teleports to any location]
+・Grimoire Creation [CP0]
+・Summon Servant [Boss Cat Luna] [CP1]
+・Summon Emergency Rations [Batton] [CP0]
+・Enhanced Perfect Chanting [Passive]
+・Nyan Language [For chanting nyagic]
+・Calculated Cuteness [TEC+777]
+・Nine Lives [VIT+999]
+・Honorable Cat [MAG & MND+222]
+・Paw-Pad Staff [All attacks become nyagic damage]
+・Demon God Worship: Super [Passive]
+・Reaper Worship: Super [Passive]
+・Underworld God Worship: Super [Passive]
+[Awakening Skill]
+・∞ Infinity Nyanko Power [CP Break]
+[Equipment]
+Both hands: ★★Echidna’s Feather Broom +10 [All-element magic 1.50+0.20x] [Avatar: Paw-Pad Staff]
+Backup: None
+Head: ★★Mage’s Tiara +10 [Avatar: Piyopiyo Cat Ears (Bound)]
+Body 1: ★★Mage’s Robe +12 [Avatar: ★Don’t Touch, It’s Dangerous! Apron Dress + Blouse]
+Body 2: ★★Mage’s Truth +11 [Avatar: Fluffy Cat Tail (Bound)]
+Feet: ★★Mage’s Shoes +10 [Avatar: Magical Witch Pumps]
+[★★★Mage Ars Set]
+┣Base attack power +4,000
+┣Magic attack power +90%
+┣Damage cut rate 4% +26%
+┣When hit by an attack that would reduce HP to 0, endures at 1 HP for 10 seconds
+┣MP +500%
+┣MAG +150
+┣Familiar cost -1
+┗MP recovery +300%
+Accessory [Finger]: Diamond Ring [VIT+5]
+Accessory [Arm]: Diamond Bangle [VIT+5]
+Accessory [Neck]: ★★True Stellavelce Royal Necklace [Double HP recovery when MP is used]
+Accessory [Other]: ★Squippies [Physical Attack -100%] [Magic Attack +50%]
+・Because her status has been tampered with by Deception, appraisal skills mostly show it as concealed, or show inaccurate numbers
+・The numbers in parentheses are the real ones for her stats. Incidentally, saying STR 99 back then was a lie too. Lia-chan is made of lies
+・Most of her stat points went into Magic and Spirit, and with the effect of becoming a Cat Lord they’re on the high side
+・Echidna’s Feather Broom +10 brings the total power of all-element magic to 1.70x
+┣ Rest assured, nyagic gets the power boost properly too
+┣ It came from the reward treasure chest that appeared after the Stellavelce Suppression Battle
+┣ Tsukune-chan actually drew it, but she handed it over to Lia-chan
+┗ As a side note, in exchange, Rinne presented her with the Concentrated Orichalcum Axe that she’d drawn
+・Her armor was enhanced by Rinne’s hard work. A pretty lucky swing upward
+・Magic-type got devoured by nyagic-type. Survival of the fittest, nya
+・Her Royal Necklace is what her equipment turned into at the point when Kashpa and Mizuchi were defeated
+┣ A necklace with a diamond in the shape of a cat
+┣ Equipment destruction immunity is attached. The diamond won’t shatter
+┗ Since the First Queen of Stellavelce Echidna Card was given to Lia-chan, it now recovers HP at double the MP used
+・Transcendent Incendiary Bomb: Giganyapalm sends a blazing cat about human-sized running forward
+┣ The area keeps growing by the amount of MP put in.
+┗ Severity escalates in the order [Burn] < [Severe Burn] < [Ablaze]
+・Burst Freeze Bullet: Blizzanyard Cracker rains down lots of ice kitties
+┣ Anything hit is frozen solid
+┣ Severity escalates in the order [Freeze] < [Spatial Freeze] < [Halt]
+┗ Once in a while there’s a huge ice cat
+・Slaughter Space: Claw Sharpening has a huge invisible kitty scratch the target to pieces
+┣ Seriously, it looks like pure horror
+┗ Severity escalates in the order [Bleeding] < [Severe Bleeding] < [Fatal Bleeding]
+・Kitty Barrier: Meow-n Wall conjures a square wall barrier with cat ears on it
+┗ When attacked, it lets out a pitiful “nyaa~n”. Poor thing
+・Cat-Cat Nyan-Nyan Super Festival: Festinyal sends a massive flood of cat-shaped mana lumps
+┗ A non-elemental magic, a super-powered nyagic that can’t be reduced by anything but Psychic attribute
+・Grimoire Creation is, literally, a skill that makes books for learning magic
+┗ It’s merely hard to cast, but she does know lower and mid-tier magic, so she writes that knowledge down and fills the guild’s library with it
+・Servant [Boss Cat Luna] fires [Nyapalm], [Blizzanyard], and [Nyander]
+┗ Even if she has enough CP, there’s a 3-minute re-summon cooldown
+・Emergency Rations [Batton] has no particular abilities, but in exchange has no re-summon cooldown
+┣ Can be summoned even while Boss Cat Luna is out, and takes the place of Aurelia or Luna if they die
+┗ Luna’s snack
+・CP recovers by 1 every minute
+・Enhanced Perfect Chanting does what it says: if she chants completely, the nyagic gets a boost
+┗ The chanting bonus raises power by 1.5x
+・Nyan language, nyan-go. Gorony-ago
+┗ Nyao? Nyaoo~n myau myau
+・Calculated Cuteness [TEC+777]
+┗ She starts making cat-like gestures more often. Unconsciously
+・Nine Lives [VIT+999]
+┗ They say a cat has nine lives...
+・Honorable Cat [MAG & MND+222]
+┗ Gained when she got the cat ears and tail. Because of this, she was headed straight for Cat Lord
+・Paw-Pad Staff [All attacks become nyagic damage]
+┣ Since physical attacks also become nyagic damage, while the broom is equipped she only benefits from Squippies
+┗ From now on, when she wants to break a freeze, she can just punch it with her bare hands
+[Dragon Language She No Longer Uses]
+・Burn to death (Gwi Zodas)　Go extinct (Anehra)　Annihilation Napalm (Annihilation Napalm)
+・Rabble (Rhadha Nadha), Silence (Syerena)　Forever (Ewules)　Mute Blizzard (Mute Blizzard)
+・You fools (Geg Naudas)　Beheading (Gilene), Beheading (Gilene), Beheading (Gilene)　Guillotine Cyclone (Guillotine Cyclone)
+
+・Status
+[Name] Frioniel
+[Level] 40
+[Attributes] Boss Attribute · Dark Attribute · Formless-type · Medium
+[Gender] None
+[Class] ★Demonic Soldier Captain
+[Karma] -350
+[HP] 288,000 *1.2
+[SP] 12,000
+[NP] 10
+[STR] 442
+[AGI] 225+200
+[TEC] 225+200
+[VIT] 1,615
+[MAG] 8
+[MND] 980
+[Skills]
+[★Demonic Soldier Captain]
+・Shield Assault [Stun · Faint]
+・Multi Counter [Faint · Reflect]
+・Hyper Guard
+・Provocation [m9(^Д^)9m]
+・Pressure [SP10%] [MP Vanish]
+・Dark Aspiration [SP25%] [Restores 50% HP · Status effects nullified for 5 seconds]
+・Soul Eater [SP 5% restored on stun success, SP 10% restored on faint success, SP 100% restored on instant-kill success]
+・Full Buster [NP1] [Heavy damage]
+・Shield Train [NP1] [Forced restraint for 3 seconds]
+・Etherealization [NP3] [Change to Psychic attribute] [Change to undead type]
+・Armor Repair [NP5] [Armor Revival]
+・Technician [AGI · TEC+200]
+・Demon God Worship: Super [Passive: Karma -300]
+・Demon God’s Blessing [Holy attribute weakness removed]
+・Entertainment Fuel for the Soul [Can enjoy meals, baths, and sleep]
+・Interdimensional Storage [Dracon Shield]
+[Equipment Skills]
+・Execution [Usable when enemy HP is 10% or lower] [Boss-immune] [Instant Death]
+・Frisbee [Ranged · Blunt]
+[Awakening Skill]
+・Demonic Soldier Summon [NP Break]
+[Equipment]
+Right hand: Execution Battle Axe +12 [Execution]
+Left hand: ★★Orcaite Shield [Avatar: Demonic Soldier Captain’s Great Shield · Jet-Black]
+Head: Unavailable [Avatar: Blessed Headless Demonic Soldier Captain’s Armor]
+Body 1: Blessed Headless Demonic Soldier Captain’s Armor +7 [Cannot be removed]
+Body 2: Frioniel’s Resilient Soul [Psychic attribute]
+Feet: Blessed Headless Demonic Soldier Captain’s Armor +7 [Cannot be removed]
+Accessory [Finger]: Unavailable
+Accessory [Arm]: Unavailable
+Accessory [Neck]: Unavailable
+Accessory [Other]: Unavailable
+・The Orcaite Shield is high-performance
+┣ Hate rate +88%
+┗ When taking damage, 10% chance to reduce the damage received to 1
+・Frisbee has a taunting effect when it hits
+・Provocation is damn annoying. Its taunts can even trigger [Enraged]
+・Before he knew it, he’d gained a skill called Technician
+┗ “Regained” might be the more accurate way to put it
+・Hyper Guard lets him enlarge his shield
+┗ It also puts him in a damage-substitution state
+・Multi Counter counters ranged attacks and magic attacks too
+┣ He can bat ranged and magic attacks back with his weapon or shield and reflect them. Wow
+┗ Severity escalates in the order [Stance Break] < [Stun] < [Faint]
+・Pressure is rarely used, but if it lands it can blow away the opponent’s MP
+・His stats are gradually recovering the power of his prime
+・His old nickname was “Chatterbox Frioniel.” He doesn’t talk now, but his emotes are noisy
+
+・Status
+[Name] Princess Chiyo
+[Level] 40
+[Attributes] Boss Attribute · Undead Attribute · Demon-type · Medium
+[Gender] Female · Hidden Fox [Demon-type]
+[Class] ★★War Priestess Princess　★★Swordmaster　★★Hidden Fox
+[Karma] -700 (Crime of Toppling a Nation)
+[HP] 55,165 *1.2
+[MP] 3,600
+[Seals] 10+1
+[STR] 120+220
+[AGI] 120+240
+[TEC] 120+400
+[VIT] 120+200
+[MAG] 8 /2
+[MND] 8 /2
+[Skills]
+[Peerless Swordsmanship]
+・Destroying Demon Slash [MP10%] [Undead · Demon special effect] [Psychic attribute special effect]
+・Hundred Flowers Dance [MP5% per activation]
+・True Circular Slash [MP10%] [Area attack]
+・One Sword Severing Iron [MP20%] [Instant Death] [Equipment damage]
+・Wave of Killing Intent [MP5%] [Cancels area attacks]
+・Peerless Swordsmanship [Passive: AGI+200, TEC+400]
+[Hidden Fox]
+・Fox Transformation [Activates when she dons the mask] [All stats x3] [Constant HP loss]
+・Monstrous Strength [Passive: STR+200]
+・Iron Body [Passive: VIT+200]
+・Nation-Toppler [Passive: Karma -500]
+・Yokai Power [Passive: MP rises by 90 times her level]
+・Dragon Slayer: Dragon Extermination [Passive: Dragon-type special effect]
+・Demon God Worship: Madness [Passive: Karma lower limit -200]
+[War Priestess Princess]
+・Astonishing World [Seals 2] [Free teleport]
+・One Against a Thousand [Seals 1] [Empowers the next attack skill activated]
+・Moon on Water [Seals 1] [Evasion · Teleport]
+・Self-Mastery [Seals 1] [Recovery · Status ailments]
+・Clear Mirror, Still Water [Seals 1] [Recovery · 50% MP recovery]
+・Fighting Spirit Up [Recovers 1 Seal per enemy defeated]
+[Equipment Skill (only when used as the main weapon)]
+・Peerless Scarlet Shadow [HP50%] [When attacking, scarlet slashes fly out]
+[Equipment]
+Main: ★★Mad Cherry Dainagon +7
+Sub: ★★Beheading Scarlet Shadow Lady +7
+Head: ★★Red Dragon Scale Headband [Avatar: Headband · Red]
+Body 1: ★★Red Dragon Scale Armor of the War Priestess [Avatar: Black Sailor Uniform · Red Tie]
+Body 2: Sarashi [Avatar: Black Tights]
+Feet: ★Dragon Leather Boots [Avatar: Loafers · Black]
+Accessory [Finger]: ★★One Against a Thousand · Keepsake of Youko Hundred Demons [One Against a Thousand] [Clear Mirror, Still Water] [Moon on Water]
+Accessory [Arm]: ★★War Demon’s Gauntlets [Self-Mastery] [Fighting Spirit Up]
+Accessory [Neck]: ★★Good Health Charm · Folded Crane Omamori [Status ailment recovery speed +1000%]
+Accessory [Other]: ★★Black Fox Mask [Fox Transformation]
+・It feels like everyone else has caught up, but no matter how you look at it, she’s strong
+・In exchange for stat growth being absurdly high, leveling up is quite hard
+┗ It’s even harder if she’s drawing Scarlet Shadow Lady
+・Because she’s rarely hit by attacks, her HP growth is poor?
+┗ While Fox-Transformed, her HP rises enormously
+
+・Her weapons were strengthened off-story as Princess Chiyo grew, a gain you couldn’t call a rounding error. Maybe around 1.14x damage?
+・Her armor was slightly improved, and the avatars were forced on her by Babylon-chan as a penalty game!
+・The reason ★Dragon Leather Boots are easy to wear is thanks to the game’s automatic size adjustment
+┣ [STR+20] [AGI+40]
+┗ However, her base MAG and MND are halved, so the MAG and MND stats she gained from eating dragon meat became meaningless
+・Her accessories are crazy
+┣ All of them are exclusive accessories, keepsakes of her mother and father
+┣ Status ailments recover at an absurd speed
+┣ And she can even recover on her own with a skill
+┗ In fact, apart from the charm, each one has one empty card slot
+・As for her skills, “insane” is the only word
+┣ Yokai Power makes her MP increase on its own. MP consumption is converted into damage
+┣ Yokai Power’s effect rises as she levels
+┣ Right now it’s 90x at level 40
+┗ At level 125, it apparently reached 112x Yokai Power

@@ -1,0 +1,1081 @@
+Chapter 31: Interlude Part 1 - Data and Illustrations -
+
+Having conquered the Underwater Dungeon, the author has roughly listed the status of the main characters who have appeared up to this point. This chapter serves as an intermission and a collection of setting data. I hope those who enjoy this sort of thing will read it and think, "Ah, so this is what their status looks like now." There are also some skills acquired outside of the story that haven't been used yet.
+
+!!!!!! Due to the nature of the above, there are some slight spoiler elements included !!!!!!!
+
+Please note that the contents of status and skills are written by the author as rough notes along with the progression of the story, so there may be differences in style or presentation. Please understand this point.
+
+Status
+
+【Name】Rinne
+
+【Level】80
+
+【Attributes】Boss Attribute, Undead Attribute, Humanoid Type, Medium-sized
+
+【Gender】Female
+
+【Occupation】Death Thanatos
+
+【Karma Value】-600 (Super Sinner)
+
+【HP】4,080
+
+【MP】8,445
+
+【NP】10/10
+
+【STR】4
+
+【AGI】4
+
+【TEC】4
+
+【VIT】83
+
+【MAG】83
+
+【MND】166
+
+【Skills】
+
+*All stats values are doubled after MP consumption.
+
+【Necromancy】【Hidden】
+
+Undead Creation【Special】
+
+Undead Enhancement【Special】
+
+Animate Fetish【NP1】【Special】
+
+Morgue【10】【Donta】【Aurelia】
+
+Ritual of Resurrection【Full NP Consumption】
+
+Bone Shield【MP100】
+
+Zombie Powder【MP500】
+
+Universal Auxiliary Magic【Passive】
+
+Demon Worship【Passive】
+
+【Dark Magic】
+
+Curse Spear【MP80】
+
+Negative Aura【MP100】
+
+Negative Burst【MP400】
+
+【Equipment Skills】
+
+Dark Rain【MP4,000】
+
+Flight【MP300】
+
+【Awakening Skills】
+
+Erosion of Death【NP Break】【Gradual decrease in HP・MP】【Undead・Demon Enhancement】
+
+【Equipment】
+
+Right Hand: Staff of Skulls +7【Avatar: Black Princess Parasol】
+
+Left Hand: Left Hand of Announcing Demise・Prequel【Animate Fetish】
+
+Head: Magician's Hat【Avatar: Veil with Embroidery・Black】
+
+Body 1: Magician's Robe【Avatar: ★Classic Princess Lolita Dress・Black】
+
+Body 2: ★★Wings of Madness【Avatar: Underwear・Lace・Black】【Dark Rain】【Flight】
+
+Feet: Leather Boots【Avatar: Lace-up Long Boots・Black】
+
+Accessory [Finger]: ★Abyssal Desires of Death・Of Aitz【Grants Undead Attribute】【Grants Boss Attribute】
+
+Accessory [Arm]: ★Crimson Bangle【Status Ailment Fixed Success Rate +30%】【Fire Nullification】
+
+Accessory [Neck]: ★Stella Verche Royal Necklace【Curse Enhancement】【Automatic HP Recovery Stop】【MP Consumption Doubled】【MP Consumption Doubled HP Recovery】
+
+Accessory [Others]: ★Crimson Pearl【Status Ailment Fixed Success Rate +20%】【Water Nullification】
+
+The weapon, Staff of Skulls, was loot obtained during PK. Although not explicitly described, it was picked up.
+
+┗ Magical power is increased by 1.14 times. Margin of error.
+
+The one equipped in the left hand has no abilities in exchange for the ability to use Animate Fetish. The pain of not being able to wield a shield.
+
+All accessories are cursed. LOL.
+
+┗ Curse equipment can be removed at the church... (but she doesn't go to church, so...)
+
+Thanks to the two Crimson accessories, fire and water attributes are nullified.
+
+┗ Both physical and magical attacks are nullified.
+
+Undead Creation creates zombies or skeletons regardless of the original corpse.
+
+If the original corpse for Undead Creation is a rare, named, or boss monster, it is resurrected in its original form.
+
+┗ Be cautious if the level difference is too high, as they may not obey commands.
+
+Undead Enhancement is a skill to evolve controlled undead, not to increase their stats.
+
+The Morgue automatically houses controlled undead when they die.
+
+The Morgue automatically houses rare monsters or higher if space is available.
+
+┗ Slots for Donta and Aurelia are always reserved.
+
+The Ritual of Resurrection completely revives the undead.
+
+Universal Auxiliary Magic does not apply to recovery magic.
+
+Bone Shield is a bone shield that blocks one non-magical attack.
+
+┗ Excluded from Universal Auxiliary Magic.
+
+Zombie Powder generates zombies within approximately 1 meter of oneself.
+
+┗ Upon inhalation, zombification begins, and purification must occur before complete zombification.
+
+Curse Spear is a spear launched from the ground. Direct hits cause curses.
+
+Negative Aura has an effective radius of approximately 3 meters.
+
+┣ Undead and demon party members are strengthened, while other races are cursed.
+
+┣ The reduction in cursed status is equal to the player's level, decreasing by -80.
+
+┗ Enhancement increases all stats by +40, half of the player's level.
+
+Negative Burst has an effective radius of approximately 15 meters. The effect remains unchanged.
+
+Dark Rain lasts for 10 minutes.
+
+┣ Dark Rain pours within a radius of 50 meters around oneself.
+
+┣ The rain's effective range tracks targets.
+
+┣ The area is classified as night.
+
+┣ Multiple status ailments occur at regular intervals.
+
+┗ When MP is used, an equal amount of HP is consumed.
+
+Flight activates with a black wing effect emanating from the back, allowing free flight for 3 minutes.
+
+┗ The flight speed is roughly equivalent to running speed and is not suitable for emergency escapes.
+
+Awakening Skill [Erosion of Death] decreases HP and MP by 1% per second.
+
+┣ Controlled undead stats are strengthened by 1.5 times.
+
+"The main body of the crazy girl is weak♡ If the necromancer herself is strong, then there's no need to control undeads, right?"
+
+Status
+
+【Name】Perseus
+
+【Level】80
+
+【Attributes】Dark Attribute, Demon Type, Medium-sized
+
+【Gender】Female
+
+【Occupation】Execution Princess
+
+【Karma Value】-600 (Super Sinner)
+
+【HP】16,080
+
+【MP】4,459
+
+【PP】10/10
+
+【STR】8+162
+
+【AGI】4+242
+
+【TEC】4
+
+【VIT】8+241
+
+【MAG】324+20
+
+【MND】4
+
+【Skills】
+
+【Magic Swordsmanship】【Hidden】
+
+Summon Magic Sword【Consumes MP10 per second】
+
+Twin Summon Magic Swords【Consumes MP20 per second】
+
+Great Summon Magic Sword【Consumes MP20 per second】
+
+Hyper Slash【MP500】
+
+Calamity Wave【MP444】
+
+Wallachia【MP2,000】
+
+【Execution Princess】【Hidden】
+
+Maiden's Charge【PP1】
+
+Maiden's Blessing【PP1】
+
+Magic Shield Aegis【PP1】【Penetrate 10】
+
+Execution Grasp【PP1】【Recovery】
+
+Elegant & Dynamic【Passive】
+
+Demon Worship【Passive】
+
+【Awakening Skill】
+
+Princess Crisis【PP Break】【Massive Damage】
+
+【Equipment】
+
+Right Hand: Not Applicable
+
+Left Hand: Not Applicable
+
+Head: Platinum Helm +7【Avatar: ★Princess Crown】
+
+Body 1: Platinum Armor +7【Avatar: ★Princess Knight Armor・Red】
+
+Body 2: Platinum Under Armor +7【Avatar: White Leotard】
+
+Feet: Platinum Greaves +7【Avatar: ★Princess Knight Greaves・White】
+
+Accessory [Finger]: ★★Unstoppable・Mermaid's Tears
+
+Accessory [Arm]: ★Executioner's Gold【Hidden】【Disguised Name: Golden Gauntlet】
+
+Accessory [Neck]: Turquoise Necklace【VIT+1】
+
+Accessory [Others]: ★Darkness Pearl
+
+Weapons cannot be equipped or enhanced, making up for it with stronger settings.
+
+The enhancement values of armor increase damage reduction. The four +7 rare armors result in roughly an 11% reduction in damage.
+
+Has a class performance that makes it difficult to gain MP.
+
+★★Mermaid's Tears have a 20% chance of nullifying direct attacks.
+
+┗ 【Skyfish Card】Increases AGI based on level. Nullifies Slow.
+
+The bracelet is the Magic Sword Holder's Gauntlet, granting dark attribute and demonization.
+
+Necklace: Mediocre. VIT+1, seriously?
+
+★Darkness Pearl enhances slashing and piercing attacks by 1.1 times. Strong!
+
+┣ Magic attack power is halved.
+
+┗ One empty slot remaining.
+
+Summon Magic Sword skill pulls out the Magic Sword Harpier from the right hand.
+
+Twin Summon Magic Swords allows dual wielding of Harpiers. There were two Harpiers!!!!
+
+Great Summon Magic Sword enlarges the Harpier. Since it can be wielded with just the right hand, it's honestly a complete upgrade over Summon Magic Sword.
+
+Hyper Slash is a slashing skill with 2.5 times attack power.
+
+┗ Range extends up to 4 meters. In Great Sword mode, it extends up to 6 meters.
+
+Calamity Wave creates a dark red wave that induces Fear, Paralysis, Confusion, and Instant Death.
+
+┗ The range spreads radially up to a maximum of 8 meters in distance and width, starting from a width of 1 meter at its origin.
+
+Wallachia is activated by thrusting the Harpier into the ground, impaling enemies within a 5-meter range in front.
+
+Maiden's Charge is a striking charge attack.
+
+┗ Consumes valuable PP but may cause Stun or higher levels of Stun.
+
+Maiden's Blessing raises stats of everyone except oneself by 1.1 times.
+
+┗ Duration is 1 minute. Rarely used.
+
+Magic Shield Aegis is an extremely vicious skill that can be considered Perseus's signature move.
+
+┣ It completely nullifies attacks based on the value of Penetrate.
+
+┣ Penetrate does not decrease with invalid attacks.
+
+┣ While active, it enters an armor state and does not stagger.
+
+┣ The value decreases with direct attack attributes.
+
+┣ All magical, projectile, and indirect status ailments are nullified.
+
+┗ Essentially, it takes landing 10 direct attacks just to start dealing damage. Can you believe it?
+
+Execution Grasp is a skill where, upon grabbing enemies with Executioner's Gold, Perseus impales them with the Harpier. And it costs nothing?!
+
+┗ Moreover, PP is restored upon impalement. Can you believe it?
+
+Elegant & Dynamic increases STR and AGI by 50% of MAG and triples VIT.
+
+┣ Attacks deal 150% damage with a full swing.
+
+┗ If the swing is not deemed full, damage is reduced to 75%.
+
+Although it may seem like insane performance, Perseus can quickly lose to opponents like Donta who can easily strip away the Aegis and defeat her in an instant. She's quite vulnerable to combo-oriented opponents with direct attacks.
+
+"Friends with the crazy girl♡ I felt a noble aura radiating from you, so I recommended this class? Won't forgive the opponent's attacks! Drag them into an environment where your attacks land! That's the stance of this class~. But against opponents with bad compatibility, you'll lose in an instant~"
+
+Status
+
+【Name】Donta
+
+【Level】45
+
+【Attributes】Boss Attribute, Undead Attribute, Demon Type, Large-sized
+
+【Gender】Male
+
+【Occupation】Champion Warg
+
+【Karma Value】0
+
+【HP】27,440
+
+【MP】0
+
+【STR】398
+
+【Skills】
+
+【Giant Demon Wolf King】
+
+Slash Annihilation
+
+Explosive Two-Stage Palm
+
+Warg Bullet
+
+Devouring Shred
+
+Powerful Howl
+
+Adamantine
+
+Doppel【Passive】
+
+Commander【Passive】
+
+Golden Right Paw【Passive】
+
+【Others】
+
+Beloved Mascot【Passive】
+
+Impeccably brute composition. And behold, this utterly broken status... This is the difference between humans and monsters…
+
+【Slash Annihilation】is a skill to tear apart with claws. Apparently, he's had it since he was a ☆1 wolf, but he never had to use it.
+
+【Explosive Two-Stage Palm】is a furious double slap with the front paws. It's hard to believe that it has such staggering power, but its force is unmatched.
+
+【Warg Bullet】is a charging attack unleashed from his overwhelming bulk. It can stun opponents.
+
+【Devouring Shred】is an advanced biting skill. It has the effect of damaging armor.
+
+┗ The damage effect requires repair, leaving the equipment unusable and losing its effects.
+
+【Powerful Howl】is a "Waoon" that ruptures eardrums. It causes Stun.
+
+【Adamantine】hardens a part of his body, reducing damage by 90%. It's strong against puncture attacks but weak against surface attacks.
+
+【Doppel】duplicates all these skills twice. Is he insane?
+
+【Commander】allows him to command lower-tier animal-type monsters. This is how he managed to command wolves in the early stages.
+
+【Golden Right Paw】is a passive skill that activates when attacking with the right front leg.
+
+┣ When attacking with the right front leg, Critical Rate +25%.
+
+┣ When attacking with the right front leg, Critical Damage +50%.
+
+┗ When attacking with the right front leg, ignore 50% of slash, blunt, and pierce attribute resistances.
+
+He's very fluffy, adorable, and has a lot of charm.
+
+He's a bit kinder to opponents with positive karma.
+
+Somehow, he ended up with the skill "Beloved Mascot."
+
+┗ Thanks to this skill, he's perceived as "cute" rather than "scary," which is quite a bargain.
+
+"Isn't he just adorable♡ But I wonder if he'd instinctively cower and burst into tears when he sees me? I'd love for him to become a silly puppy who'd come and lick me~♡"
+
+Status
+
+【Name】Aurelia Stellavelce
+
+【Level】35
+
+【Attributes】Boss Attribute, Dark Attribute, Demon Type, Small-sized
+
+【Gender】Female
+
+【Occupation】Disaster Witch
+
+【Karma Value】-166
+
+【HP】999
+
+【MP】17,990
+
+【WP】6
+
+【STR】4
+
+【AGI】4
+
+【TEC】4+277
+
+【VIT】4+15
+
+【MAG】570+100
+
+【MND】229
+
+【Skills】
+
+【Catastrophic Sorcery】
+
+Megana Palm【MP1,500】
+
+Extinction Incendiary Annihilation Palm【MP4,400】
+
+Blizzard Cracker【MP1,500】
+
+Mute Blizzard【MP4,400】
+
+Cyclone Burst【MP1,500】
+
+Slicing Storm Guillotine Cyclone【MP4,400】
+
+【Disaster Witch】
+
+Grimoire Creation【WP3】
+
+Summoning Familiar【Black Cat】【WP2】
+
+Summoning Familiar【Bat】【WP1】
+
+Enhanced Complete Chant【Passive】
+
+Dragon Language【Passive】
+
+Magical Technique【Passive】
+
+Broom Control【Passive】
+
+Magical High Boost【Passive】
+
+Idolization of Demons【Passive】
+
+【Awakening Skill】
+
+Catastrophic Power Awakening【WP Break】
+
+【Equipment】
+
+Both Hands: Little Witch Broom - Silver Sea +4【Fire Magic Power Halved】【Water Magic 1.30+0.08x】
+
+Backup: ★ Witch Broom - Crimson Sea - Crimson +4【Water Magic Power Halved】【Fire Magic 1.50+0.12x】
+
+Head: Witch's Hat +4【Avatar: Witch Girl Hat - Black Front, Red Back】
+
+Body 1: Witch's Robe +4【Avatar: Witch Girl One Piece】
+
+Body 2: White Drawers +4【Avatar: White Tights】
+
+Feet: Leather Boots +4【Avatar: Witch Girl Pumps】
+
+Accessory【Ring】: Diamond Ring【VIT+5】
+
+Accessory【Bracelet】: Diamond Bangle【VIT+5】
+
+Accessory【Necklace】: Diamond Necklace【VIT+5】
+
+Accessory【Other】: ★ Squid Ink【Physical Attack Power -100%】【Magic Attack Power +50%】
+
+・Perfect magician setup, surprisingly low HP
+
+・Most of the stats are invested in magic power and spirit, heightened due to monster transformation effects
+
+・Little Witch Broom - Silver Sea +4 enhances water magic power by 1.38 times
+
+┣ However, fire magic power is halved
+
+┗ 2 empty slots available
+
+・★ Witch Broom - Crimson Sea - Crimson +4 increases fire magic power by 1.62 times
+
+┣ However, unable to activate water magic
+
+┣ Embedded with 【Concentration Charger Card】, effect: MP recovery speed +150%
+
+┗ 2 empty slots available
+
+・Lower and mid-tier magic are difficult to cast due to overpowering magic power
+
+┗ It's like a giant playing with blocks meant for children. Activation comes with difficulties
+
+・Napalm-based spells emit flames that spread upon contact, posing a danger of spreading fire.
+
+When Dragon Magic is applied, it scorches the surrounding 100 meters into a wasteland, with the flames spreading further.
+
+・Blizzard spells scatter countless ice spears.
+
+┗ When Dragon Magic is applied, it creates a blizzard that freezes everything in its path.
+
+・Cyclone spells release slashing blades around the caster.
+
+┗ When Dragon Magic is applied, it maximizes both power and range, slicing through anything in its path.
+
+Magical Tome Creation is exactly as it sounds: a skill to create books that teach magic spells.
+
+┗ While casting spells might be challenging, she possesses knowledge of lower and intermediate-level magic, which she documents in books stored within the guild's archives.
+
+Familiar [Black Cat Luna] can cast Firebolt, Icebolt, Thunderbolt, and Stonebolt spells, but it has a capricious nature.
+
+┗ Even if WP is sufficient, there's a 3-minute cooldown for resummoning.
+
+Familiar [Bat Companion Batton] lacks special abilities but doesn't have a cooldown for resummoning.
+
+┗ These familiars can be 'reborn' by attributing a death judgement to them.
+
+WP recovers gradually, replenishing by 1 every 2 minutes.
+
+Complete Chant Enhancement enhances spells when fully chanted, boosting their potency by 1.5 times through chant bonuses.
+
+Magical Technique boosts technical proficiency by half the base magical power.
+
+Broom Control allows her to fly on a broom.
+
+┣ She can adjust the size of the broom and keep a miniature spare broom in stock.
+
+┗ Essentially, she can change equipment by switching brooms freely.
+
+Magic High Boost is a passive skill that increases MAG by +100, simply making her stronger.
+
+Awakening Skill grants unlimited MP usage for 10 minutes and triples her base MAG. While its effects are straightforward, it's incredibly potent.
+
+┗ However, she can't summon additional familiars during this time, so caution is needed to prevent casualties.
+
+Regarding equipment, she mostly uses items acquired during PvP encounters.
+
+┗ While her damage reduction rate totals only 6%, this 6% can make a significant difference, so it shouldn't be underestimated.
+
+"Wouldn't it be lovely to give her my favorite outfit as a gift? I'd love to turn her into a dress-up doll, whether it's for a day, a week, or a lifetime! ♡"
+
+・Status
+
+【Name】07XB785Y Rena
+
+【Level】79
+
+【Attribute】Darkness Attribute, Demon Type, Medium
+
+【Gender】Female
+
+【Occupation】Magic Bullet Shooter
+
+【Karma Value】-600
+
+【HP】6,889
+
+【MP】14,228
+
+【BP】10
+
+【STR】4+80
+
+【AGI】8+160
+
+【TEC】320+100
+
+【VIT】4+85
+
+【MAG】4+160
+
+【MND】4+80
+
+【Skills】
+
+【Marksmanship】
+
+Piercing Shot [MP5%]
+
+Splash Shot [MP20%]
+
+Sniping Shot [MP15%]
+
+Quick Draw Shot [MP5%]
+
+Deadend Shot [MP40%]
+
+【Magic Bullet Shooter】
+
+Magic Bullet Creation [BP1]
+
+Magic Bullet Attribute Change [BP1]
+
+Magical Arts [Consumes no resources]
+
+Technician [Passive]
+
+Magical Arts [Passive]
+
+Critical Up [Passive]
+
+Weakness Exploit Enhancement [Passive]
+
+Idolization of Demons [Passive]
+
+【Awakening Skill】
+
+Shooting Requiem [BP Break]
+
+【Equipment】
+
+Both Hands: ★Magic Cannon Zamiel
+
+Reserve: ★★Miseri Cord +10
+
+Head: Sniping Goggles +5 [Avatar: Gothic Lolita Head Dress - Black & White Frill]
+
+Body 1: Sniper Suit +7 [Avatar: ★Gothic Lolita Vampire - Black & Navy]
+
+Body 2: Tight Innerwear - Black +7 [Avatar: White Tights]
+
+Feet: ★Dragon Enamel Long Boots +10 [AGI+40][Avatar: Lace-Up Thick Sole Boots - Black]
+
+Accessory [Finger]: ★Dragon Scale Ring [VIT+5][Halves Fire, Water, Wind, Earth Attribute Damage]
+
+Accessory [Arm]: ★★Temporal Pointer [Cool Reset][Critical Damage +50%]
+
+Accessory [Neck]: ★Red Dragon's Eye [AGI+40]
+
+Accessory [Other]: ★Darkness Pearl [Piercing Attribute Power +1.2x][Slashing Attribute Power Halved]
+
+A lucky girl who defeated the world-wandering boss monster [Little Red Dragon] by shooting it down and defeating it with fall damage.
+
+Originally a sniper using a giant crossbow.
+
+Reincarnated and immediately embraced Babylon-chan, proposing a contract. Part of the faction that loves Babylon-chan so much that it's troublesome.
+
+Named her favorite weapon, the magic cannon, "Zamiel," as soon as it was handed over.
+
+The spare weapon is a knife. Miseri Cord +10 has an 11% instant death rate on thrust attacks.
+
+With the effect of Magical Arts, it can perform direct magical attacks.
+
+Attack attributes are "Magic Type" and "Piercing Type." Not physical, so be cautious.
+
+Equipment mostly consists of items obtained from defeating Little Red Dragon.
+
+★Dragon Scale Ring halves damage from 4 attribute attacks.
+
+Even when combined, it doesn't reach 100%, resulting in a 75% reduction.
+
+Both physical and magical damage are halved.
+
+★Dragon Enamel Long Boots +10 provide [AGI+40] and a Damage Reduction Rate +10%.
+
+There are open slots available.
+
+★Red Dragon's Eye has only the effect of [AGI+40], but its effect is significant.
+
+There are open slots available.
+
+The cooldown reset of the ★★Temporal Pointer's ability to rewind time can be used every minute.
+
+It consumes no MP.
+
+Removing the avatar reveals an incredibly lewd appearance, so the avatar must never be removed, according to the person herself.
+
+Since all skills consume MP as a percentage, mana recovery potions are indispensable.
+
+The higher the consumed MP, the higher the power increases.
+
+Piercing Shot is a penetrating bullet that ignores a certain amount of defense.
+
+Fixed damage is 10. The power increases based on the ignored defense value.
+
+It has the attribute of causing equipment damage.
+
+Splash Shot fires a scatter shot at close range.
+
+It has the attribute of direct attack and can hit up to 5 times.
+
+Sniping Shot fires a powerful long-range bullet.
+
+It reliably hits the intended target, making it very easy to use.
+
+Quick Draw Shot is a low-power rapid-fire attack.
+
+It requires a sense of aim to hit the intended target.
+
+Dead End Shot has low power unless a critical hit occurs.
+
+If a critical hit occurs, it can deal nearly four times the damage of Sniping Shot at maximum.
+
+Bullet Creation is a skill to create magic bullets to load into Zamiel.
+
+The stock is limited to 10 rounds. Therefore, be careful as you can only shoot a maximum of 20 rounds per minute, which can lead to being cornered.
+
+Bullet Attribute Change allows the next bullet to be fired to be changed to one of the six attributes: fire, water, wind, earth, holy, or dark.
+
+Technician increases TEC by +100, simply making it strong.
+
+Magical Arts boosts all stats by 25% of TEC. Unfairly strong...
+
+MAG is increased by 50%. That's cheating...
+
+Critical Up increases both critical hit rate and critical hit damage.
+
+Critical rate +15%
+
+Critical damage +30%
+
+Weakness Enhancement increases damage by 1.5 times when hitting an attribute weakness.
+
+Awakening Skill eliminates the consumption of BP (Bullet Points) for 2 minutes.
+
+Critical hits are guaranteed during this time.
+
+BP recovers once every 20 seconds after becoming a Magic Bullet Shooter.
+
+"Ah... W-well, I-I don't hate this person, you know?! B-but, um, when they come at me with such open affection, I-I get flustered!!"
+
+That concludes the status of the five characters. Next, I will provide the status of the sub-character, with partial disclosure of their skills.
+
+Status:
+
+【Name】: LovesNapping
+
+【Level】: 35
+
+【Attribute】: Dark Attribute, Demon Type, Medium-sized
+
+【Gender】: Female
+
+【Occupation】: Destroyer of Destruction
+
+【Karma Value】: -500 (Extremely Wicked)
+
+【HP】: 9,990
+
+【MP】: 15
+
+【DP】: 5
+
+【STR】: ?
+
+【AGI】: ?
+
+【TEC】: ?
+
+【VIT】: ?
+
+【MAG】: ?
+
+【MND】: ?
+
+【Skills】
+
+【Fighting Techniques (Evil)】
+
+・Crash Knuckle
+
+・Bleeding Slash
+
+・Pierce
+
+・Mount Hammer
+
+・Deadly Combo 【Passive】
+
+【Dirty】
+
+・Super Poison Creation 【DP5】
+
+・Poison Coating 【DP1】
+
+・Poison Buster Bomb 【DP5】
+
+・Cowardice 【Passive】
+
+・Super Poison Resistance 【Passive】
+
+・Super Poison Consumption 【Passive】
+
+【Equipment】
+
+Right Hand: ★Double Serial Killer - Agito, the Slaughterer's Head
+
+Left Hand: None
+
+Head: Moon Circlet +7
+
+Body: ★Dragon Bone Armor +10【AGI+5】【Fire・Water・Wind・Earth Damage Reduction】
+
+Body 2: Tight Innerwear - Black +7
+
+Feet: High Leather Boots +7 【AGI+5】
+
+Accessories [Ring]: ?
+
+Accessories [Bracelet]: ?
+
+Accessories [Necklace]: ?
+
+Accessories [Others]: ★Hydra Tattoo 【Dark Attribute】【Demonization】【Super Poison Resistance】【Super Poison Consumption】
+
+・Fighting skills do not consume MP.
+
+・★Agito, the Slaughterer's Head was received from Rinne.
+
+┣ She is very fond of it because it's cute.
+
+┣ Slots 1 and 2 are filled with cards.
+
+┗ The inserted cards are two cards that increase damage against humanoid types by 1.2 times.
+
+・★Dragon Bone Armor was purchased from Lena.
+
+┣ Lena sold this due to her dislike for heavy armor.
+
+┣ Even when combined with Lena's ring, it only provides up to 75% resistance with double reduction.
+
+┗ The price was a whopping 35 million silver.
+
+・Super poison cannot be resisted or nullified by poison resistance or immunity.
+
+・Up to two poison bottles created by Super Poison Creation can be stocked.
+
+・Poison Coating lasts for 10 minutes and applies super poison to weapons.
+
+・Poison Buster Bomb consumes 2 poison bottles and an additional 5 DP to unleash a powerful technique.
+
+┗ This was what blew away the Golden Wind Guildhouse.
+
+・Details on stat allocation, equipment, and detailed explanations of skills will be revealed in the second part for your enjoyment.
+
+"True to expectations, a flashy killer, aren't you♡ I just love these over-the-top types♡"
+
+Status
+
+【Name】Baldy
+
+【Level】70
+
+【Attribute】Holy Attribute・Humanoid Type・Medium
+
+【Gender】Male
+
+【Occupation】Chef
+
+【Karma Value】+500 (Saint)
+
+【HP】33,550
+
+【MP】10
+
+【CP Cooking Points】5
+
+【STR】174
+
+【AGI】74
+
+【TEC】74
+
+【VIT】174
+
+【MAG】4
+
+【MND】304
+
+【Skills】
+
+【Chef's Killing Techniques】
+
+・Weapon Guard
+
+・Minced Meat! [Exclusive to Blunt Weapons]
+
+・Home Run with the Spatula! [Exclusive to Blunt Weapons]
+
+・Split in Half! [Exclusive to Slashing Weapons]
+
+・Reduced to Dust! [Exclusive to Slashing Weapons]
+
+【Cooking】
+
+・Gigantic Cuisine Lv1
+
+・Cooking (Bread) Lv4
+
+・Cooking (Noodles) Lv3
+
+・Cooking (Vegetables) Lv4
+
+・Cooking (Meat) Lv5
+
+・Cooking (Seafood) Lv10 (MAX)
+
+・Cooking (Desserts) Lv2
+
+Iron Chef [Passive]
+
+Muscular Arms [Passive]
+
+Resilient Body [Passive]
+
+Saint [Passive] [※ON/OFF]
+
+Inspirational Figure [Passive]
+
+【Equipment】
+
+Right Hand: ★Gigantic Skillet +10
+
+Left Hand: ★Cleaver +10
+
+Head: Chef's Hat +10 [Avatar: Slightly Dangerous]
+
+Body 1: Silver Thread Cooking Apron +10
+
+Body 2: Manly Boomerang Pants +10 [Avatar: Short-Sleeved Chef's Coat - Upper White, Lower Green]
+
+Feet: Chef's Shoes +10
+
+Accessories [Finger]: ?
+
+Accessories [Wrist]: ?
+
+Accessories [Neck]: ?
+
+Accessory [Other]: ?
+
+He's a man who, without realizing it, transitioned from being a warrior to a chef by cooking incessantly.
+
+He's got a skinhead. By choice.
+
+Stylish. Permanently hairless. Definitely not a natural occurrence.
+
+As you can see, his equipment is excessive. Excessive. Excessively excessive!
+
+How much money is this bald guy spending...?!
+
+He's also skilled in various attack techniques, capable of combat.
+
+By using large frying pans and knives every single day, he acquired the Muscular Arms skill.
+
+In addition to STR+100, he can wield two-handed weapons with one hand.
+
+Although his attack power drops to 90%, it's still plenty powerful.
+
+His Resilient Body skill has the same reasoning. Cooking is physically demanding!
+
+He acquired the Inspirational Figure skill by distributing meals in Lorelei, encouraging and saving many resident NPCs, giving them the courage to fight pirates again. The effect is an astonishing MND+300!
+
+Despite having a high Karma value and being recognized as a saint by the church, he himself is not a believer.
+
+Thanks to this, he gained the "Saint" status. The effect is granting the Holy attribute.
+
+He can freely switch between attributes, even to a neutral one.
+
+Detailed explanations of his equipment and skills will be revealed in part two.
+
+"This man's cooking looks so delicious... I want to try it all..."
+
+Eris and Rage will be introduced and featured next time. Stay tuned! Now, up to this point, we've included the stats of the 'super-strong upper echelon,' but some of you might have forgotten by now... Let's introduce Mr. Johnss, representing the average person.
+
+Name: Johnss
+
+Level: 20
+
+Attribute: None, Humanoid, Medium-sized
+
+Gender: Male
+
+Occupation: Swordsman
+
+Karma Value: -10
+
+HP: 387
+
+MP: 10
+
+Strength (STR): 24
+
+Agility (AGI): 24
+
+Technique (TEC): 24
+
+Vitality (VIT): 24+1
+
+Magic (MAG): 4
+
+Mind (MND): 4
+
+Skills:
+
+Swordsmanship
+
+Hard Slash
+
+Shieldmanship
+
+Guard
+
+Equipment:
+
+Right Hand: Long Sword +1
+
+Left Hand: Iron Shield
+
+Head: Iron Helmet
+
+Body 1: Iron Breastplate
+
+Body 2: Iron Leggings
+
+Foot: Iron Greaves
+
+Accessories:
+
+Finger: Iron Ring [VIT+0.5]
+
+Arm: Iron Bracelet [VIT+0.5]
+
+Neck: None
+
+Other: None
+
+He rented weapons and armor from Rena-chan, then sold them, and received them again, resulting in a Karma value deduction of -10.
+
+Actually, it was already at -2 before. The reason being further newbie PK actions.
+
+He approached Rinne early on to earn good karma behavior for beginners.
+
+Well, that's about it. No wonder he got knocked out by Donta in one hit. Let's hope for some growth from here on out... Seriously, don't borrow and then sell stuff...
+
+So, that concludes the character status introduction. While there may be many more characters appearing with piled-up settings in the future, the author will be careful and manage them well.

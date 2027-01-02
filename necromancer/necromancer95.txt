@@ -1,0 +1,893 @@
+Chapter 95: Interlude – Part Three Settings (Sub-Characters)  *With Illustrations
+
+Author's note: Now that the construction of Babylonix is finished, I've roughly written out the statuses of the sub-characters who have appeared so far (the members of the Stellavelce Suppression Battle). This chapter is an interlude, a settings collection. I hope it will be read by those who enjoy this sort of thing, in the spirit of "Oh~ so this is what their stats are like now~". There are also a few skills that were acquired off-screen and haven't been activated yet.
+
+!!!!!  Due to the nature of this chapter, it contains some mild spoilers  !!!!!
+
+Also, the contents of the statuses and skills were jotted down as rough notes by the author as the story progressed, so some formats differ and some displays are sloppy. Please bear with me on that. Also, some of the explanatory text is just playing around, so please bear with that too. It's a hobby.
+
+Illustration (By Mitemin)
+
+・Status
+
+[Name] LovesNapping
+
+[Level] 90
+
+[Attribute] Dark Attribute · Demon-type · Medium
+
+[Gender] Female
+
+[Class] Daughter of Hades, Hydra
+
+[Karma] -750
+
+[HP] 110,220
+
+[MP] 50
+
+[DP] 10
+
+[STR] 364
+
+[AGI] 8+355
+
+[TEC] 8
+
+[VIT] 8+270
+
+[MAG] 364+200
+
+[MND] 8
+
+[Skills]
+
+[Martial Arts (Evil)]
+
+・Crash Knuckle [Blunt · Thrust]
+
+・Bleeding Slash [Slash · Bleeding]
+
+・Pierce [Thrust · Ignores Defense]
+
+・Mount Hammer [Blunt · Restraint]
+
+・Deadly Combo [Passive]
+
+[Dirty]
+
+・Super Poison Creation [DP 5] [Stock: 4]
+
+・Super Acid Creation [DP 5] [Stock: 4]
+
+・Poison Coating [DP 1]
+
+・Deadly Poison Buster Bomb [DP 5]
+
+・Deadly Acid Buster Bomb [DP 5]
+
+・Mix Bomb [DP 5]
+
+・Coward [Passive]
+
+・Super Poison Resistance [Passive]
+
+・Super Acid Resistance [Passive]
+
+・Super Poison Drink [Passive]
+
+・Joy of Destruction [On status ailment success, 50% chance to recover 1 DP]
+
+・Demon God Worship: Super [Passive]
+
+[Equipment Skills]
+
+・Screw Attack [Martial Arts category]
+
+・Golden Barrier Shield [For 3 seconds, all damage becomes 1 and status ailments are nullified]
+
+[Equipment]
+
+Right hand: ★★Pakupaku Dragon +12
+
+Left hand: ★★Golden Left Hand [Golden Barrier Shield] [Golden Left Hand] [Gold Coin Pouch Appears!]
+
+Head: ★Dragonbone Circlet +10 [AGI+50]
+
+Body 1: ★Dragonbone Armor +10 [AGI+5] [Fire, Water, Wind and Earth damage halved]
+
+Body 2: ★Dragon Wing Membrane Leotard +10 [AGI+50]
+
+Feet: ★Dragonbone Greaves +10 [AGI+50]
+
+Accessory [Finger]: ★Slaughter Rotation · Abyssal Golden Ring
+
+Accessory [Arm]: ?
+
+Accessory [Neck]: ?
+
+Accessory [Other]: ★Hydra Tattoo [Dark Attribute Grant] [Demonification] [Super Poison Resistance] [Super Poison Drink]
+
+・Martial arts skills don't use MP
+
+・★Jaw of the Slaughterer was a gift from Rinne
+
+┣She finds it adorable and likes it a lot
+
+┣One or two empty slots had cards inserted
+
+┣The inserted cards are two [Damage to humanoid-types x1.2] cards
+
+┗She uses it for fighting people
+
+・★★Pakupaku Dragon +12 came from the Super Red Lizard
+
+┣Greatly increases the power of blunt, thrust and slash attacks
+
+┣It's a deformed Red Dragon hand puppet, and it's very cute
+
+┗That said, one little scratch from it means deadly poison, super poison, defense reduction from acid, bleeding... it's just brutal
+
+・★Dragonbone Armor was bought from Rena
+
+┗Rena disliked heavy armor, so she sold it off
+
+・The other pieces were obtained during the Dragon Subjugation Emergency.
+
+┣The set effect is damage cut +20% and blunt/thrust/slash damage +20%
+
+┗Combined with the armor's own performance, that's a 40% damage cut
+
+・Super poison can't be resisted with poison resistance or poison immunity
+
+・Poison bottles made with Super Poison Creation can be stocked up to 4
+
+・Poison Coating lasts 10 minutes. It applies super poison to the weapon
+
+・Deadly Poison Buster Bomb is a big move that consumes 2 poison bottles and also 5 DP
+
+┗The cause of the throne room turning into a scene of screaming chaos
+
+・Super poison contamination and super acid contamination eventually cause things like [Mental Collapse], which drains 10% of MP every second, [Defense Collapse], which drops your cut rate and defense to 0, and [Equipment Destruction]
+
+Illustration (By Mitemin)
+
+・Status
+
+[Name] Baldy
+
+[Level] 90
+
+[Attribute] Dark Attribute · Demon-type · Medium
+
+[Gender] Male
+
+[Class] Demon of Cooking
+
+[Karma] -800
+
+[HP] 99,120
+
+[MP] 25
+
+[CP Cooking Points] 10
+
+[STR] 97+200
+
+[AGI] 97
+
+[TEC] 97
+
+[VIT] 97+200
+
+[MAG] 8
+
+[MND] 8+300
+
+[Skills]
+
+[Chef's Killing Arts]
+
+・Weapon Guard
+
+・Mince! [Blunt weapons only]
+
+・Spatula Home Run! [Blunt weapons only]
+
+・Split in Two! [Slash weapons only]
+
+・Chop Finely! [Slash weapons only]
+
+[Cooking]
+
+・Giant-Sized Cooking Lv3
+
+・Cooking (Bread) Lv5
+
+・Cooking (Noodles) Lv5
+
+・Cooking (Vegetables) Lv6
+
+・Cooking (Meat) Lv10 (MAX)
+
+・Cooking (Seafood) Lv10 (MAX)
+
+・Cooking (Dessert) Lv6
+
+・Demon of Cooking [Passive]
+
+・Iron Arm [Passive: STR+200]
+
+・Sturdy Body [Passive: VIT+200]
+
+・Demonification [Passive] [*ON/OFF]
+
+・One Who Gives Courage [Passive]
+
+・Demon God Worship: Super
+
+・Reaper Worship: Super
+
+・Underworld God Worship: Highest
+
+[Awakening Skill]
+
+・I'll Cook for You! [CP Break]
+
+[Equipment]
+
+Right hand: ★Gigantix Skillet +10
+
+Left hand: ★★Zantetsu Sword +12 [Metal Armor · Machine Special Effect]
+
+Head: ★Stylish Chef's Hat +10 [Avatar: Ride-On Yabaika]
+
+Body 1: ★Stylish Cooking Apron +10
+
+Body 2: ★Stylish Manly Boomerang Briefs +10 [Avatar: Short-Sleeved Chef's Coat · White Top, Green Bottom]
+
+Feet: ★Stylish Chef's Shoes +10
+
+Accessory [Finger]: ?
+
+Accessory [Arm]: ?
+
+Accessory [Neck]: ?
+
+Accessory [Other]: ★Dark Earrings [Physical Resistance +10%]
+
+・A man who kept cooking nonstop and somehow ended up going from Warrior to Chef
+
+・Skinhead
+
+┣By choice
+
+┣Stylish
+
+┣Permanent hair removal
+
+┗Definitely not natural attrition
+
+・As you can see, his equipment is excessive. Excessive. A storm of excess
+
+┣Just how much money did this baldy spend...?!
+
+┣For the equipment, he got cozy with Olivie, the Calamity Arachne, and had her embroider a Stylish Squid-chan on it. That alone raised it all the way to Legendary...!?
+
+┣The set effect is damage cut +20% and blunt/thrust/slash damage +20%
+
+┗Combined with the armor's own performance, that's a 35% damage cut
+
+・He has a wide variety of attack skills, so he can fight too
+
+・By using a huge frying pan and kitchen knife day after day, he acquired the Iron Arm skill
+
+┣Besides STR+200, it lets him wield two-handed weapons in one hand
+
+┗And the attack power stays at 100%!
+
+・Sturdy Body is for the same reason. Cooking is physical labor, after all!
+
+・One Who Gives Courage was acquired by handing out meals in Lorelei, encouraging and saving many resident NPCs, and giving them the courage to fight the pirates again. The effect is an astonishing MND+300!
+
+・His karma value flipped, and he became a demon instead
+
+┣Thanks to that he gained [Demonification]. The effect is Dark attribute grant
+
+┗The granted state can be switched freely, so he can also be non-attribute
+
+・In fact, Tistis-chan is totally his type. He worships her like crazy. He's sly, that one.
+
+Illustration (By Mitemin)
+
+・Status
+
+[Name] Eris Margaret
+
+[Level] 90
+
+[Attribute] Dark Attribute · Demon-type · Medium
+
+[Gender] Female
+
+[Class] Nightmare
+
+[Karma] -800
+
+[HP] 77,010
+
+[MP] 55,360
+
+[DP Dancing Points] 10
+
+[STR] 8
+
+[AGI] 97+200
+
+[TEC] 97+200
+
+[VIT] 97
+
+[MAG] 97
+
+[MND] 8
+
+[Skills]
+
+[Moonlit Dancer]
+
+・Passionate Tarantella [Exhilaration]
+
+・Elegant Pavane [HP/MP Recovery]
+
+・？？？？？
+
+・？？？？？
+
+・？？？？？
+
+・Nightmare Loop [Passive: Keeps dance skills activating through an illusion]
+
+・Demon God Worship: Great [Passive]
+
+・Reaper Worship: Highest [Passive]
+
+・Underworld God Worship [Passive]
+
+[Snake Swordsmanship]
+
+・？？？？？
+
+・？？？？？
+
+・？？？？？
+
+・Ecstasy [The more status ailments applied, the higher the damage]
+
+・Technician [AGI/TEC+200]
+
+[Awakening Skill]
+
+・Don't Forget Me [DP Break]
+
+[Equipment]
+
+Right hand: ★Calsam's Silver +10
+
+Left hand: ★Unstoppable Slaughter
+
+Head: ★★Dancer's Veil +10
+
+Body 1: ★★Dancer's Outfit +12
+
+Body 2: ★★Dancer's Secret +10
+
+Feet: ★★Dancer's Sandals +10
+
+Accessory [Finger]: ?
+
+Accessory [Arm]: ?
+
+Accessory [Neck]: ?
+
+Accessory [Other]: ?
+
+・When she saw Reaper Karen-sama, she apparently felt something like love
+
+・Thanks to Nightmare Loop, she can hand off to an illusion while a dance skill is active, leaving the real her free to act separately
+
+・Her armor is a product of the Dragon Subjugation Emergency. She cried through the enhancing
+
+Illustration (By Mitemin)
+
+・Status
+
+[Name] Rage
+
+[Level] 90
+
+[Attribute] Dark Attribute · Demon-type · Medium
+
+[Gender] Male
+
+[Class] Yaksha
+
+[Karma] -800
+
+[HP] 77,010
+
+[MP] 55,360
+
+[Seals] 10
+
+[STR] 97
+
+[AGI] 97
+
+[TEC] 97+200
+
+[VIT] 97+100
+
+[MAG] 8
+
+[MND] 8
+
+[Skills]
+
+[Sword Master]
+
+・Cleave [MP 5%] [Slash]
+
+・Piercing Fang Flash [MP 10%] [Thrust]
+
+・One Sword Bisection [MP 10%] [Slash]
+
+・True Circular Slash [MP 10%] [Slash · Area]
+
+・Sword Master [AGI+100, TEC+200]
+
+[Yaksha]
+
+・Heaven-Earth-Overturning [Seals 1] [Empowers the next attack skill activated]
+
+・Meteor [Seals 1] [High-speed movement]
+
+・Demon God Worship: Great [Passive]
+
+・Reaper Worship: Great [Passive]
+
+・Underworld God Worship: Highest [Passive]
+
+・Demon Gate [Sword storage]
+
+・Demon Transformation [Stats x2 · HP gradually decreases]
+
+[Equipment Skills]
+
+・Extinguish Fire [Removes Fire attribute from the weapon]
+
+・Ignite Fire [Grants Fire attribute to the weapon]
+
+[Awakening Skill]
+
+・War Demon Style Ultimate Technique [DP Break]
+
+・Lightning Slash [Super damage · Slash]
+
+[Equipment]
+
+Both hands: ★★Red Dragon Ichimonji +14
+
+Demon Gate: ★Whale Eater +10
+
+Head: ★★War Demon's Headband +10
+
+Body 1: ★★War Demon's Armor +12
+
+Body 2: ★★War Demon's Chainmail +10
+
+Feet: ★★War Demon's Greaves +10
+
+Accessory [Finger]: ★Black Iron Ring [Physical Resistance -15%] [Physical Attack +10%]
+
+Accessory [Arm]: ?
+
+Accessory [Neck]: ?
+
+Accessory [Other]: ★Demon Mask [Demon Transformation] [Demon Gate]
+
+・Holder of this story's highest single-hit damage. Tsukune☆-chan holds the highest for consecutive hits
+
+・Still gives the impression of being no more than a downgraded Chiyo-chan, but the single blow of his awakening skill has a certain romance
+
+・Red Dragon Ichimonji grants Fire attribute. It can also be switched to non-attribute
+
+・After firing off the awakening skill he goes listless. Apparently all his stats drop to 1/20
+
+・Status
+
+[Name] Aka
+
+[Level] 90
+
+[Attribute] Non-Attribute · Human-type · Medium
+
+[Gender] Male
+
+[Class] Heavy Shooter
+
+[Karma] -350
+
+[HP] 43,001
+
+[MP] 66,360
+
+[BP] 10
+
+[STR] 8+100
+
+[AGI] 8+100
+
+[TEC] 200+250
+
+[VIT] 64
+
+[MAG] 108+250
+
+[MND] 8
+
+[Skills]
+
+[Heavy Shooter]
+
+・Heavy Weapon Mastery [Passive: STR+100]
+
+・Straight Shoot [BP 1] [Blunt]
+
+・Curve Shoot [BP 1] [Blunt]
+
+・Cluster Shoot [BP 2] [Blunt]
+
+・Mine Shoot [BP 2] [Blunt]
+
+・Specialist [AGI+100, TEC+100, MAG+100]
+
+・Lock-On [Passive: Fired shells home in slightly]
+
+・Elemental Charge [BP 1] [Changes the shell's attribute]
+
+・Shell Creation [MP 50%]
+
+・Hunter's Gaze [Passive: TEC+100]
+
+・Demon God Worship [Passive]
+
+・Reaper Worship [Passive]
+
+・Underworld God Worship: Highest [Passive]
+
+・Quick Swap [Passive: Instantly switch with reserve equipment]
+
+[Equipment Skills]
+
+・Fire, Mo-ray! [Fires a moray eel-shaped shell]
+
+・Dogoon! [Fires a dragon-shaped shell]
+
+[Awakening Skill]
+
+・Gigantic Shoot [BP Break]
+
+[Equipment]
+
+Both hands: ★★Dogoon Bazooka +11
+
+Reserve: ★Serial Killer · Fire, Mo-ray! +10
+
+Head: ★★Magic Cannon Heavy Infantry Helm +10
+
+Body 1: ★★Magic Cannon Heavy Infantry Armor +12
+
+Body 2: ★★Magic Cannon Heavy Infantry Underarmor +10
+
+Feet: ★★Magic Cannon Heavy Infantry Greaves +10
+
+Accessory [Finger]: ?
+
+Accessory [Arm]: ?
+
+Accessory [Neck]: ?
+
+Accessory [Other]: ?
+
+・The Dogoon Bazooka was obtained in the Dragon Subjugation Emergency
+
+┣Little dragon-shaped shells fly out
+
+┗Fast shell speed and good aim. The blast spreads wide too. Simply strong
+
+・Surprisingly, it references both shooting and magic damage, so if you want to raise its power, you have to raise TEC and MAG
+
+・As you can see from Shell Creation, the drain is pretty brutal. BP is also tight, so think carefully about when to fire
+
+・Team Tis-sama
+
+・Status
+
+[Name] Mitchell
+
+[Level] 90
+
+[Attribute] Non-Attribute · Human-type · Medium
+
+[Gender] Female
+
+[Class] Enchantress
+
+[Karma] -750
+
+[HP] 32,001
+
+[MP] 88,990
+
+[EP] 10
+
+[STR] 8
+
+[AGI] 8
+
+[TEC] 8
+
+[VIT] 98+150
+
+[MAG] 188+250
+
+[MND] 98+150
+
+[Skills]
+
+[Forbidden Spells]
+
+・Forbidden Curse [EP 1] [STR/MAG stats rise by a multiple of your level, attack multiplier x1.3, HP decreases 0.3% per second]
+
+・Attack Enchant [EP 1] [Fire, Water, Wind, Earth, Dark]
+
+・Aura Enchant [EP 1] [Fire, Water, Wind, Earth, Dark]
+
+・Dark Aspiration [EP 2] [Restores 50% of HP]
+
+・？？？？？
+
+・Stone Wall [MP 20%]
+
+・Brilliant Mind [Passive: MAG+250, MND+150]
+
+・Demon God Worship: Highest [Passive]
+
+・Reaper Worship: Super [Passive]
+
+・Underworld God Worship: Super [Passive]
+
+[Equipment Skills]
+
+・Enemy Search
+
+・Item Search
+
+・Item Vacuum
+
+・Destroy Hurricane Cleaner [On direct hit, removes nearly all active status effects]
+
+[Awakening Skill]
+
+・Forbidden Curse Prohibition – Word Breaker [EP Break]
+
+┣Target: [Self]
+
+┗Target: [You]
+
+[Equipment]
+
+Both hands: ★★Shark & Destroy! Shark-san-shaped Hurricane Cleaner!
+
+Reserve: None
+
+Head: ★★Sorcerer's Veil +10
+
+Body 1: ★★Sorcerer's Robe +12
+
+Body 2: ★★Sorcerer's ◆◆ +10
+
+Feet: ★★Sorcerer's Heels +10
+
+Accessory [Finger]: ?
+
+Accessory [Arm]: ?
+
+Accessory [Neck]: ?
+
+Accessory [Other]: ?
+
+・A class specialized in buffs and debuffs, at the cost of dead attack performance
+
+┗It even has healing skills, so it's strong
+
+・She truly has no means of attack herself, so if she's relentlessly targeted she dies easily
+
+┗She has plenty of defensive options
+
+・Has an extraordinary relationship with Aka-san
+
+・Team Babylon-chan
+
+Illustration (By Mitemin)
+
+・Status
+
+[Name] Tsukune☆
+
+[Level] 90
+
+[Attribute] Boss Attribute · Dark Attribute · Demon-type · Small
+
+[Gender] Female
+
+[Class] Overkill
+
+[Karma] -900
+
+[HP] 99,555+100,000
+
+[MP] 20
+
+[KP] 20
+
+[STR] 127+550
+
+[AGI] 126+270
+
+[TEC] 8
+
+[VIT] 126+270
+
+[MAG] 8
+
+[MND] 8-800
+
+[Skills]
+
+[Overkill]
+
+・Full Swing [KP 1] [Blunt · Knockback]
+
+・Full Buster [KP 1] [Slash · Blunt]
+
+・Flatten! [KP 1] [Blunt · Ignores Defense]
+
+・Charge [KP 1] [Blunt · Thrust · Stun Grant]
+
+・Great Wheel [KP 1] [Slash · Area]
+
+・Genocide Step [Evasion]
+
+・Fighting Instinct [When Exhilaration, Rage, Pleasure or Madness rises, recover 2 KP]
+
+・Raging Brute Strength [Passive: STR+400]
+
+・Pleasure-Seeking Agility [Passive: AGI rises]
+
+・Exhilarating Body [Passive: VIT rises]
+
+・Mind Stained with Madness [Passive: MND-800]
+
+・Demon God Worship: Highest [Passive]
+
+・Reaper Worship: Super [Passive]
+
+・Underworld God Worship: Super [Passive]
+
+・★Overkill!!! [Damage dealt and taken x2] [Exhilaration rises as combat continues] [Rage rises as combat continues] [Pleasure rises as combat continues] [Madness rises as combat continues] [Any 2 types]
+
+・Genocide☆Overkill!!! [When conditions are met: stats x3 · all skills enhanced · final attack power x5 · Aura 9,000 · Penetrate 90]
+
+[Enhanced Skills]
+
+・★Earthquake [Various incapacitating status ailments]
+
+・★Become a Mess!!! [Slash · Blunt · Ignores Defense · Super damage]
+
+・★Blast to the Moon!!! [Blunt · Ignores Defense · Super knockback · Super damage]
+
+・★Charge!!! [Blunt · Thrust · Ignores Defense · Super damage]
+
+・★This Is Hell's First Street!!! [All · Ignores Defense · Extreme damage] [KP 5]
+
+・★Genocide Step [Evasion]
+
+[Awakening Skill]
+
+・Maximum☆Overkill!!! [KP Break]
+
+・★Overkill Climax! [After activation: Overflow, all stats 1, HP/MP 1]
+
+[Equipment]
+
+Both hands: ★★Concentrated Orichalcum Axe +11
+
+None:
+
+Head: ★★Berserker's Helm +10
+
+Body 1: ★★Berserker's Armor +12
+
+Body 2: ★★Berserker's Charm +10
+
+Feet: ★★Berserker's Greaves +10
+
+Special Avatar: [★Dark Idol Cosplay Set]
+
+Accessory [Finger]: ★★Berserker's Keepsake · of That Guy [Damage taken -30%] [Boss Attribute Grant]
+
+Accessory [Arm]: ★★Mammoth · Berserker Gauntlets [HP+50,000] [Dark Attribute Grant]
+
+Accessory [Neck]: ★★Anti-Banish · Berserker Dog Tags [Demonification] [Banish-type immunity]
+
+Accessory [Other]: ★★Berserker Tattoo · Doppel [Strengthens the effect of the equipment this card is inserted into] [Attack power +40%] [Damage taken +40%]
+
+[★★★Berserker Full Set] (Ultimate · 8 pieces)
+
+┣Base attack power +4,000
+
+┣Slash/thrust/blunt attribute attack power +70%
+
+┣Damage cut rate 10% +25%
+
+┣Damage taken +20%
+
+┣HP +50,000
+
+┣HP recovery +100%
+
+┣STR +150
+
+┣Incapacitating status ailment immunity
+
+┣Endure 10 seconds
+
+┗Always in [Language Comprehension] state
+
+・In the end, only the equipment's damage cut rate of 10+25% applies
+
+・When Overkill activates, attack power is x2 and damage taken is x2, so in the end, Mr. Cut Rate isn't breathing
+
+・In theory, her final attack power is when Maximum☆Overkill is activated with [Exhilaration] and [Madness] active
+
+┣Maxi attack power +1000% + Exhilaration +200% + Madness 250% + weapon and armor slash/thrust/blunt +100% * final x5 = 7,750%, attack power x77.5!
+
+┣No wonder it hit for 21M damage. But it only lasts 10 seconds
+
+┗Its flaw is that defense is paper-thin, period. If she gets hit she dies; the 200k HP is for show
+
+・Of That Guy...!?
+
+┗Apparently she hit it from the Special Card Binder...
+
+・Berserker Full Set
+
+┣Without this, you can't communicate with Tsukune-chan in battle. Seriously
+
+┗Bought during the Dragon Subjugation Emergency. Apparently it was super expensive
+
+・Loli with big boobs! She's only in the 140s in height, but her chest armor is thick
+
+┣She changed her avatar because it matched what she was wearing when she crashed the Stellavelce fight
+
+┣She casually pulled and got the cosplay set, which left her trembling in fear
+
+┗Ever since wearing it, she's gotten a bit brighter, maybe... possibly...
+
+・She loves Babylon-chan, loves her, love-of-loves. She likes the other gods too
+
+┣The first thing she killed when the game started was the guide angel. She held back at avatar creation
+
+┗If only she'd decided sooner... if only she hadn't held back...

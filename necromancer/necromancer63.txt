@@ -1,0 +1,395 @@
+Chapter 63: Ocean Abyss Dungeon - 11 ~ This Is Terrible ~
+
+◆ Ocean Abyss Dungeon Boss Area ◆
+
+"The external armor of the Hell Whale (Lv,????) of the Hellbound Undersea Whale Train, has been completely destroyed."
+
+"The propulsion mechanism of the Hell Whale (Lv,????) of the Hellbound Undersea Whale Train, has been completely destroyed."
+
+"Due to Lorelei's [Destruction of Lament], serious damage has occurred to the internal devices of the Hell Whale (Lv,????) of the Hellbound Undersea Whale Train. The self-destruct system has been destroyed."
+
+"The self-regeneration system of the Hell Whale (Lv,????) of the Hellbound Undersea Whale Train, has been destroyed."
+
+"The Hell Whale (Lv,????) of the Hellbound Undersea Whale Train, is now completely incapacitated."
+
+Wow, they've really torn it apart spectacularly... I said we'd strip it bare and bash it up, but they've actually completely destroyed it. They're going at it with all their might, even for Don who's exhausted.
+
+DPS, which essentially means damage per second, is led by Inesan in instantaneous terms. Following the command to attack, she's unleashing over 400k damage at its peak. Although there's a bit of a gap before her second attack, it's truly instantaneous.
+
+As for DPM, which is damage per minute, it's all Chiyo-chan. She's consistently dishing out over 80k damage per second, resulting in over 5M damage per minute. Chiyo-chan is the reason the external armor got completely slashed up...
+
+Oniichan is pulling off some interesting feats. While Chiyo-chan's transformed into a fox spirit, he's continuously restoring her dwindling HP with Dark Aspiration, black, sparkling splashes of light. It's absurdly recovering half of her ridiculous 210k HP that shot up due to his level-up, meaning she's getting 105k healed... However, it consumes 25% of Oniichan's own unique SP, Soul Points, causing him to enter a "Soul Exhaustion" state if used frequently, which stops his functions until a complete recovery. These two have such a weirdly good compatibility; it's quite amusing...
+
+Laura-chan replenishes her MP while singing, so if she starts singing again right after finishing, she can keep attacking at around 50k damage per second indefinitely. I wonder if using both performance and vocal skills together would drain her MP? Although, if allies are within range, it becomes an issue because they'll get caught up in it... She's strong, but still...
+
+Pers-chan, in her Demonic Greatsword Mode, punches out about 30k damage per second if she keeps slashing away! At the point where each regular attack does about 10k, I think that's pretty dangerous, but our team members seem to think it looks normal! Yet, if she's not only able to nullify attacks until she's hit 10 times and has a barrier that nullifies abnormal conditions, and her attack power is monstrously high, that alone would be a major issue.
+
+By the way, Lia-chan is sitting on a large rock with me, watching the spectacle. Why, you ask? It's because there's no effective way to hit this giant thing, yes. If Lia-chan uses WP Break and activates her Awakening Skill, she can unleash magic for 10 minutes straight, but it takes one minute to prepare, and summoning familiars is not possible due to returning them, plus it involves dragging allies, so she's waiting. Fire magic can't be used here, water magic doesn't work on this thing, and wind magic is ineffective... Best to stay quiet. We should save her Awakening for when we burn down Kashpa's palace.
+
+"Princess Chiyo has released [Scarlet Shadow Lady]. [★★ Scarlet Shadow Lady +4] has been sheathed."
+
+Ah, Chiyo-chan, I see, I see. So if she uses that sword instead of her usual mystic sword, her attack power drops. Even so, even if it doesn't go up to the point where it ignores the resistance of Slash Thrust +100%, it's quite dangerous with that sword.
+
+Now, the whale train is really falling apart, but it's still not dead? I'm staring at the battle log's damage counter, and it looks like it's already over 20 million total damage. That's enough to make a cup ramen. Quite something...
+
+"H-E-L-P...... X< H-E-L-P...... X<"
+
+"But still, why didn't it come out like this from the beginning? I think our side is overwhelmingly stronger, don't you?"
+
+"Ah... Maybe that very front part isn't meant for people to ride? Now that we can see inside after the armor came off, we can tell the insides got crushed, right? Maybe there was a flaw where people inside would get crushed in this mode?"
+
+"Wasn't it the Hellbound Undersea Whale Train, Hell Whale (Lv,????)...? 'Hellbound' as in, that kind of... thing, right?"
+
+"The people riding it are probably headed straight to hell."
+
+"What a tremendous defect..."
+
+Originally, Dogel was supposed to ride this to Natalia's sea country, but it was forcefully converted into a submarine, or did they retroactively add this side's performance for combat use? Either way, due to one of these retrofitted functions, the control seat got crushed into a mess of equipment. People riding on it would get crushed to death during transformation. I see, with a death like that, the name 'Hellbound' makes sense...
+
+"We slashed and slashed, dropped a kingdom, we really went all out after a long time, didn't we, Princess?"
+
+"Tornado! Please don't call me that by that name! It's Chiyo, Chiyo! Chii-yo!!!"
+
+"Yeah, yeah, Princess Chiyo is such a cute name, isn't it? By the way, where exactly do we have to hit it to break it?"
+
+"Well, I was trying not to break that one thing... I think it's the shiny, flashing heart-shaped thing..."
+
+"m9(^Д^)"
+
+"Frioniel activates [Full Buster], dealing 44,400 damage to the heart core of the Hellbound Undersea Whale Train, Hell Whale (Lv,????) (Lv,????), and defeats it. Experience gained: 60,000,000"
+
+"Frioniel has reached level 85. Congratulations!"
+
+"Perseus has reached level 85. Let's celebrate!"
+
+"Aurelia has reached level 55"
+
+"Frioniel has reached level 30"
+
+"Princess Chiyo has reached level 30"
+
+"Tornado has reached level 50. Level cap reached! Time to evolve!"
+
+"Lorelei has reached level 30"
+
+"Hellbound Undersea Whale Train, Hell Whale (Lv,????) (Lv, 272) has been defeated! MVP is Princess Chiyo. MVP reward: [? Cannon]"
+
+A weapon...!? A cannon, you say...!!? Without even appraising it, I'm sure it's definitely that! It must be the one attached to this thing! It's been a while since we had something so obvious even without appraisal!!
+
+"Cleared Hell Mode of Ocean Abyss Dungeon. Recording the achievement... Please wait a moment..."
+
+"Hell Mode."
+
+"Indeed, it truly lived up to its name in difficulty..."
+
+"Information on Hellbound Undersea Whale Train, Hell Whale (Lv,????) (Lv, 272) has been registered in the Monster Encyclopedia"
+
+"Information on True Slayer (Lv, 321) has been registered in the Monster Encyclopedia"
+
+"Information on True Annihilator (Lv, 444) has been registered in the Monster Encyclopedia"
+
+"You do not have naming rights for newly registered monsters"
+
+So we can't give them any names... Probably because they're completely unique monsters, huh...? Well, the name doesn't really matter. More importantly, I kinda want to see these guys' abilities! I've checked parts of the Monster Encyclopedia from time to time, but this might be the first time I've really examined it. Let's see...
+
+[Hellbound Undersea Whale Train, Hell Whale (Lv,????) (Lv, 272)]  (Boss Attribute, Non-Attribute, Machine Type, Super Large) Heart Core  [HP 100,000]
+
+Interfering with the Heat Exhaust Mode causes thermal runaway errors, transforming it into a forbidden combat form with Thermal Runaway Mode
+
+Armor and various equipment have independent HP that does not reflect damage to the main body
+
+No weakness attributes exist
+
+Prioritizes attacking airborne enemies
+
+Transitions to Counterattack Mode upon detecting high damage
+
+Ground-to-Air Hellish Homing Missiles count: 1,000 rounds
+
+Moray Bazooka rounds: 500
+
+Shark Fin Laser can be fired every 20 seconds
+
+Wandering Octopus Mines count: 500 rounds
+
+Small Fish Gatling rounds: 10,000 rounds
+
+Transitions to Body Slam Mode upon expending all rounds
+
+Transitions to Self-Destruct Mode when overall HP drops below 10%
+
+Basic experience points: 50,000,000
+
+* *
+
+[True Slayer (Lv, 321)]  (Boss Attribute, Water Attribute, Demon Type, Large)
+
+HP 1,230,000
+
+Appears upon detecting super large high-speed moving objects
+
+Damage Cut 100,000 (Reduces damage of 100k or less to 1)
+
+Weakness: Holy and Wind attributes (2x damage)
+
+Nullifies: Fire, Earth, Dark attributes
+
+Absorbs: Water attribute
+
+Prioritizes attacking high-speed moving enemies
+
+Changes target to enemies that deal large damage
+
+Does not use certain skills when allies are nearby
+
+Death Screw Attack: Compound close-range physical attack with Slash and Thrust attributes, with suction effect
+
+Death Hurricane Attack: Compound close-range physical attack with Slash, Thrust, and Strike attributes, includes instant death judgment
+
+Spinning Tail Whip: Close-range physical attack with Strike attribute, reduces defense effect
+
+Crunching Bite: Compound close-range physical attack with Slash and Thrust attributes, includes instant death judgment
+
+Basic experience points: 9,999,999
+
+* *
+
+[True Annihilator (Lv, 444)]  (Boss Attribute, Dark Attribute, Demon Type, Large)
+
+HP 1,666,666
+
+Appears upon detecting super large high-speed moving objects
+
+Maximum Damage Cut (Reduces damage to 1 except for weak points)
+
+Weak point: Core inside the mouth
+
+Mild Weakness: Psychic attribute (1.5x damage)
+
+Weakness: Holy attribute (4x damage)
+
+Nullifies: Fire, Water, Wind, Earth, Dark, Undead attributes
+
+Prioritizes attacking high-speed moving enemies
+
+Changes target to enemies attacking its weak points
+
+・Carnage Blaster can be fired every 20 seconds
+
+┗ Compound long-range physical attack of neutral and thrust attributes, compound magic attack, instant death, petrification, severe poison, bleeding judgment
+
+・Shadow Lancer can be activated every 10 seconds
+
+┗ Compound magic of darkness and thrust attributes, curse judgment
+
+・Overkill Tackle is a close-range physical attack of strike attribute, stun, faint, instant death judgment
+
+・Weak jaw strength
+
+・Basic experience points are 44,444,444
+
+"You managed to defeat something like this...? But I guess I should have expected it. Each of them had priorities in who they targeted. Yeah, it makes sense, otherwise there'd be no way to beat such ridiculously strong bosses... If someone could solo this, they'd practically be a superhuman. They'd have mastered this game completely."
+
+"And yeah, it was definitely a mistake to try to calm it down with Lorelei's Requiem. But the timing was just unbelievably bad... Maybe calming it during the heat exhaust mode prevented it from venting heat properly, leading to overheating and transitioning into a combat mode that was supposed to be forbidden..."
+
+"Congratulations! You have cleared the Ocean Abyss Dungeon's HELL Mode!"
+
+"Confirmed defeat of True Slayer Bonus added!"
+
+"Confirmed defeat of True Annihilator. Bonus added!"
+
+"Confirmed complete dismantling of the Hell Whale Undersea Train. Bonus added!"
+
+"No bonus added for clearing with 8 party members."
+
+"Boss defeat rewards have appeared! You can choose up to 4 treasure chests!"
+
+"Rinne-san, this is serious!"
+
+"Uh, uh, uh..."
+
+"Ah, thank you everyone. Thanks to all of you, we managed to clear HELL Mode... But there's a problem. Pers-chan is holding her head in a mix of joy and sadness. I'm with you, Pers-chan. What should we do about this..."
+
+"There are six jewel chests, but we can only choose four!!!? This is outrageous!"
+
+"What's that red one over there?"
+
+"Oh... That's probably the box with fish sausages in it."
+
+"Food, you say! But food in a treasure chest in a place like this..."
+
+Six jewel chests, two red chests, and two gold... I have no intention of opening the gold ones, so even if I open the jewel ones, ohhh... I can't take two home!? That's just not fair...
+
+"It's because someone's stingy about only being able to pick four. It's still four you can choose! If you think about it, you should feel pretty lucky it wasn't just one originally, right?"
+
+"You're too positive, big sis!"
+
+"Some pirates would rather toss their treasure into the sea than let it be taken, so thinking about it, you might feel like you've lost out even though you technically gained something. I've decided to start thinking in terms of what might still be left."
+
+"I like the ones that shine all over with a big glitter!"
+
+"I think that's good too. It seems to shine brighter than the others!"
+
+Big sis's incredibly positive attitude... could it be from her experiences during the pirate era? Lorelei-chan seems to be plagued by bad luck in various ways, and big sis, whose pirate intuition kicks in, insists that one of the boxes she's chosen is the right one. I wonder if that'll be okay...
+
+"Which one do you think is good, Mr. Monster?"
+
+"m9(^Д^)"
+
+"Isn't it just the one closest to you!"
+
+"Σ(´∀｀；)"
+
+"Rinne, this one seems good!"
+
+The other pair has also decided. It seems like they're going with the one closest to them just because it's nearby! I can understand that feeling of wanting to choose something that's right in front of you...
+
+"Pers-chan, what are you going to do?"
+
+"Let's go with those two over there! Lia-chan, could you choose one?"
+
+"Huh... um, um... then, that one farthest over there!"
+
+"Then let's go with that one too! Lia-chan, you should open that one!"
+
+"Eh!? Y-yes!"
+
+So, the third one was decided because Lia-chan chose the one farthest away. Now, for the remaining one, Pers-chan and I will decide together... If Donta were here, he would definitely choose the red one. I remember clearly that it contained food last time.
+
+"Pers-chan, which one will you choose?"
+
+"Rinne-san, then... shall we just point at one together?"
+
+"Sounds good. Alright, here we go... on the count of three!"
+
+"Ah! That one!"
+
+"That's the one... Oh, we picked the same one!"
+
+"We picked the same one!! I'm so happy!!!"
+
+"Ugh!? Pers-chan, that hurts...!?"
+
+"Received 1 damage from Perseus."
+
+"Ah, aahh!! I-I'm sorry!?"
+
+Pers-chan and I both picked the same treasure chest, and I'm happy too, but please stop clinging so tightly that my bones creak! I didn't expect it to hurt me like this! It's nice, but please don't do it next time, or I might die!
+
+"Phew... Alright, shall we open ours first?"
+
+"That sounds good! We should open ours first to collect it, right?"
+
+"Then..."
+
+"Wow...!"
+
+"Ta-da! (This is it!)"
+
+First, let's open the chest we picked in the middle. Now, let's see what's inside~...!
+
+"Obtained [? Axe]."
+
+"Obtained [? Sword (Rainbow)]."
+
+"Obtained 2 [Proof of Conqueror]."
+
+"Oh, that's disappointing!!"
+
+"It doesn't seem quite right...!?"
+
+Well, there's a rainbow in there, so it shouldn't be disappointing, but it is!! Compared to the chest that once lined up with a bunch of equipment, this one is quite disappointing, isn't it!? No, no, maybe ours just happened to be disappointing...! Next, let's bet on Lia-chan's, Lia-chan's!
+
+"Lia-chan's will be good! Ta-da and make it happen!"
+
+"Please do your best!! Please avenge us!?"
+
+"Yes! Ta-daaa...!"
+
+Lia-chan's bashful ta-da was a delight! When you think calmly, what are we letting a royal do? But she's cute, so it can't be helped! Okay, so!!! The contents are—
+
+"Obtained [? Book (Rainbow)]."
+
+"Obtained [? Part]."
+
+"Obtained [? Part]."
+
+"Obtained [? Part]."
+
+"Obtained [? Part (Rainbow)]."
+
+This isn't a toolbox...!! It's supposed to be a treasure chest, but this is... Oh...! No, it's not Lia-chan's fault. It's the developers who set up such chests who are at fault. Wait, hold on? Actually, it is Lia-chan's fault after all.
+
+"Haauuu..."
+
+"Lia-chan isn't at fault, you know!"
+
+"It's Lia-chan's fault."
+
+"Hey! I'm not trying to suck it in!! Lia-chan isn't at fault!"
+
+"Kku, I was thinking of blaming Lia-chan and sucking it in..."
+
+"Well, later, secretly..."
+
+"Lia-chan is a bad girl!!!"
+
+"Okay, let's open the next one!!!"
+
+"Gooooo...!! Pers-chan's power is too strong..."
+
+Trying to blame it on Lia-chan didn't work! Pers-chan's power is just too overwhelming, couldn't resist at all... But saying it's okay later, secretly... When did that kid start giving off such a demonic aura? Lia-chan really is a bad girl!
+
+"Mr. Monster, how about opening it?"
+
+"(*´ω｀)ｂ"
+
+In the midst of all the chaos, Oniichan opened the treasure chest. It's probably going to be something lame anyway... Because it's Oniichan, right? What Oniichan chose from the treasure chest was amazing—
+
+"Wow, all 7 of them are completely rainbow, Onii-chan!? Huh, amazing!? Whaaaat!? Hogyaaaaa!?"
+
+"Wow, you're really something, Oniichan!? All 7 are rainbow!? That's incredible!"
+
+"The Proof of Overlord!? Not just the Proof of Champion, but even higher!?"
+
+"Oh, what a splendid harvest it was!"
+
+"ｄ(｀・ω・´)ｂ"
+
+That smug expression is justified...! This overwhelming amount of rainbow loot is justified...!! Oniichan, the strongest luck...!! A fortune so great that it's hard to believe he didn't die peeking at Chiyo-chan changing...!!
+
+"Laura, we can't lose either!"
+
+"I-I'll open mine too~!!"
+
+"Don't, prove that mine's even more amazing!"
+
+"Yes!! Ta-daa!!"
+
+"Oh."
+
+"Oh..."
+
+"The selection of rewards has ended. The unchosen chests have disappeared."
+
+What should I do? Just from their reactions, I already have a vague idea of what's inside... Do I have to go and collect them? Yep, here it comes. Here it comes but... Haha, hahahaha...
+
+"Big sis, did you take it?"
+
+"I didn't take it... I was thinking of hiding it somewhere..."
+
+"Laura-chan, did you hide it somewhere?"
+
+"............hehe~~~"
+
+"This is just terrible."
+
+"Obtained [? Ingredient (Rainbow)]"
+
+Hmm... Only one!!! Seriously, what's the deal with just one!? This shouldn't be allowed... I give up, I'm definitely blaming Lia-chan for this. Lia-chan is at fault...
+
+"...There's... nothing inside... hehehe...!!"
+
+"Ah, that's... pretty cold..."
+
+...Laura-chan is to blame.

@@ -1,0 +1,555 @@
+Chapter 18: One Step Forward
+
+◆ Rinne and Perseus - Ocean Abyss Dungeon [Entrance] ◆
+
+"Automatic Collection… Slaughter Taily Whaley has been encoffined [Morgue - 4] "
+
+This Slaughter Taily Whaley was supposed to be a formidable enemy but…it died pitifully from the curse’s DoT… At any rate, it looks like Morgue automatically stores strong enemies as long as there’s enough space and that was a relief since it reminded me that I had forgotten to harvest its corpse back then. Which means… I didn’t have this skill when we were going up against the Stone Armor King Slime. If Donta and Aurelia-chan were to fall then and there, I would’ve really been in trouble. Man, good thing we managed.
+
+“…Uwaah”
+
+“What’s wrong?”
+
+“Well, I kind of stuck Slaughter Taily Whaley in my Morgue.”
+
+“It went in!?”
+
+“It did but…”
+
+Only… I can’t use Undead Creation on it. A warning message appears stating:
+
+“Due to its extremely powerful existence, it is highly likely that it will not fall under your control.”
+
+It’s level was close to almost twice as high as mine after all… Can’t really argue with that…
+
+“If I reanimate it with Undead Creation, it’ll probably run wild.”
+
+“My! I didn’t know they could run rampant after getting brought back.”
+
+“I wanted to frolic around with it though…”
+
+“Who knows, you might be able to once you get your level up.”
+
+“In any case, it’d be a waste to keep an empty slot anyways so I’ll try using it again some time later.”
+
+“Indeed, feel free to do whatever!”
+
+I wanted to make Slaughter Taily Whaley one of my comrades… The sound an orca makes is surprisingly cute since it's high-pitched. It was originally named Slaughterer but it had quite the adorable appearance. Yeah, that’s too bad… Oh right, I got a drop called [Slaughterer Plushie] ! Let’s settle for a compromise and turn our affection towards the plushie instead!
+
+“Well then, I’m gonna open up a portal to the guild house!”
+
+“Let’s head back!”
+
+“Woof woof! (Hungry!)”
+
+“Hawah… Once my tension went away, I got hungry too…”
+
+“We got a bunch of seafood items so if Baldy-san’s home, let’s get him to make something!”
+
+“Oooh!”
+
+“Woof! (The person who cooks! Smooth and shiny!)”
+
+“Waah! That sounds delicious!”
+
+Let’s return to the guild house and if Baldy’s there, have him cook up something for us… Uwaa, it’s already 10pm! 3 hours have already passed since Pers-chan logged in!? That was fast, way too fast… Whenever I eat meals around this hour, it always tastes like I’m committing a sin!
+
+◆ The usual happenings in the Guild House [Room 3]
+
+" [? Clothes] was identified to be [Mermaid Dress] "
+
+" [? Armor] was identified to be [Sharkskin Armor] "
+
+" [? Book] was identified to be [Chef Of The Sea - Volume 1] "
+
+Baldy-san was AFK when we had gotten back so we decided to have an appraisal convention. These were the items that we looted from the treasure chest on the 3rd floor. The [Mermaid Dress] was unique, the rarest out of what we got. This increases the attack power of water magic by 1.1x so I decided to equip it on Aurelia-chan.
+
+[Sharkskin Armor] was a rare. Despite the name, it didn’t have any special effects. Therefore, I designated it to a list of items that would be sold.
+
+Of course, we’re giving [Chef Of The Sea - Volume 1] to Baldy-san and that concludes the first half of the items.
+
+“Now, onto the second half!”
+
+“The loot from the 4th floor’s chest!”
+
+" [? Staff] was identified to be [Staff - Of - Fishbone] "
+
+" [? Accessory] was identified to be [Pearl Necklace] "
+
+" [? Book] was identified to be [Chef Of The Sea - Volume 2] "
+
+“”Bald is so fortunate…!!””
+
+Baldy-san was also blessed with the second volume. Another Chef Of The Sea book came out so that’s going over to Baldy-san. Then there’s this staff… Yep...!! These are fishbones, no matter how you look at it, these were the bones of a giant fish! It had its head and tail intact as well as crossed-out eyes like it’s been chibified, which made it look really cute!
+
+[Staff of Fishbone] (Superior - Unique - Slots Unavailable)
+
+- Amplifies water damage (1.15x + 0.0x)
+
+- Extremely light
+
+Enhanceable - Weight 0.1kg
+
+I wonder why but even though it comes off as strong, it looks really weak… Maybe it’s just that Aurelia-chan’s broom is too good… If we were to compare the level of cuteness between the two, it’d be a decent contest though… What about this one?
+
+[Pearl Necklace] , let’s see..  [MND] +1. Wait, that’s it…!? Due to the fact that it wouldn’t amount to much in price and because Aurelia-chan didn’t have anything equipped in that slot, I put it on her for now since I could… Yeah, this second half of the loot kind of blows.
+
+“Before we appraise the drop from Slaughter Taily Whaley, do you want to check out the rare drops?”
+
+“Hmmmm, Whaley first!”
+
+“Alright, let’s take a look then! Bring it out?”
+
+“Here you go!”
+
+" [? Claw] was identified to be [★ Jaw Of The Slaughterer] . Congratulations!"
+
+" [? Spear] was identified to be [Harpoon] "
+
+" [? Furniture] was identified to be [Slaughterer Plushie - Life-size] "
+
+“It says ‘congratulations!'”
+
+“This is the message that pops up when you get a legendary!”
+
+“Oooohh!!!”
+
+It’s unfortunate that the Harpoon was a common spear but we hit the jack-pot with [★ Jaw Of The Slaughterer] ! It looked to be a claw-type melee weapon that was equipable on the right hand. As for the plushie, I could tell what it was even without appraising because of the icon… but if it's this big, it had to be around… 5 meters!? That’s huge! It’s gonna take up all the space in here…! Also, this overwhelmingly chibi-fied depiction of it was super cute… I want one in real life… on second thought, only if it was smaller.
+
+More importantly, let’s take a look at [★ Jaw Of The Slaughterer] ’s stats!
+
+[★ Jaw Of The Slaughterer] (Artisan - Legendary - Empty Slots 3 [○○○] )
+
+- Unequipable if you have not learned the skill, [Coward]
+
+- Amplifies blunt damage (1.2x + 0.0x)
+
+- Amplifies slash damage (1.2x + 0.0x)
+
+- On a direct hit, inflicts target with [Severe Bleed]
+
+- On a direct hit, has a very low chance to inflict target with [Instant Death]
+
+-  [Weapon Guard] can be used
+
+- Extremely light
+
+- Empty
+
+- Empty
+
+- Empty
+
+Enhanceable - Weight 0.2kg
+
+Oh wow, it’s super busted… and its looks were powerful in a sense too. Reason being, no matter how you look at it, it’s totally an orca hand puppet. How cute! However, you can’t equip it without having learned [Coward] . What a shame, really…
+
+“It’s incredibly strong but I’ve never heard of this Coward skill before.”
+
+“Yeah, it’s unfortunate when its effects are so good.”
+
+“It looks adorable though…”
+
+If we can’t equip it, there’s nothing we can do. That aside, let’s do something about this giant plushie. The lobby was pretty spacious so it might be good to put it there… If it ends up being in the way, we’ll put it away. Yep, let’s go with that. It’ll be bad if we leave it here in room 3 where it's taking up most of the room.
+
+“Getting back on track… next up are the rare drops! I’ll go first!”
+
+“If I recall correctly, it should be a spear!”
+
+“Now then, it’s time for the main course! We’ll be appraising the drops we got from the ☆2 Insquidious! Pers-chan got a [? Spear] and I got a [? Hat] so I’m excited to see what gets revealed~!
+
+“… It’s a literal squid spear.”
+
+“Uwaa, uwaaah…”
+
+“There’s an Insquidious just stuck to the end of the pole…”
+
+“What’s with this design…”
+
+[Spear Squid]  (Normal - Unique - Slots Unavailable)
+
+- Enables the use of [Ice Shield]
+
+- Increases the damage multiplier when hitting a weak point. (+0.2x)
+
+- On a direct hit, occasionally auto-triggers [Ink Bazooka] and inflicts target with [Blindness]
+
+Enhanceable - Weight 2.2kg
+
+Instead of a spearhead, there was an Insquidious on it… and what a straight-forward name… Well, um, it’s not like it was weak. If anything, the fact that you could deploy an Ice Shield made it quite strong and you could mitigate a considerable amount of damage from the Insquidious’ Ice Bolts.
+
+But it’s all about looks, okay!?
+
+“No one in the guild were spear users thus far, so I guess I’ll just throw it into the Saturday auction…?”
+
+“Sure…”
+
+“Now it’s your turn, Rinne-san!”
+
+“Ah, lend me your magnifying glass. I apparently have to appraise it directly from my inventory”
+
+“No problem!”
+
+We took a refresh and appraised my [? Hat] ! Now, what will…
+
+[Loose-fit Insquidious] (Cosmetic - Hat)
+
+A hat cosmetic that features a small Insquidious sitting atop your head!
+
+Cosmetic Effect - None
+
+Uwaa, it showed up… there it is… uwaaah…
+
+◆ Guild House [Lobby]  ◆
+
+“Kkuh…”
+
+“…ppf”
+
+“Kkeuku…!”
+
+“What.”
+
+“I, mean…!”
+
+“Pfftahahahah! What’s with the squid on your head!!!”
+
+“Ahahahahaha!! I’m cracking up!!”
+
+“We told you not to, Baldy, I can’t anymore!!”
+
+“Baldy said he doesn’t need the Wolf Headband anymore!! Ahaah, aah! that looks so ridiculous!!”
+
+“Don’t laugh…! It’s cute, isn’t it…!!!”
+
+The one best suited for the Loose-fit Insquidious was… Baldy-san.
+
+I snuck up behind Baldy-san when he got back from being AFK, plopped it on his head and I was convinced this was it. No other person was more compatible with this thing!! There’s no better fit!!!
+
+“But, mpf…”
+
+“Ghpf… ahahahah!!! oh man, the way it sometimes moves is just too much!!!”
+
+“Rinne-chan, was this a drop? This is actually amazing”
+
+“Baldy-san… it suits you… it looks… cu-… te… heh… aha..!”
+
+“Only Baldy could make this work! Even if anyone else wears it, Baldy’s face is the only thing that comes to mind and it’s got me rolling! I can’t look at him straight!”
+
+Napping-san, Reiji-san (Logged in early), Eris-san, Pers-chan and I all burst into laughter. Eventually the guild members that overheard our conversation gathered and by the end of it, we decided to take a commemorative photo since we had 20 people in hysterics. It was also great how the Insquidious posed with two of its arms up. Let’s just have him keep it as a gift.
+
+“Order up! Here’s the Fried Insquidious Rings, Boiled Tough Shark Fins, Crunchy Fried Wandering Octopus, and Moray-san Kabayaki!”
+
+“This is definitely gonna be delicious! Thanks for the food!”
+
+“Did your cooking level up!?”
+
+“You know it! (Insquidious pumps its fist in the air)”
+
+“Bfuh…! cough cough…!”
+
+“That squid’s just too much, I’m telling you!”
+
+“You’re absolutely gonna remember that next time you go into the dungeon!”
+
+“This falls on Rinne-chan for nonchalantly putting it on his head…”
+
+“Fu, fuu…! ffu…!!”
+
+“It dropped from a ☆2 Insquidious that was all sparkly”
+
+“Heeh, so rare monsters appear in that dungeon too!”
+
+“The monsters and portals there are all generated randomly so it’s not far-fetched at all.”
+
+“Still, this is just diabolical!! Placing a squid on top of Baldy’s head is so hilarious, it’s downright criminal.!”
+
+“Baldy’s mascot power has just drastically increased…”
+
+“Cute, isn’t it? (Insquidious assumes a sexy pose)”
+
+“Ggf, cough…! You’re definitely controlling that thing!!!”
+
+“Cut it out!! cough cough!! Ahahaha!!!”
+
+Alrighty, I missed the chance to bring it out earlier but now that Baldy’s caught all the attention… I’m put down the Slaughterer Plushie - Life-sized. Heave-ho.
+
+“”””””””...!!!!!?????””””””””
+
+“Ah? What happened? Wha… What the heck is thiiiiss!!!!”
+
+“Cyu, cyu, cyuuute…!”
+
+“What is this, what is this! Uwaa, it’s fluffy!!”
+
+“Hey Baldy, sit down here for a second!”
+
+“Aye.”
+
+“A cute orca? This is an orca, right? A bald geezer reclining against a cute plushie while wearing a squid hat. What a sight!!!”
+
+“Wait, is this also a rare drop!?”
+
+“This is, well… umm…! hah… ha… hie…!”
+
+I meant to just set it down and leave quietly but everyone’s drawing their attention towards me, oh no… it’s happening…! I’m starting… to hyperventilate…!
+
+“Woof.”
+
+Ooh, Donta… You remembered that I couldn’t speak when I’m stared at…! You’re blocking everyone’s view for me. Nice one, Donta…
+
+“When we got on Donta and ran through the dungeon, we got a penalty for traveling too fast… It dropped after we defeated a monster named Slaughterer.”
+
+“Slaughterer!?”
+
+“Ah!!! That’s what killed me when I moved using Charge Dash!?”
+
+“Aaah, so that’s what Napping-san was talking about. It really existed, huh!”
+
+“It was Level 99.”
+
+“Exactly! Level 99! It suddenly came from behind with some skill called [Screw Attack] and I got done i~!”
+
+“Cute… cyueuteute…”
+
+“You’re letting us keep this in the lobby!?”
+
+“Eh, y-yes.. If it gets in the way, you can get, rid of it.”
+
+“The furniture in the guild’s lobby was just full of sofas which made it feel empty so it’s good to have something so huge it leaves an impression!”
+
+“I’d also like for you to leave it here.”
+
+“Leave it here… leave it here… so fluffy…”
+
+“You really love all things fluffy.”
+
+“This could hold a candle to Don-chan’s fluff… but then again, this is a different kind of fluffiness…”
+
+A majority of them were in favor of it, that’s good to hear. Let’s leave the Slaughterer Plushie here then. If we line it up next to Donta, you can see how completely overwhelming it is… It really takes away the empty feeling in this spacious lobby.
+
+“Ah, speaking of Donta… Donta, your evolution”
+
+“Woof!! (Oh right!)”
+
+“Eh? Evolution? Donta’s gonna evolve?”
+
+“Please prioritize his fluff…”
+
+“I remember that now! What materials do you need for it?”
+
+“If I have anything you can use, go ahead and take it”
+
+“Me too, if you need anything I have, I’ll hand it over!”
+
+“Evolve him into something cute like me please.”
+
+“You’ve just got a squid on your head, that’s it!”
+
+“… You know, after giving it a glance-over again, it still looks ridiculous…”
+
+That’s right, I was reminded that Donta had an evolution at the ready. The materials we needed were [☆3 Magic Crystals 10x]  [Mithril Ingots 10kg] and an [Item of Proof] . I had ☆3 Magic Crystals but I’ve never even seen a mithril ingot before, let alone be in contact with one, and what’s an item of proof? I could’ve sworn I remember seeing something like that though…
+
+“...Mithril Ingots, huh? I’ve got 1kg.”
+
+“I’ve got ’em too, I’ll give you 1kg.”
+
+“There’s 1kg in the guild storage!”
+
+“Anybody got the rest of the 7kg?”
+
+“I’m holding 2kg!”
+
+“I’ve got 102 ore…”
+
+“Oh, just throw those in the metal processing machine and we’ll have enough”
+
+“I need ☆3 Magic Crystals for that…”
+
+“I have some!”
+
+“Then I’ll give you the metal… I’ll organize everything and give you all of them at once so pass it over..”
+
+“Sounds good to me!”
+
+For some reason, everybody kept throwing things my way and I almost had everything I needed… E-ehh… can I really have all this…? Ah, come to think of it, I haven’t gotten the name of the person that went over to the metal processing machine yet. She had this incredibly gloomy aura to her which I could sympathize with and the dark-blue gothic-lolita dress she had on really suited her…
+
+“You can think of it as compensation for donating this plushie, so everything’s hunky-dory. If I’m being honest, the plushie was way more valuable anyways.”
+
+“If I bought housing and placed it in there, I bet it could go for around 10,000,000.”
+
+“I’d buy it for 15,000,000 if you’re selling for 10,000,000”
+
+“18,000,000”
+
+“19,000,000 then!”
+
+“20,000,000!!!”
+
+“Alright alright, this isn’t an auction. That’s on Saturday.”
+
+“Oo, my Wolf Headband!!”
+
+“I’m not letting you take it, Reiji”
+
+“I want it too!! It came from a wolf in Tarlash that was a rare monster, right? Maybe I should no-life the area…”
+
+“It’d be rough since it’s possible it’s not a guaranteed drop.”
+
+“Well the fact that it’s never dropped before even though we’ve killed a bunch of them probably meant it was limited to rare monsters.”
+
+“Hey, it’s finished… here…”
+
+“Thank… you…”
+
+“Mm…”
+
+"You have received [Mithril Ingot - 10kg] from 07XB785Y"
+
+How do you read that name!? Zero, seven… huh!? Why’d you name yourself that!?
+
+“You can call me, Rena… I messed up when I was inputting my serial code and username…”
+
+“You’re kidding…”
+
+“It’s true! Rena got the name column wrong and entered those alphanumerics in! She was in shock her first day and so embarrassed she could die!”
+
+“Rena’s the reason why they revised it so that the guide angel asks you specifically to tell it your name. Something like that did happen, didn’t it?”
+
+“Bw… Eh…”
+
+“She’s so blatantly depressed over it…”
+
+Aah, so she’s the person that created the opportunity for me to beat up an angel with no questions asked…! I probably would’ve eventually struck it anyway since I couldn’t have possibly held back but this definitely accelerated the timing of it, no doubt about that.
+
+“Again, I’m, Rinne. Nice to meet you…”
+
+“Mm… nice to meet you too… let’s get along as real module users…”
+
+“… Hn!?”
+
+“Mm…”
+
+Rena-san’s using a real module!? Ah! it’s true…!! The only thing she changed was her hair color which was now silver. Other than that, she didn’t adjust anything else!? Eh, then her eyes are actually blue in real life? That’s a surprise… She’s an actual cutie… I thought she was going for a loli-type character since it felt like she could’ve been Aurelia-chan’s slightly older sister but she was using a real module!! The world is full of surprises. I can’t believe such a miraculously pretty girl exists out there somewhere…
+
+“I’ve grown accustomed to seeing it but Rena does use a real module, doesn’t she?”
+
+“Rather, you’re using a real module too, Rinne-chan!? I knew about Napping, Eris, Perseus-san and Rena-chan but wow. That’s crazy…! Aren’t there too many people with real modules in my guild?”
+
+“Reiji and Baldy have real modules as well.”
+
+“Baldy… no way.”
+
+“Aye, what’s up?”
+
+“Even in real life, you’re all smooth and shiny… Baldy…”
+
+“Isn’t it actually pretty costly to be a skinhead? Looks tough to maintain.”
+
+“Sure is! With permanent hair removal, you gotta take care of your skin everyday!”
+
+“Sounds like it gets surprisingly expensive then!”
+
+“Aye”
+
+There’s quite a bit of people using real modules… but I do somewhat recall Pers-chan telling me that real modules allow for better movement. Since the synchronization is fast, you can do things like dodging as soon as you think about it and that one moment is huge in PvP so I wonder if everyone’s into PvP.
+
+"You’ve received a [Friend Request] from 07XB785Y-san. Message… “Do you like gothic lolita stuff? Wanna talk about it some time?"
+
+“Nhn…!?”
+
+Renachan-senpai sent me a friend request…! This is my first friend besides Pers-chan… Can I really accept this? But I do feel like we’re on the same wavelength so I guess it’s okay…
+
+"You have accepted 07XB785Y-san’s friend request"
+
+“~♪ (Waves hand a little)”
+
+Gosh! Renachan-senpai’s a cutie… Let’s talk whenever we free up some time…
+
+“Oh right, the evolution! I can’t wait to see it!”
+
+“Same, Don-chan’s evolution is way more important than Baldy’s baldness.”
+
+“Sure is!”
+
+“Aye, I’ll looking forward to it!”
+
+I just remembered this was for Donta’s evolution! Wait, we don’t have any proof items… ah!! The last thing that dropped from the Slaughter Whaley Taily was the Proof Of King! So I can evolve him then. Let’s see, it looks like there’s… 3 evolution paths.
+
+[Metal Warg]  (Non-attribute - Beast - Large)
+
+- A warg whose fur has turned extremely steely. It loses its undead attribute in exchange for…
+
+Ah, I didn’t get to read this until the end but rejected… Donta’s worthless without his fluffiness.
+
+[Warg] (Undead - Demon - Extra-large)
+
+- A standard path from the Lesser - Warg. All of its abilities are largely increased.
+
+- The size of its body becomes one size bigger, and its tough body can not be harmed by normal attacks.
+
+- Its claws and fangs are hardened with mithril, allowing it to easily tear through iron armor.
+
+Oooh… You can get a size larger, Donta…? Maybe I should go with this one? Let’s at least have a look at the last one though.
+
+[Champion Warg] (Undead - Demon - Large)
+
+- A deviation path from the Lesser - Warg. All of its abilities are extremely increased.
+
+- Although it doesn’t grow any bigger, its body becomes leaner, gains much more distinct intellect and it grows closer to the Warg King.
+
+- Its claws and fangs are hardened with mithril, allowing it to easily tear through mithril armor.
+
+- Learns martial arts skills.
+
+This is the one! Champion - Warg! This is obviously way better than the regular Warg! I doubt anyone would pick the standard Warg after seeing this! Donta’s becoming a Champion - Warg! It’s decided!
+
+“I’m going through, with the evolution”
+
+“Oh, this should be good…”
+
+“Can’t wait…”
+
+“We’ve also got a cake to celebrate his evolution!”
+
+“Ah, strawberry cake! Let’s eat it later!”
+
+"Donta (Lv. MAX) has evolved from Lesser - Warg to [Champion - Warg, Donta (LV. 1)] .Congratulations!"
+
+“Oooh, what is this? It feels like he got a bit more handsome or something!”
+
+“Woof… (Cake! Hungry! Cool? Got stronger! Hungry!)”
+
+“… Donta’s still Donta.”
+
+“Looks like he got leaner.”
+
+“Oo, he got slimmer. A slim Don-chan.”
+
+“Wah… his fluff level… increased… and his body became slender, nice…”
+
+Excuse me, where’s that “distinct intellect”? His first words after evolving was “Cake!” and his second was “Hungry!”… Pardon me but I’d like to file a bug report…
+
+"Donta has acquired the passive skill [Doppel] "
+
+"Donta’s skill [Headlong Rush] has been upgraded to [Warg Bullet] "
+
+"Donta’s skill [Dual Strike] has been upgraded to [Explosive Two-Stage Palm] "
+
+"Donta has acquired [Powerful Howl] "
+
+"Donta’s stats have increased tremendously"
+
+Oh, his stats hadn’t increased yet! Then this should be what makes Donta smarter! Thank goodness! Man, I thought it might’ve been a bug or something. What a relief!
+
+“Good for you, Donta”
+
+“Woof… (Yeah! Hungry!)”
+
+He didn’t get smarter at all. So it is a bug then. But wait, what if his distinct intellect was like at level 1 and it just went up to 2? I mean, going from 1 to 2 is pretty much double! Maybe this is the standard intelligence for Wargs, yeah, that has to be it…
+
+“Wooof ([Pat my tummy.)”
+
+“You want me to pat your stomach… there there, hmm… this is just a big dog…”
+
+It grows closer to the Warg King? (eah right, lol).

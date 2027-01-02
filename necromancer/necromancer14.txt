@@ -1,0 +1,451 @@
+Chapter 14: Day Two Starts With A Bang
+
+◆ Rinne, on the coast of Lorelei ◆
+
+I was curious if the guild had any cursed items and I found a thing called a [Cursed Coin] . Appearance wise, it looked like your average run-of-the-mill silver coin but it was different from the silver and premium gold currencies that you used in the game so I’m not sure what the purpose of this vintage coin was.
+
+As for what the curse was, whenever this coin would be used in a coin-toss, everyone would lose sight of the coin and it was guaranteed to land directly on the performer’s forehead. What an adorable curse. When Napping-san showed me how the coin toss worked, I heard the clink as the coin went up into the air but couldn’t tell where the actual coin was. Napping-san moved to a side in which the coin would never fly towards but it still marvelously hit her smack dab on the forehead. I was surprised to find out the guild had 200 of these coins lying around.
+
+“… What a strange item”
+
+“Woooof! (Weird coin!)”
+
+Now that the cursed item was a step that was out of the way, Donta and I went to the coast by ourselves. Since I was making this as a gift for Aurelia-chan, we left her behind to house-sit. This beach was off to the west a bit from the harbor and had a bunch of aquatic monsters wandering around but according to Napping-san, it wasn’t all too different from the rocky area we were in before.
+
+“Woofu! (Monster found!)”
+
+“A clam-type, huh… Donta, go smack it so we can see how it reacts.”
+
+“Woffu! (Okay!)”
+
+For now, we’ve run across some sort of clam monster. It was quite big, around the size of a person's head. Using the propulsion from opening and closing its mouth, it would bounce around the beach. It’s supposed to be around level 35 so I should exercise some caution but well, Donta should be fine on his own.
+
+“Arrrrrrrrrrrrrrrrrff!!! (Owwwwwwwwwch!!!)”
+
+“Mutant Clam (LV. 36) closes its shell, trapping Dontaro’s front leg”
+
+Just looking, I could tell that would’ve been the death of me but I didn’t expect Donta to get caught before he even got to hit it, you really are clumsy… Ahh, that’s exactly why I named you Donta.
+
+“Kyuuuuuuuuuuuuuuuuun!?!?!? (Owwieeeeeeeeeeeee!!!)”
+
+“Giant Crab (LV. 34) pincers Dontaro’s tail. Dontaro is in agony”
+
+… Ooh, you’re getting combo’d by those monsters, Donta. Just like its straight-forward name implied, a crab as big as a human head used its claws to pincer Donta’s tail… It does look pretty painful… Although, the funny thing about this mechanic is that it’s actually doing no damage to Donta since it’s considered an attack that isn’t life-threatening. Even though it looks painful, his HP isn’t decreasing because the system doesn’t recognize it as an attack that would lead to death. So do your best out there, Donta…
+
+“Grrrrrrrrraaaaaah!!! (I’m gonna get you!!!)”
+
+“Donta (LV. 22) used [Chomp] and dealt 1 damage to Mutant Clam (LV. 36)”
+
+“Kyyuuuuuunn… (So hard!!)”
+
+Ah, this isn’t gonna work. If none of them are gonna be able to decide the match, this will never end… Can’t be helped, let’s take care of it.
+
+“Perforate, Curse Spear.”
+
+“You used [Curse Spear] and dealt 1 damage to Mutant Clam (LV. 36), inflicting it with Curse”
+
+“Perforate, Curse Spear.”
+
+“You used [Curse Spear] and dealt 1 damage to Giant Crab (LV. 36), inflicting it with Curse”
+
+“Mutant Clam (LV. 36) has died. 3600 EXP obtained”
+
+“Giant Crab (LV. 36) has died. 3600 EXP obtained”
+
+Huh, the experience is kind of low… Aah! It’s because it’s missing Aurelia-chan and Pers-chan’s share of EXP. I see, the difference would really show once it accumulates. If you can, it was much more worth it to be in a party…
+
+“Alright, good job Donta.”
+
+“Kuuun… (Getting pinched hurts…)”
+
+“But we did get a corpse out of it…”
+
+More importantly, we had to do this before the monster corpse despawns. It usually took around 30 seconds for a dead body to completely disappear and I had to do what I needed to before that happened. Let’s see, first I take the broom out of my inventory? Then grab the cursed item from my inventory too… How should I be holding these things? I guess I’ll have the cursed item in my right hand… and the broom in my left?
+
+“The trigger word was, uhh… Offer yourself!”
+
+… Nothing happened. It must be the opposite then. ”Hold the base in your right hand”, “Hold the cursed item in your left hand”,”Face the corpse and chant the trigger word, ‘Offer yourself’”… Whoa! The magic circle on the back of my left hand started glowing! Did it activate!? Uooh, ooooooh… The item in my left hand melted into some sort of black mud and was absorbed into the corpse, which then also proceeded to turn into sludge…
+
+“Offer yourself… now what!?”
+
+“Woof? (Stick that broom in there too?)”
+
+“I see, poke.”
+
+I’ll just thrust this broom into the corpse! How about that! Was this the right answer!? Eeewwwwww the mud is clinging onto the broooooom, aaaahhh it’s so gross…!!!
+
+“Apprentice Witch Broom has been cursed!”
+
+“Apprentice Witch Broom has been altered!”
+
+“Apprentice Witch Broom has been fetishized!”
+
+“Fetish [Little Witch Broom・Silver Seas] has been obtained”
+
+Is it over? Is it finally over!? Ah, it looked just like a normal broom but the brush parts were cutely decorated with seashells and starfish. The handle also had silver ornaments attached to it. This might be a pretty cute design… actually, this is a really cute design! This is gonna become a weapon, huh… I wonder if it can be used as a regular broom too. I’ll give it a try…
+
+“(Woosh)…”
+
+… Just now, I could’ve sworn I heard the sound of waves crashing when I swept with the broom. That wasn’t the actual ocean waves nearby, right? I’ll do it again, but I’ll time it when the real waves are inactive…
+
+“(Whooosh)…”
+
+It’s definitely coming from this broom!! How fancy!! Isn’t this pretty nice!!? Oh hey, this is already appraised too so I can see its capabilities. Let’s take a look.
+
+[Little Witch Broom・Silver Seas] (Exceptional・Unique・Empty Slot 2 [○○] )
+
+・Unnequipable if you have not learned the skill, [Broom Control]
+
+・ [Curse] The strength of your fire magic is reduced by half
+
+・ [Curse] Emits the sound of waves when used
+
+・When you instill MP into the broom and sweep with it, the MP will act as fuel and [Splash Shot] will be available to use. At most, the amount of MP the broom can hold is [200+0]
+
+・Water magic strengthening [1.3x + 0.0x]
+
+・Empty
+
+・Empty
+
+Enhanceable・Weight 0.9kg
+
+The sound of the waves effect was a curse…!? If they’re all cute curses like this, I’ll make as many as you want! Still, there was another curse that lowered fire damage and in response to that, water damage was increased by 1.3x, huh… Does this mean, if I enhance this like Pers-chan said, the multiplier would increase? Since it’s a unique item, I guess I was safe to enhance it up to +5… It depends on the materials I’d need but maybe I should go for it.
+
+“Okay, let’s head back”
+
+“Woof? (No fight?)”
+
+“This time, we came here to make a present for Aurelia-chan, not to farm, so we’re going home.”
+
+“Woof! (Got it!)”
+
+This was good enough for now. I’ll hand this to her as a present. If I get the chance next time, I’ll make a broom that strengthens fire damage! Now, I’ll just open the guild menu and select the portal that sends me to the guild house… alright! Let's go back!
+
+◆　◆　◆
+
+“Here, Aurelia. You use a broom as a weapon, right?”
+
+“I-I can have this? Thank you very much, mast-“
+
+“You mean ‘Sis’.”
+
+“Rinne Sis! Thank you very much!”
+
+I gifted the broom to Aurelia-chan. Before I knew it, the onee-samas of the guild had dressed her up, setting her outfit as [Witch Hat・Black/Red]  [Witch Girl One Piece]  [White Tights]  [Witch Girl Pumps] . Is it okay to accept all this… was what I thought but Napping-san chimed in, saying “They’re giving those to you. They said they were giving it to Aurelia as a present and that you were free to do whatever with it” I guess it’s fine then… Aren’t I getting too many cosmetics gifted to me?
+
+“Heeh… so brooms can be used as weapons too! I’d always thought that mages could only use staffs and wands”
+
+“It might be because she’s an apprentice witch. It said you can’t use it unless you have a skill called broom control.”
+
+“So you need a specific skill for it. Interesting!!… Can she fly with it?”
+
+“C-Can you fly…?”
+
+“I-I’ll try my best!”
+
+Even without directly holding the broom, it seems like Aurelia-chan was able to lightly float. I wonder if this was the effect of the broom control skill. I thought it was kind of shabby but… I was surprised to find out that she could apparently resize the broom as well. It could get as small as an ink brush or enlarge by around 1.5x? It looks like it could lengthen to about 2 meters. Say farewell to the flaw of conservation of mass.
+
+“I’m kind of getting the hang of it… hup!”
+
+“Oo, she’s flying!”
+
+“Rather than flying, she’s more so levitating!”
+
+“Woof woof woof!! (So cool!)”
+
+“… !!!”
+
+Once Aurelia-chan mounted the broom and jumped, she was actually able to fly! Currently she was just levitating but she looked just like a stereotypical witch flying on a broom! If she could throw out spells while in the air whenever she was fighting, it’d look even better… Hmm? Aurelia-chan’s not moving a muscle though?
+
+“I-I can’t get down!!”
+
+“Oh dear, it was looking so good up until now…”
+
+“Stay calm, Aurelia-chan. Reach out with your legs and touch the floor, like this. See, now just bend your knees…”
+
+“B-Bend my knees and, kyaaaaaaaaaaaa…!!!!!!!!!!!!!!”
+
+Ahhhh!!… Aurelia-chan just flew up vertically!!… Was it still too difficult to control…?
+
+“Aurelia (LV. 1) has hit her head on the ceiling”
+
+“Hanyaah!? Hawawah…”
+
+“Ah, she’s falling down.”
+
+“Donta!!!”
+
+“W-Woof!?”
+
+She fell down after she hit her head on the ceiling. Nice catch, Donta. I mean, a damage counter didn’t show up and she didn’t appear to have any injuries so I assume things are okay. I guess she’ll just have to practice her broom control some more.
+
+“Thank you, Donta-san…”
+
+“Donta-san?”
+
+“Yep, Aurelia-chan calls Donta-chan, Donta-san. He’s more or less her senior after all”
+
+“Waoof (Eheeh)”
+
+“… It feels so out of place.”
+
+Anyways, Since it’ll be a while until Pers-chan logs in, Aurelia-chan will practice with Donta-san in the meantime so she can get better at flying. Good for you, Aurelia-chan. You get to practice in an area as spacious as the guild house lobby.
+
+“… Oh? I just logged in, but Aurelia-chan’s flying!?”
+
+“Baldy, whats up”
+
+“Hello… Baldy-san…”
+
+“Woof woof”
+
+“Yo!”
+
+“Baldy-sama, good aft…kyaaaaaaa…!!!”
+
+“Ah, watch out!!”
+
+“Ah, she took off so fast. Donta-san! Cushion, cushion her!!”
+
+“Wooooof”
+
+Dreamscape Utopia’s chef had logged in. At first, he looked frightened and concerned for Aurelia-chan but he eventually sat down on the sofa and watched over her warmly, muttering to himself, “You’re really working hard at it…” Even though the top of his head was smooth and cool, his gaze was warm.
+
+“W-Waah… waaa..”
+
+“Here, don’t try to move the broom itself. Maybe it’s best if you imagine shifting the center of your gravity to move instead?”
+
+“L-Like this? Kyaa, waah, hyaaaaa…!!!”
+
+“Woof woo…oof!!”
+
+“Oh man, this is gonna take a while!”
+
+“Hiya, I heard there was a lovely little girl flying around so I hopped channels!”
+
+“Hey hey, Eris”
+
+“Yo!”
+
+“Sup! Ah, hello, Rinne-san~ Sorry for not properly greeting you yesterday. The name’s Eris, and I’m a sword dancer”
+
+“I’m, Rinne. Me too… sorry I.. didn’t… say hi…”
+
+“I also dressed up Aurelia-chan in an outfit without asking first, my bad my bad”
+
+“No, I should thank… you… if anything…”
+
+Eris also arrived. She was a player who was very easy-going and laid-back. Her body was slender and she had no intentions of covering up as she was dressed in a dancer-like costume with a lot of exposure. She was a sword dancer, a class which more or less fell under the rogue category but even though it looked like this, it was closer to a support class that also used magic. It sounds quite confusing but even Napping-san said, “It’s a pretty difficult class to use.”
+
+“Haaah… a little witch girl trying her best… how nice… she’s so cute!!…”
+
+“Yep yep, very cute!”
+
+“Suuuuu!…Haaaaaaah!… I wanna breathe in her essence up close…”
+
+“Uhhya…”
+
+Apparently she was a perverted lolicon that would frequently come by to partake in a ritual called “Inhaling Aurelia-chan” but I kind of understand. Aurelia-chan has this odd sense of adorableness that you just want to suck in and I won’t deny it. Napping-san was a little repulsed and Baldy-san was straight up appalled but I won’t condemn you for it!!
+
+“I-I think I’m getting the hang of it!!”
+
+“Oh! I wouldn’t say it’s smooth sailing but it looks way better than when a beginner flies a drone and is all shaky”
+
+“Where’d you get that broom anyways??”
+
+“I, made it…”
+
+“Heh…Huh? You made it?”
+
+“Eh? You can make something like that?”
+
+“Ah!? You made that!?”
+
+“Eh, yes…”
+
+“””Seriously!?”””
+
+Oh no, everyone turned their attention from Aurelia-chan to me. This is a problem…! I haven’t gotten used to speaking, I might even end up hyperventilating!!!
+
+“If you’re fine with sharing, do tell us!”
+
+“Don’t pry too hard, that’s one of our rules.”
+
+“Heeh…So you can make weapons too… We’ll keep it under wraps, okay?”
+
+“Y-Yes… I appreciate… it.”
+
+They’re all good people!!! I love it here!!!
+
+“… Which reminds me, you’re waiting for Pers-chan, right?”
+
+“That’s… correct.”
+
+Oh yeah, Pers-chan! She hasn't shown up yet. I wonder what happened?
+
+“She should be here shortly…”
+
+Shortly? Ah, it’s true. It’s about to be 7pm…
+
+“O…hohohoho!!! Greetings everyone!”
+
+“Perseus has entered the building, aaaaaaaaaah…!?!?!?!?”
+
+“Aaaaaahh…!!!! I’m sorry, Perseus-sama!!!!”
+
+…An accident. An accident has taken place. A witch girl and an ojou-sama had a rear-end collision…
+
+“Ah! I knew you’d come from there!! I got a perfect screenshot of that..!!”
+
+“Delete it! I’m begging you, delete it right now!!!
+
+“Hahahahahaha!!! Why did you appear just in the nick of time!?!? Ahahahahahaha!!!!”
+
+“Woofu!”
+
+“You always show up right at 7pm, don’t you Pers-chan. That was some miraculous timing though”
+
+“I saw that, Pers-chan…”
+
+“Erase it from your memory please, Acchan!!! Are you okay, Aurelia-chan!? It doesn’t hurt anywhere!?”
+
+“I-I’m okay! I’m the one who’s sorry! My apologies!!”
+
+Pers-chan seemingly logged in at 7pm precisely and in that miraculous moment, she ran into Aurelia-chan as she was going through her flight training. I got to see something nice. A playful scene involving the supposedly flawless superwoman, Pers-chan has just transpired… !
+
+“Ho, hohoho…! Ah…! That’s strange, I thought you were supposed to be all graceful and elegant…!”
+
+“Haaaaaaaah!! Stooop, this is so embarrassing…!”
+
+Games really are fun. It’s things like this that make it enjoyable. But now that Pers-chan’s here, let’s look over Aurelia-chan’s flying practice a bit more then go farm. Come to think of it, was there something I forgot to do? Let’s see, yesterday we did the appraisal, I made the fetish, and… Oh!
+
+“… Ah, which reminds me, what should I do about this?”
+
+The Wolf Headband. It should sell for a lot, right? What should I do with it?
+
+“…”
+
+“…”
+
+“…”
+
+“Ah, I forgot about that too. Are you selling it?”
+
+Hmm…? The look in Napping-san, Baldy-san, and Eris-san’s eyes appeared to have changed…? Am I just imagining it…?
+
+“1 Million.”
+
+“1.5”
+
+“I’ll pay 2 mil.
+
+“2.5”
+
+“3 mil then.”
+
+“3.3!”
+
+“How about 3.8 then”
+
+“4 mil!!!”
+
+Eh, eeh, ee, eh!? What are these numbers they’re throwing out? Perhaps, is it possible they’re talking about money? Surely, they don’t mean 4 million silver, right…!?
+
+“5 million! I’ll pay 5 million for it!!! There’s no way you actually need this, Baldy!”
+
+“If I put doggy ears on this bald head of mine, it’d be cute, wouldn’t it!?!?”
+
+“You definitely don’t need this Baldy! You’ll be treated as a joke if you do that!”
+
+“H-Hold on!? Rinne-san hasn’t even said whether or not she was going to sell it yet!”
+
+“””Good point!!!”””
+
+“””Then how about it!?”””
+
+‘How about it’… I mean, I guess I wasn’t gonna wear it anyways..
+
+“I do… want to sell it…”
+
+“Then we should have an auction within the guild so it’s fair! If one of us buys it from Rinne-san at a lower price just because we happened to be here, everyone else would absolutely be bitter about it!”
+
+“Grrrr, I can’t argue with that reasoning…!!”
+
+“Oh man, I’ve gotta scrunge some money for the auction…”
+
+“No fair!! I’m gonna go make some money too!!!”
+
+It’s just a Wolf Headband, you know? Everyone keep your composure and think about it carefully…? Was this thing really worth all that…!?
+
+“… Rinne-san, your expression is telling me you don’t get it but let me paint you a picture. If you had the opportunity to get a super cute new piece of work from a Gothic Lolita company and it was the only one that was ever going to be made with no chance of getting resold in the future, wouldn’t you want it?
+
+“I’d want it.”
+
+“Well, that’s how it is.”
+
+“I see…!”
+
+I see what she means, I totally get that…! This is a relic from Donta before he became Donta but I didn’t think it’d be that expensive…!
+
+“I’m putting up a guild announcement…”
+
+“Do I hand this over to Napping-san to hold on to then..?”
+
+“… I’m not sure, she might run off with it.”
+
+“She might joke around like that but she’d never actually do something like that so I think you’re fine to leave it with her.”
+
+“Eheheh… then, we’ll host the auction on Saturday, is that okay?”
+
+“I’m fine… with that.”
+
+I’m a bit worried but I was reassured that it’ll be fine and I do want to sell it if I could… so I’ll entrust it to Napping-san. If I held on to it, I can’t say that there’d be zero chance of someone killing me while I was farming and looting it off of me. There may be some retaliation from yesterday’s events. From what I’ve heard, Napping-san doesn’t leave the guild house that much so it was probably safest in her hands. The auction was going to be held on the night of the day after tomorrow.
+
+“Then, I’ll paste the equipment’s information into the guild announcements column so people can try it on… How’s that!”
+
+“ [Wolf Headband] auction will be held on Saturday at 21:00. Those who want to participate, please email LovesNapping-sama or tell her directly.”
+
+“Oh, this is nice…”
+
+“Uwahaa!! Dyeing is an option!! You can color this!! I’ll definitely buy this, beyond a shadow of a doubt.”
+
+“Rinne-san, I’ll take good care of this, okay…! Starting today, I won’t step foot outside!”
+
+“You mean, ‘today as well’, right?”
+
+“I properly went to the [Ocean Grotto Dungeon] today and rose my level”
+
+“Ah, true, looks like it went up”
+
+“I’ll… leave it up… to you.”
+
+I didn’t expect it to cause such a commotion…. Yesterday, Pers-chan said it would go for at least a million but judging from what went down earlier, it seems like it’ll continue to go up in price. How scary…
+
+“Ha,hawa,hawah…! My mana…”
+
+“Ah, Aurelia-chan ran out of mana.”
+
+“Donta…!!!”
+
+“W-Woof!? (Are you okay…!?)”
+
+“Oh my, we can’t go farming when your mana’s all depleted. Let’s wait until it recovers, then we’ll head off.”
+
+“S-Sorry…!”
+
+Let’s go level up as well, right after Aurelia-chan regenerates her lost mana… If I stay here, I’ll be too busy having fun and won’t get to go farming. I’m a little reluctant but let’s do it…!!
+
+[Baldy]
+
+Big. Bald. Buff. This was the person others were referring to when they mentioned the chef of Dreamscape Utopia.
+
+He was a man with a unique class that enabled him to cook and serve up a variety of food, giving long-lasting buffs to those that consume it. Surprisingly, he’s a fan of cute things and was going after the Wolf Headband.
+
+[Eris]
+
+Eris, the female sword dancer with a slender build. A dark-skinned girl who had silver hair coupled with elf ears.
+
+She utilized magic which differed from the usual rogue classes that employed physical skills. On top of that, it was a very niche support class that she picked. Yet, as if brushing aside the difficulty of the class, she was regarded as one of the front runners when it came to tackling new content.
+
+An extremely perverted lolicon who loves to partake in the ritual of inhaling the vapors emitting off of little girls. Within the first day they met, she thoroughly breathed in Aurelia’s zest and the other players banned her from getting close. Even though she adheres to the rules, she’s still a degenerate.
